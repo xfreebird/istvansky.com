@@ -22,27 +22,27 @@
   "/images/gallery/195.webp": {
     "hu": {
       "alt": "A fehér ruhás István apró fehér virágok között áll, a háttérben dombok látszanak.",
-      "caption": "István 2017. július 11-én osztotta meg ezt a réten készült fényképet. A kezdőlapi montázson az égboltot meghosszabbították, István alakját pedig az eredeti WordPress-kezdőlap fényképéről illesztették a rétre. Fehér ruhában áll, fején lila virágkoszorúval, karját széttárva."
+      "caption": "István 2017. július 11-én osztotta meg a Facebookon ezt a virágos réten készült fényképet."
     },
     "it": {
       "alt": "István, vestito di bianco, in un prato di piccoli fiori bianchi, con le colline alle spalle.",
-      "caption": "István ha condiviso questa fotografia del prato l’11 luglio 2017. Nella composizione in apertura del sito il cielo è stato ampliato e la figura di István proviene dalla fotografia che apriva il suo sito WordPress: è vestito di bianco, con una corona di fiori viola e le braccia aperte."
+      "caption": "István ha condiviso questa fotografia del prato in fiore su Facebook l’11 luglio 2017."
     },
     "es": {
       "alt": "István, vestido de blanco, en un prado de pequeñas flores blancas, con colinas al fondo.",
-      "caption": "István compartió esta fotografía del prado el 11 de julio de 2017. Para la imagen de portada se amplió el cielo y se incorporó al prado la figura de István tal como aparecía en la portada original de su sitio de WordPress, vestido de blanco, con una corona de flores moradas y los brazos abiertos."
+      "caption": "István compartió esta fotografía del prado en flor en Facebook el 11 de julio de 2017."
     },
     "de": {
       "alt": "István in Weiß auf einer Wiese voller kleiner weißer Blüten, dahinter Hügel.",
-      "caption": "István teilte dieses Foto der Wiese am 11. Juli 2017. Für die Bildmontage auf der Startseite wurde der Himmel erweitert. Die Figur von István stammt vom Titelbild seiner ursprünglichen WordPress-Website. Er trägt weiße Kleidung und einen Kranz aus violetten Blumen und breitet die Arme aus."
+      "caption": "István teilte dieses Foto der blühenden Wiese am 11. Juli 2017 auf Facebook."
     },
     "fr": {
       "alt": "István, habillé de blanc, dans un pré de petites fleurs blanches avec des collines à l’arrière-plan.",
-      "caption": "István a partagé cette photographie de la prairie le 11 juillet 2017. Pour le montage de la page d’accueil, le ciel a été agrandi et la silhouette d’István a été reprise de la photographie qui ouvrait son site WordPress. Il y apparaît vêtu de blanc, les bras ouverts, une couronne de fleurs violettes sur la tête."
+      "caption": "István a partagé cette photographie de la prairie en fleurs sur Facebook le 11 juillet 2017."
     },
     "ro": {
       "alt": "István, îmbrăcat în alb, pe o pajiște cu flori mici și albe. În depărtare se văd dealuri.",
-      "caption": "István a publicat această fotografie a pajiștii pe 11 iulie 2017. În fotomontajul de pe pagina de pornire, cerul a fost extins, iar imaginea lui István a fost preluată din fotografia care deschidea site-ul său WordPress. Apare îmbrăcat în alb, cu o cunună de flori mov pe cap și cu brațele deschise."
+      "caption": "István a publicat această fotografie a pajiștii înflorite pe Facebook pe 11 iulie 2017."
     }
   },
   "/images/gallery/173.webp": {
@@ -167,22 +167,28 @@
   },
   "/images/gallery/44.webp": {
     "hu": {
-      "alt": "István kitárja karját a zöld völgy és a kanyargó folyó felett."
+      "alt": "István kitárja karját a zöld völgy és a kanyargó folyó felett.",
+      "caption": "Ez a domboldalon készült portré szerepelt István eredeti WordPress-oldalának nyitólapján. Az emlékoldal nyitóképén ugyanez a felvétel látható, új égbolttal a domboldal fölött."
     },
     "it": {
-      "alt": "István apre le braccia sopra una valle verde attraversata da un fiume sinuoso."
+      "alt": "István apre le braccia sopra una valle verde attraversata da un fiume sinuoso.",
+      "caption": "Questo ritratto in collina apriva il sito WordPress di István. La pagina iniziale del sito commemorativo riprende la fotografia originale con un nuovo cielo sopra il pendio."
     },
     "es": {
-      "alt": "István abre los brazos sobre un valle verde por el que serpentea un río."
+      "alt": "István abre los brazos sobre un valle verde por el que serpentea un río.",
+      "caption": "Este retrato en la ladera aparecía en la portada del sitio original de István en WordPress. La portada del sitio dedicado a su memoria conserva esa fotografía con un cielo nuevo sobre la ladera."
     },
     "de": {
-      "alt": "István breitet oberhalb eines grünen Tals mit einem gewundenen Fluss die Arme aus."
+      "alt": "István breitet oberhalb eines grünen Tals mit einem gewundenen Fluss die Arme aus.",
+      "caption": "Dieses Porträt am Hang war das Titelbild von Istváns ursprünglicher WordPress-Website. Die Startseite der Gedenkseite zeigt dieselbe Aufnahme mit einem neuen Himmel über dem Hang."
     },
     "fr": {
-      "alt": "István ouvre grand les bras au-dessus d’une vallée verdoyante traversée par une rivière sinueuse."
+      "alt": "István ouvre grand les bras au-dessus d’une vallée verdoyante traversée par une rivière sinueuse.",
+      "caption": "Ce portrait à flanc de colline figurait sur la page d’accueil du site WordPress d’István. Le site qui lui rend hommage reprend cette photographie avec un nouveau ciel au-dessus de la colline."
     },
     "ro": {
-      "alt": "István își deschide larg brațele deasupra unei văi verzi prin care șerpuiește un râu."
+      "alt": "István își deschide larg brațele deasupra unei văi verzi prin care șerpuiește un râu.",
+      "caption": "Acest portret de pe coasta dealului apărea pe pagina de pornire a site-ului WordPress al lui István. Site-ul dedicat memoriei sale păstrează fotografia originală, cu un cer nou deasupra dealului."
     }
   },
   "/images/gallery/271.webp": {

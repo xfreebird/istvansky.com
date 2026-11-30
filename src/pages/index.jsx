@@ -10,7 +10,7 @@ import VinylPlayer from '../components/VinylPlayer';
 import releases from '@site/content/music-releases.json';
 import styles from '../css/meadow.module.css';
 
-const meadow = '/images/flower-crown-meadow.webp';
+const portrait = '/images/istvan-hillside-sky.webp';
 
 const featuredReleases = releases.filter(release => release.featured);
 const performances = [
@@ -23,14 +23,14 @@ export default function Home() {
   return (
     <Layout wrapperClassName="memorial-page" title={t('homeTitle')} description={t('homeDescription')}>
       <Head>
-        <meta property="og:image" content={'https://www.istvansky.com' + meadow} />
-        <meta name="twitter:image" content={'https://www.istvansky.com' + meadow} />
+        <meta property="og:image" content={'https://www.istvansky.com' + portrait} />
+        <meta name="twitter:image" content={'https://www.istvansky.com' + portrait} />
       </Head>
       <main>
         <section className={styles.memorial} aria-labelledby="artist-name">
           <picture>
-            <source media="(max-width: 620px)" srcSet="/images/flower-crown-meadow-mobile.webp" width="900" height="1600" />
-            <img className={styles.meadow} src={meadow} width="1536" height="1024" alt={t('meadowAlt')} fetchPriority="high" />
+            <source media="(max-width: 620px)" srcSet="/images/istvan-hillside-sky-mobile.webp" width="900" height="1600" />
+            <img className={styles.portrait} src={portrait} width="1536" height="1024" alt={t('portraitAlt')} fetchPriority="high" />
           </picture>
           <div className={styles.sky}>
             <span className={styles.emblem} role="img" aria-label={t('emblem')} />
