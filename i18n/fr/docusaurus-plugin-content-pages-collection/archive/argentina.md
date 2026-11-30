@@ -23,7 +23,7 @@ Isvan Sky.
 
 ## Concert à Buenos Aires
 
-Istvan Sky Voice Healing and Angelic Chants Concert
+Concert de chants de guérison et de chants angéliques d’István Sky
 
 Vendredi 22 mars à 20 h 30. Auditorio San Rafael, Ramallo 2606, Buenos Aires. [Lieu](https://maps.app.goo.gl/nkdqykyYtxpyH2mz8).
 

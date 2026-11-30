@@ -17,7 +17,7 @@ lang: de
 
 Datum, Beginn: 1. Dezember um 14: 00
 Standort:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Veranstaltungszentrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Originale Veranstaltung auf Facebook](https://www.facebook.com/events/929464517432973)
 
 Wach auf, meine schönen Leute!
@@ -37,7 +37,7 @@ Lichtkonzert in Szeged
 
 Datum: 1. Dezember 14:00
 Standort:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Veranstaltungszentrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Originale Veranstaltung auf Facebook](https://www.facebook.com/events/929464517432973)
 
 Weck meine schönen Leute auf!

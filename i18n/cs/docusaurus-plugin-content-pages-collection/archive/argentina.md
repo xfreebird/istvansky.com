@@ -23,7 +23,7 @@ Isvan Sky.
 
 ## Koncert v Buenos Aires
 
-Istvan Sky Voice Healing and Angelic Chants Concert
+Koncert Istvána Skye s léčivými a andělskými zpěvy
 
 Pátek, 22. března ve20:30. Auditorio San Rafael, Ramallo 2606, Buenos Aires. [Umístění](https://maps.app.goo.gl/nkdqykyYtxpyH2mz8).
 

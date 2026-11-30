@@ -68,7 +68,7 @@ Ostatní činnosti:
 
 - pěší turistika a výlety v krásné horské a horské přírodě
 - koupání v jezeře Balaton
-- buddhist Peace Stupa
+- Buddhistická stúpa míru
 - teplá voda lázně & wellness návštěva
 
 Těším se na kouzelný čas s tebou.

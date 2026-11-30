@@ -18,7 +18,7 @@ lang: hu
 Időpont, kezdés: 2019. október 22-én 17 órakor
 Helyszín:
 [Békéscsaba, Szégyhenyi Liget Körösök Völgye Látogatóközpont](https://goo.gl/maps/kvyC6wQD3wYqnz5BA)
-[Original event on Facebook](https://www.facebook.com/events/725091351235269/)
+[Az eredeti esemény a Facebookon](https://www.facebook.com/events/725091351235269/)
 
 Ébredj fel gyönyörű népem!
 

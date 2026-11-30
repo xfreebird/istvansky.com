@@ -4,15 +4,15 @@ const matter = require('gray-matter');
 const legacyRedirects = require('./legacy-redirects');
 const archiveText = require('../content/locale/archive-ui.json');
 
-async function loadPage(relativePath, sourceDir, translatedDir) {
+async function loadPage(section, file, sourceDir, translatedDir) {
   if (translatedDir) {
     try {
-      return await fs.readFile(path.join(translatedDir, relativePath), 'utf8');
+      return await fs.readFile(path.join(translatedDir, section, file), 'utf8');
     } catch (error) {
-      if (error.code !== 'ENOENT') throw error;
+      if (error.code !== 'ENOENT' || section === 'archive') throw error;
     }
   }
-  return fs.readFile(path.join(sourceDir, relativePath), 'utf8');
+  return fs.readFile(path.join(sourceDir, section, file), 'utf8');
 }
 
 async function readEntries(sourceDir, translatedDir, locale) {
@@ -20,7 +20,10 @@ async function readEntries(sourceDir, translatedDir, locale) {
   for (const section of ['pages', 'archive']) {
     const files = await fs.readdir(path.join(sourceDir, section));
     for (const file of files.filter(name => /\.mdx?$/.test(name)).sort()) {
-      const {data, content} = matter(await loadPage(path.join(section, file), sourceDir, translatedDir));
+      const {data, content} = matter(await loadPage(section, file, sourceDir, translatedDir));
+      if (section === 'archive' && translatedDir && (data.lang !== locale || !content.trim())) {
+        throw new Error(`Missing ${locale} translation in archive/${file}`);
+      }
       if (!data.slug || !data.title) throw new Error('Missing slug or title in ' + file);
       if (data.kind === 'index' || data.slug.startsWith('/category/') || /^\/2017\/(?:\d+\/)*$/.test(data.slug)) continue;
       const text = [data.description, content].filter(Boolean).join(' ').replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')

@@ -151,13 +151,13 @@ Autóbusszal: Uzsa vasútállomás elnevezésű buszmegállóig kell közlekedni
 
 GPS: É. 46.9139343308 K. 17.3216414452
 
-![A group at a music workshop](pathname:///wp-content/uploads/2022/05/WhatsApp-Image-2022-03-01-at-01.18.37.jpeg)
+![Egy zenei műhely résztvevői](pathname:///wp-content/uploads/2022/05/WhatsApp-Image-2022-03-01-at-01.18.37.jpeg)
 
 ## A tanítókról
 
 ### Jeszenszki István Sky
 
-[About István Sky](/about/)
+[István Sky életéről](/about/)
 
 Istvan Sky (Jeszenszki István) magyar zenész és zeneszerző. Zene iránti vonzalma gyerekkorából ered, sokat köszönhet családjának kiváltképp édesanyjának. Inspirációit tőle és az őt körülvevő természetből merítette. Fiatalon utazott el Indiába, hogy indiai és tibeti művészektől és mesterektől tanulhasson. 1990-ben a híres sarod mester Smt. Sharan Rani tanítványa lett Új-Delhiben. 15 évet töltött mestere mellett, ahol összetett zenei és spirituális zeneművészetet tanult (ének, tabla, sarod) valamint elsajátított egy széleskörű szemléletmódot az orientális életformáról és filozófiáról. István meghívott művészként és tanítóként részt vett számos nemzetközi koncerten, workshopon, fesztiválon kiemelve ezek közül a híres World Music Fesztivált, Új-Delhiben. Turnézott világszerte Singapore-tól Mexikóig, teltházas koncertekkel Indiában, Svájcban, Ausztriában és Magyarországon.
 

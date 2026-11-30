@@ -68,7 +68,7 @@ Otras actividades:
 
 - senderismo y viajes en la hermosa montaña y naturaleza de las tierras altas
 - bañarse en el lago Balaton
-- buddhist Peace Stupa
+- Estupa budista de la Paz
 - agua caliente spa tardía visita
 
 Esperando un momento mágico contigo.

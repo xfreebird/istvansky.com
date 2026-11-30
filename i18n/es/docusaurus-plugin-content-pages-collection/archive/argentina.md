@@ -17,13 +17,13 @@ La gira en Instagram [@istvanskyargentina](https://www.instagram.com/istvanskyar
 
 Los espero en el círculo de cantos.
 
-With Peace and Love,
+Con paz y amor,
 
 Isvan Sky.
 
 ## Concierto en Buenos Aires
 
-Istvan Sky Voice Healing and Angelic Chants Concert
+Concierto de cantos sanadores y angelicales de István Sky
 
 Viernes 22 de marzo, 20.30 hs. Auditorio San Rafael, Ramallo 2606, Ciudad de Buenos Aires. [Ubicación](https://maps.app.goo.gl/nkdqykyYtxpyH2mz8).
 

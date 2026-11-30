@@ -134,7 +134,7 @@ Turistické atrakce v okolí:
 - Keszthely 22 km: Festetický hrad, Keszthely hory s mnoha exkurzí, Plavby, Pláž, Lidové kostýmy Dětské muzeum, Marzipan muzeum, Muzeum maďarských vynálezců, Cadillac Museum
 - Kis Balaton
 - Zříceniny římské pevnosti Fenekpuszta
-- Georgikon Major Museum
+- Zemědělské muzeum Georgikon
 - Termální lázně a lázně v oblasti: Hévíz, Sárvár, Zalakaros, Kehidakustány
 - Existují jezdecké stáje v oblasti: Nemesvita, Gyulakeszi, Sümeg
 

@@ -10,12 +10,7 @@ kind: event
 
 Pachamama Healing Concert in the Deepforest.
 
-<section lang="hu">
-
-Gyógyító szerének és varàzsdalok Nagy szeretettel vàrunk Benneteket
-Helyszín Mecsekszabølcs Szabolcs emlékpark
-
-</section>
+A warm welcome to an evening of healing chants and songs at Szabolcs Memorial Park in Mecsekszabolcs.
 
 [Szabolcs emlékpark](https://goo.gl/maps/BdjboGzt5y2TyvENA) · [Original event on Facebook](https://www.facebook.com/events/716624355438547/)
 

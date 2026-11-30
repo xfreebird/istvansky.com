@@ -37,6 +37,14 @@ En sus talleres enseñaba antiguas técnicas vocales de la música popular. A tr
 
 ![István sonríe con una corona de flores moradas en la cabeza.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Una corona tejida con flores moradas.")
 
+## Bajo el viejo nogal {#portraits-and-remembrance}
+
+Cuando Origo visitó a István en 2014, tomó la guitarra bajo el viejo nogal de su jardín. Le preguntaron cómo había descubierto su voz y recordó a su madre. Cantaba cuando estaba triste y cuando estaba contenta. De niño, él quería cantar con ella. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+Dos años después, Csilla Benedek lo entrevistó para Bukaresti Rádió. Había actuado con Eszter Tóth y Pablo Arellano, pero en la conversación destacó el regalo que para él suponía el silencio. La emisora conserva la grabación. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Tras su muerte, sus amigos de la ciudad alemana de Greiz dieron a una pequeña plaza el nombre de Istvanplatz. István había visto un primer diseño del monumento. El proyecto incorpora una piedra recogida cerca de su yurta en Hungría. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## Para seguir leyendo {#further-reading}
 
 - [Leer una entrevista con István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

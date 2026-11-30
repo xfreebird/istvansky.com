@@ -37,6 +37,14 @@ Lors d’un atelier, on découvre d’anciennes techniques de chant populaire. �
 
 ![István sourit, une couronne de fleurs violettes sur la tête.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Une couronne tressée de fleurs violettes.")
 
+## Sous le vieux noyer {#portraits-and-remembrance}
+
+Lors d’une visite d’Origo en 2014, István a pris sa guitare sous le vieux noyer de son jardin. À la question de savoir comment il avait trouvé sa voix, il a évoqué sa mère. Elle chantait dans la joie comme dans la peine et, enfant, il voulait chanter avec elle. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+Deux ans plus tard, Csilla Benedek l’a interrogé pour Bukaresti Rádió. Il avait joué avec Eszter Tóth et Pablo Arellano, mais c’est du silence qu’il parlait comme d’un cadeau. L’émission est toujours disponible à l’écoute. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Après sa mort, ses amis de Greiz, en Allemagne, ont donné le nom d’Istvanplatz à une petite place. István avait vu une première esquisse du monument. Une pierre trouvée près de sa yourte en Hongrie fait partie du projet. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## Pour aller plus loin {#further-reading}
 
 - [Lire un entretien avec István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

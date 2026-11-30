@@ -196,6 +196,7 @@
   white-space: nowrap;
 }
 
+.concert,
 .films {
   margin-top: clamp(3.5rem, 7vw, 6rem);
 }
@@ -269,8 +270,8 @@
   text-underline-offset: .16em;
 }
 
-.releases:has(input[value="track"]:checked) [data-series-format="album"],
-.releases:has(input[value="album"]:checked) [data-series-format="track"] {
+.catalogue:has(input[value="track"]:checked) [data-series-format="album"],
+.catalogue:has(input[value="album"]:checked) [data-series-format="track"] {
   display: none;
 }
 

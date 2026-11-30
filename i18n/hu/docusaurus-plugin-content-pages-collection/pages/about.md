@@ -37,6 +37,14 @@ Műhelyfoglalkozásain régi népi énektechnikákat adott át. A hagyományos d
 
 ![István lila virágkoszorúval a fején mosolyog.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Lila virágokból font koszorú.")
 
+## Az öreg diófa alatt {#portraits-and-remembrance}
+
+Amikor 2014-ben az Origo felkereste Istvánt, a kert öreg diófája alatt gitárt vett a kezébe. Arra a kérdésre, hogy hogyan talált rá a hangjára, az édesanyjáról mesélt. Akár bánatos volt, akár örült, énekelt, a kis István pedig vele akart énekelni. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+Két évvel később Benedek Csilla beszélgetett vele a Bukaresti Rádió számára. István Tóth Eszterrel és Pablo Arellanóval lépett fel, az interjúban mégis a csendet emelte ki mint ajándékot. Az adás ma is meghallgatható. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Halála után barátai a németországi Greiz egyik kis terét róla nevezték el. István még látta az Istvanplatzra tervezett emlékmű egyik korai változatát. A tervben egy kő is helyet kapott magyarországi jurtája mellől. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## További olvasnivalók {#further-reading}
 
 - [Interjú Istvánnal](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

@@ -17,13 +17,6 @@ Când umbli prin pădure și dai peste un izvor, așază-te lângă el și ascul
 
 Cu drag, István
 
-<section lang="hu">
-
-Amikor az erdőn jársz, és rábukkansz valahol egy forrásra, ülj le melléje csöndesen és figyelj. Nagyon csöndes légy, és akkor hallani fogod a zöld ruhás tündérke hangját a surranó vízből. Ha pedig jó füled van, és érted az erdő nyelvét, akkor meghallhatod azokat a csodaszép meséket, amiket a forrás, a csermely, a patak tündére elmond ilyenkor a fáknak.
-Várlak benneteket erre a titkos erdei mesére nagy boldogsàgban lesz részetek.
-
-</section>
-
 [Locul taberei](https://goo.gl/maps/15nWhKg6WocJqi977)
 
 ## Program

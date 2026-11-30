@@ -37,6 +37,14 @@ V dielni sa dozviete o starovekej ľudovej speváckej technike. Prostredníctvom
 
 ![István sa usmieva pod korunou fialových kvetov.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Fialové kvety utkané do koruny.")
 
+## Pod starým orechom {#portraits-and-remembrance}
+
+Keď v roku 2014 prišla za Istvánom redakcia Origa, vzal pod starým orechom v záhrade do rúk gitaru. Na otázku, ako objavil svoj hlas, si zaspomínal na matku. Spievala v radosti aj v smútku a on sa k nej ako dieťa chcel pridať. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+O dva roky neskôr s ním Csilla Benedek nahrala rozhovor pre Bukaresti Rádió. Vystupoval s Eszter Tóth a Pablom Arellanom, no v rozhovore hovoril aj o tichu ako o dare. Reláciu si možno stále vypočuť. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Po jeho smrti pomenovali priatelia v nemeckom Greizi malé námestie na jeho pamiatku Istvanplatz. István ešte videl prvý návrh pamätníka. Súčasťou projektu je kameň z okolia jeho jurty v Maďarsku. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## Ďalšie čítanie {#further-reading}
 
 - [Prečítajte si rozhovor s Istvánom](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

@@ -129,10 +129,10 @@ Krekerd tôm có một tòa nhà chính với nhà bếp và phòng ăn, một n
 
 Những nơi để viếng thăm gần đây:
 
-- Sümeg, 9 km: Sümeg Castle.
+- Sümeg, 9 km: lâu đài Sümeg.
 - Tapolca, 12km: Tapolca Lake Cave and Lake Tapolca.
 - Balatonedics, 12 km: bãi biển, Bảo tàng Châu Phi và sân golf.
-- Zalaszántó, 15 km: Peace Stupa.
+- Zalaszántó, 15 km: Bảo tháp Hòa Bình.
 - Szigliget, 21 km: bãi biển, Szigliget Castle và thị trấn cũ.
 - Keszthely, 22 km: Festetics Palace, đang đi bộ trên đường mòn ở Keszthely Hills, du lịch trên thuyền, bãi biển, Folk Costlume Doll Museum, Marzipan Museum, Museum of Hungarys and Cadillac Museum.
 - Kis-Balaton.

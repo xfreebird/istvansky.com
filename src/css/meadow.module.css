@@ -106,10 +106,6 @@ html[dir='rtl'] .textLink > span {display: inline-block; transform: scaleX(-1);}
 html:is(:lang(ar), :lang(fa), :lang(hi)) :is(.life, .recordings, .memories, .performances) h2 {
   line-height: 1.35;
 }
-.platform {
-  font-size: 1.03rem;
-  color: #355e6b;
-}
 .textLink {
   display: inline-flex;
   align-items: center;

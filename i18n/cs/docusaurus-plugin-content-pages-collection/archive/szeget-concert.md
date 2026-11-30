@@ -17,7 +17,7 @@ lang: cs
 
 Datum, start: 1. prosinec ve 14: 00
 Umístění:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Kulturní centrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Původní událost na Facebooku](https://www.facebook.com/events/929464517432973)
 
 Probuďte se, moji krásní lidé!
@@ -37,7 +37,7 @@ Szeged Osvětlovací koncert
 
 Datum: 1. prosince 14: 00
 Umístění:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Kulturní centrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Původní událost na Facebooku](https://www.facebook.com/events/929464517432973)
 
 Probuď mé krásné lidi!

@@ -6,7 +6,7 @@ kind: event
 
 **12–17 July 2022 · Uzsa, Hungary**
 
-[Magyar nyelvű program](/kerekerdoelvonulas/)
+[Updated retreat programme](/kerekerdoelvonulas/)
 
 ![István playing outdoors in the original retreat banner](pathname:///wp-content/uploads/2022/02/WEB-event-portal-ENG-2.jpg)
 

@@ -59,7 +59,7 @@ Actividad de la noche: tibetan Bowl meditación / viaje de sonido, meditación s
 - 13-14h Break (fruto y té)
 - 14-17h Taller de tarde
 - 17-19h Comida / Cena
-- 20h Evening activity
+- 20:00 Actividad de la tarde
 
 ### Jueves 14 de julio
 
@@ -71,7 +71,7 @@ Actividad de la noche: tibetan Bowl meditación / viaje de sonido, meditación s
 - 13-14h Break (fruto y té)
 - 14-17h Taller de tarde
 - 17-19h Comida / Cena
-- 20h Evening activity
+- 20:00 Actividad de la tarde
 
 ### Viernes 15 de julio
 
@@ -83,7 +83,7 @@ Actividad de la noche: tibetan Bowl meditación / viaje de sonido, meditación s
 - 13-14h Break (fruto y té)
 - 14-17h Taller de tarde
 - 17-19h Comida / Cena
-- 20h Evening activity
+- 20:00 Actividad de la tarde
 
 ### Sábado 16 de julio
 
@@ -95,7 +95,7 @@ Actividad de la noche: tibetan Bowl meditación / viaje de sonido, meditación s
 - 13-14h Break (fruto y té)
 - 14-17h Taller de tarde
 - 17-19h Comida / Cena
-- 20h Evening activity
+- 20:00 Actividad de la tarde
 
 ### Domingo 17 de julio
 
@@ -122,19 +122,19 @@ Kerekerdő se encuentra en las montañas Keszthely, rodeado de bosque, 2.2 hect�
 
 El sitio contiene un edificio central con cocina y zona de comedor, una casa de huéspedes (con 9 habitaciones, sistema de calefacción central y baño privado a cada habitación), 14 bungalows de madera en una línea, un bloque de duchas y aseos, una casa de cristal de 100 m2 construido para actividades cubiertas, un escenario cubierto de 100 m2, una piscina, un pequeño parque infantil y un lago.
 
-[Aerial film of Kerekerdő](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
+[Vista aérea de Kerekerdő](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
 
 Atracciones turísticas en la zona:
 
 - Sümeg 9 km: Castillo de Sümeg
 - Tapolca 12 km: Cueva de Tavas en Tapolca, Lago Tapolca
 - Balatonederics 12 km: Playa, Africa Museum, Campo de golf
-- Zalaszántó 15 km: Peace Stupa
+- Zalaszántó 15 km: Estupa de la Paz
 - Szigliget 21 km: Playa, Castillo de Szigliget, Ciudad Vieja
 - Keszthely 22 km: Festetics Castle, Keszthely Mountains con muchas rutas de excursión, Cruceros, Playa, Folk Costume Baby Museum, Marzipan Museum, Museum of Hungarian Inventors, Cadillac Museum
 - Kis Balaton
 - Ruinas de la fortaleza romana de Fenékpuszta
-- Georgikon Major Museum
+- Museo Agrícola Georgikon
 - Baños termales y spas en la zona: Hévíz, Sárvár, Zalakaros, Kehidakustány
 - Hay caballerizas en la zona: Nemesvita, Gyulakeszi, Sümeg
 

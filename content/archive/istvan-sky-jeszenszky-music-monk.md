@@ -58,4 +58,4 @@ At Szentbékkálla Öreghegy in his secluded centre I step in when István Sky J
 
 *Written by Zoltán Csörgő. Translated by Gabor Gyarmati.*
 
-[Read the Hungarian interview](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
+[Read the original interview in Hungarian](pathname:///hu/2017/08/13/spiritual-singing-and-instrumental-workshop/#magyar-hírek-istván-sky-gyógyító-zenéről)

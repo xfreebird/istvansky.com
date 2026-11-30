@@ -15,12 +15,7 @@ WELCOME to a special event in Szentbékkálla – Öreghegy.
 Let’s come together with Istvan Sky music and feel the healing power of nature in Mongolian 💓 Yurt.
 LOVE, Istvan
 
-<section lang="hu">
-
-István ismét otthonába, egy különleges jurtakoncertre vár, ahol gyógyító zenéje a természet tisztaságával párosul. Tapasztald meg a zene és a természet erejét. Tűz, víz, föld, levegő, tér és a Szeretet.
-Megközelítés Szentbékkálla kék turistajelzés, utolsó ház a kilátó felé vezető úton.
-
-</section>
+István invited listeners into his home for a yurt concert celebrating nature through music: fire, water, earth, air, space and love. To reach the yurt, follow the blue trail from Szentbékkálla. It is the last house on the way to the lookout.
 
 ![István playing his instrument inside the yurt](pathname:///wp-content/uploads/2019/08/05-1.jpg)
 

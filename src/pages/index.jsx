@@ -52,10 +52,7 @@ export default function Home() {
 
         <section className={styles.recordings} id="bandcamp" aria-labelledby="bandcamp-heading">
           <Reveal className={styles.recordingHead}>
-            <div>
-              <PlatformLink className={styles.platform} platform="bandcamp" aria-label={t('bandcampCatalogue')} />
-              <h2 id="bandcamp-heading">{t('selected')}</h2>
-            </div>
+            <h2 id="bandcamp-heading">{t('selected')}</h2>
             <Link className={styles.textLink} to="/music/">{t('exploreAll', {count: releases.length})} <span aria-hidden="true">→</span></Link>
           </Reveal>
           <ul className={styles.recordGrid}>
@@ -69,6 +66,7 @@ export default function Home() {
           </ul>
           <Reveal as="nav" aria-label={t('streamingServices')} className={styles.streams}>
             <span>{t('alsoListen')}</span>
+            <PlatformLink platform="bandcamp" aria-label={t('bandcampCatalogue')} />
             {streamingPlatforms.map(platform => <PlatformLink key={platform} platform={platform} />)}
           </Reveal>
         </section>

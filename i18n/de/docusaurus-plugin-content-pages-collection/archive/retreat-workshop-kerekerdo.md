@@ -129,12 +129,12 @@ Turistische Attraktionen in der Gegend:
 - Sümeg 9 km: Schloss Sümeg
 - Tapolca 12 km: Tavas Höhle in Tapolca, Lake Tapolca
 - Balatonederics 12 km: Strand, Afrikamuseum, Golfplatz
-- Zalaszántó 15 km: Peace Stupa
+- Zalaszántó 15 km: Friedensstupa
 - Szigliget 21 km: Strand, Schloss Szigliget, Altstadt
 - Keszthely 22 km: Festetics Castle, Keszthely Mountains mit vielen Ausflugsrouten, Kreuzfahrten, Strand, Folk Kostüm Baby Museum, Marzipan Museum, Museum der ungarischen Erfinder, Cadillac Museum
 - Ki Balaton
 - Ruinen der römischen Festung Fenékpuszta
-- Georgikon Major Museum
+- Landwirtschaftsmuseum Georgikon
 - Thermalbäder und Spas in der Umgebung: Hévíz, Sárvár, Zalakaros, Kehidakustány
 - Es gibt Reitställe in der Gegend: Nemesvita, Gyulakeszi, Sümeg
 

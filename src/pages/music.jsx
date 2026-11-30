@@ -32,15 +32,14 @@ for (const release of releases) {
   if (!series.has(release.series)) {
     const entry = {series: release.series, parts: []};
     series.set(release.series, entry);
-    catalogue.push(entry);
+    if (entry.series !== 'moscowConcert') catalogue.push(entry);
   }
   series.get(release.series).parts.push(release);
 }
 for (const entry of series.values()) entry.parts.sort((a, b) => a.part - b.part);
 
-function ReleaseCard({release, eager = false}) {
+function ReleaseCard({release, eager = false, heading: Heading = 'h3'}) {
   const {t} = useMusicLocale();
-  const Heading = release.series ? 'h4' : 'h3';
   return (
     <Reveal as="li" data-format={release.type} data-recording-card="">
       <ReleaseCoverLink release={release} className={styles.release}>
@@ -58,6 +57,7 @@ function ReleaseCard({release, eager = false}) {
 
 export default function Music() {
   const {t} = useMusicLocale();
+  const moscow = series.get('moscowConcert');
   return (
     <Layout title={t('musicTitle')} description={t('musicDescription')}>
       <main className={styles.catalogue}>
@@ -91,7 +91,7 @@ export default function Music() {
                 <section aria-labelledby={entry.series}>
                   <h3 id={entry.series}>{t(entry.series)}</h3>
                   <ol className={styles.seriesParts}>
-                    {entry.parts.map(part => <ReleaseCard key={part.url} release={part} />)}
+                    {entry.parts.map(part => <ReleaseCard key={part.url} release={part} heading="h4" />)}
                   </ol>
                 </section>
               </li>
@@ -117,6 +117,13 @@ export default function Music() {
             })}
           </div>
         </Reveal>
+
+        {moscow && <section className={styles.concert} data-series-format={moscow.parts[0].type} aria-labelledby={moscow.series}>
+          <div className={styles.sectionHeader}><h2 id={moscow.series}>{t(moscow.series)}</h2></div>
+          <ol className={styles.seriesParts}>
+            {moscow.parts.map(part => <ReleaseCard key={part.url} release={part} />)}
+          </ol>
+        </section>}
       </main>
     </Layout>
   );

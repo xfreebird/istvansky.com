@@ -129,7 +129,7 @@ Attrazioni turistiche nella zona:
 - Sümeg 9 km: Castello di Sümeg
 - Tapolca 12 km: Grotta di Tavas a Tapolca, Lago di Tapolca
 - Balatonederics 12 km: Spiaggia, Africa Museo, Campo da golf
-- Zalaszántó 15 km: Peace Stupa
+- Zalaszántó 15 km: Stupa della Pace
 - Szigliget 21 km: Spiaggia, Castello di Szigliget, Città Vecchia
 - Keszthely 22 km: Castello di Festetics, Keszthely Montagne con molte vie di escursione, Crociere, Spiaggia, Costume Folk Museo del bambino, Museo del Marzipan, Museo degli inventori ungheresi, Museo Cadillac
 - Kis Balaton

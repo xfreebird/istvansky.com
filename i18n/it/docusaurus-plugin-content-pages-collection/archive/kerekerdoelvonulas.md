@@ -132,12 +132,12 @@ Luoghi da visitare nelle vicinanze:
 - Sümeg, 9 km: Castello di Sümeg.
 - Tapolca, 12 km: Grotta del Lago di Tapolca e Lago di Tapolca.
 - Balatonederics, 12 km: spiaggia, Africa Museo e campo da golf.
-- Zalaszántó, 15 km: Peace Stupa.
+- Zalaszántó, 15 km: Stupa della Pace.
 - Szigliget, 21 km: spiaggia, Castello di Szigliget e la città vecchia.
 - Keszthely, 22 km: Palazzo Festetics, sentieri nelle colline di Keszthely, gite in barca, spiaggia, Museo della Bambola Costume Folk, Museo del Marzipan, Museo degli Inventori Ungheresi e Museo Cadillac.
 - Kis-Balaton.
 - Rovine della fortezza romana a Fenékpuszta.
-- Georgikon Farm Museum.
+- Museo agricolo Georgikon.
 - Bagni termali e spa a Hévíz, Sárvár, Zalakaros e Kehidakustány.
 - Equitazione stalle a Nemesvita, Gyulakeszi e Sümeg.
 

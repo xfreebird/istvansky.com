@@ -125,19 +125,19 @@ Kerekerdő ocupa 2.2 hectáreas de bosque en las colinas Keszthely. Su entorno f
 
 Kerekerdő tiene un edificio principal con cocina y comedor, una casa de huéspedes climatizada con nueve habitaciones en suite, 14 cabañas, una ducha y un bloque de aseo, una sala de eventos cubierta de 100 m2, un escenario cubierto de 100 m2, una piscina, un parque infantil y un estanque. El cortometraje de abajo ofrece una vista desde arriba.
 
-[Aerial film of Kerekerdő](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
+[Vista aérea de Kerekerdő](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
 
 Lugares a visitar cerca:
 
 - Sümeg, 9 km: Castillo de Sümeg.
 - Tapolca, 12 km: Cueva del Lago Tapolca y Lago Tapolca.
 - Balatonederics, 12 km: playa, Africa Museum y campo de golf.
-- Zalaszántó, 15 km: Peace Stupa.
+- Zalaszántó, 15 km: Estupa de la Paz.
 - Szigliget, 21 km: playa, Castillo de Szigliget y el casco antiguo.
 - Keszthely, 22 km: Festetics Palace, senderos para caminar en las Keszthely Hills, paseos en barco, playa, Folk Costume Doll Museum, Marzipan Museum, Museum of Hungarian Inventors y Cadillac Museum.
 - Kis-Balaton.
 - Ruinas de la fortaleza romana en Fenékpuszta.
-- Georgikon Farm Museum.
+- Museo Agrícola Georgikon.
 - Baños termales y spas en Hévíz, Sárvár, Zalakaros y Kehidakustány.
 - Establos en Nemesvita, Gyulakeszi y Sümeg.
 

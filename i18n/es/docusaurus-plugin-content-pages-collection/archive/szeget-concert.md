@@ -17,7 +17,7 @@ lang: es
 
 Fecha de inicio: 1 de diciembre a las 14: 00
 Ubicación:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Centro de eventos IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Evento original en Facebook](https://www.facebook.com/events/929464517432973)
 
 ¡Despierta, mi hermosa gente!
@@ -37,7 +37,7 @@ Concierto de la luz en Szeged
 
 Fecha: 1 de diciembre de 14:00
 Ubicación:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Centro de eventos IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Evento original en Facebook](https://www.facebook.com/events/929464517432973)
 
 ¡Despierten a mi gente hermosa!
@@ -50,6 +50,6 @@ Doy cálidamente esta invitación a la Ordenanza de la Luz Bendita.
 
 [Ver Mantra de Tara verde](https://www.youtube.com/watch?v=N5kXufD2iEY)
 
-[Watch Channeling from the Source – Forrás](https://www.youtube.com/watch?v=1bHzWoU19s4)
+[Ver Channeling from the Source – Forrás](https://www.youtube.com/watch?v=1bHzWoU19s4)
 
 [Mira István Sky Shaman Canalización](https://www.youtube.com/watch?v=Buv7uxmriu8)

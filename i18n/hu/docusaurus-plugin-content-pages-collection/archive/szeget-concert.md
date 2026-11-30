@@ -18,7 +18,7 @@ lang: hu
 Időpont, kezdés: december 1 14 órakor
 Helyszín:
 [IH Rendezvényközpont](https://goo.gl/maps/RF3wWT29iUP6qB63A)
-[Original event on Facebook](https://www.facebook.com/events/929464517432973)
+[Az eredeti esemény a Facebookon](https://www.facebook.com/events/929464517432973)
 
 Ébredj fel gyönyörű népem!
 

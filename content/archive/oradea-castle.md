@@ -12,24 +12,6 @@ kind: event
 
 [Original event on Facebook](https://www.facebook.com/events/665560047265821/)
 
-<section lang="hu">
-
-## Fény szertartás
-
-Helyszín: [Nagyvárad, Vár, 2-es Keleti kapu, M épület, alagsor](https://goo.gl/maps/RbSAr87a4oZNVyi68)
-2019. október 24-én 18 óra
-
-Ébredj fel gyönyörű népem!
-
-Minden ember életében eljön az a pillanat, amikor fel szeretne ébredni és igazán tisztán
-szeretne látni.
-Őszinte lenni magához, a létezéshez és újra át szeretné élni a hétköznapi csodákat, mint egy gyermek. Ez az érzékelés művészete, szeretetben lenni minden lénnyel, és tisztelni az Életet, amit ajándékba kaptunk.
-Szeretettel adom közre ezt meghívót az áldott FÉNY-SZERtartásra.
-
-Legyetek nagyon Boldogok!
-
-</section>
-
 ## Light Ceremony
 
 Location: [Oradea Fortress, East Gate 2, Building M, Basement](https://goo.gl/maps/RbSAr87a4oZNVyi68)
@@ -42,19 +24,3 @@ To be honest to himself, to exist and again to live the mundane miracles as a ch
 I warmly give this invitation to the Blessed Light Ordinance.
 
 Be very happy!
-
-<section lang="ro">
-
-## Ceremonia Luminii
-
-Loc: [Cetatea Oradea, Poarta de est 2, Clădire M, subsol](https://goo.gl/maps/RbSAr87a4oZNVyi68)
-2019, 24 Octombrie ora 18:00
-
-În viața fiecăruia vine un moment în care vrem să ne trezim și să vedem cu adevărat!”
-
-A fii sincer cu tine însuți, să vrei să simti minunile de zi cu zi – arta percepției prin a iubi toate ființele și de a onora Viața pe care am primit-o în Dar!
-Lansez cordial această invitație la o ceremonie binecuvântă a LUMINII!
-Vă aștept cu mult drag!
-Fiți foarte fericiți!
-
-</section>

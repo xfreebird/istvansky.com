@@ -23,6 +23,11 @@
   margin: 0;
   max-width: 49ch;
 }
+.cover .dates {
+  margin-block: -.3rem 1.15rem;
+  font-size: 1.03rem;
+  color: #54656a;
+}
 .cover img {
   display: block;
   width: 100%;

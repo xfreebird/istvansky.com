@@ -68,7 +68,7 @@ Sonstige Tätigkeiten:
 
 - Wandern und Ausflüge in der schönen Berg- und Hochland-Natur
 - Baden im Balatonsee
-- Buddhist Peace Stupa
+- Buddhistische Friedensstupa
 - Whirlpool & Wellness Besuch
 
 Ich freue mich auf eine magische Zeit mit Ihnen.

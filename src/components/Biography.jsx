@@ -1,4 +1,5 @@
 import React, {useEffect, useRef, useState} from 'react';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import reader from './Reader.module.css';
 import styles from './Biography.module.css';
 
@@ -40,9 +41,19 @@ function ChapterNavigation({toc, label}) {
 }
 
 export default function Biography({title, description, contentsLabel, toc, children}) {
+  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const date = new Intl.DateTimeFormat(currentLocale, {dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory'});
   return <main className={styles.book}>
     <header className={styles.cover}>
-      <div><h1>{title}</h1><p>{description}</p></div>
+      <div>
+        <h1>{title}</h1>
+        <p className={styles.dates}>
+          <time dateTime="1962-11-10">{date.format(new Date('1962-11-10'))}</time>
+          {' – '}
+          <time dateTime="2024-07-13">{date.format(new Date('2024-07-13'))}</time>
+        </p>
+        <p>{description}</p>
+      </div>
       <img src="/images/istvan-biography.webp" width="840" height="560" alt="" />
     </header>
     <div className={styles.readingLayout}>

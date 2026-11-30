@@ -37,6 +37,14 @@ Trong một hội thảo bạn biết về những kỹ thuật ca hát dân gia
 
 ![István mỉm cười dưới vương miện hoa tím.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Hoa tím được dệt thành vương miện.")
 
+## Dưới gốc óc chó già {#portraits-and-remembrance}
+
+Khi Origo đến thăm năm 2014, István cầm đàn ghi-ta dưới gốc cây óc chó già trong vườn. Được hỏi ông bắt đầu ca hát thế nào, ông kể về mẹ. Dù vui hay buồn, bà đều hát, và từ nhỏ ông đã muốn hát cùng bà. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+Hai năm sau, Csilla Benedek thu âm cuộc trò chuyện với ông cho Bukaresti Rádió. Ông từng biểu diễn cùng Eszter Tóth và Pablo Arellano, nhưng khi nói về điều mình trân quý, ông lại nhắc đến sự tĩnh lặng. Đài vẫn lưu bản ghi để thính giả nghe lại. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Sau khi ông qua đời, bạn bè ở thành phố Greiz của Đức đã đặt tên một quảng trường nhỏ là Istvanplatz để tưởng nhớ ông. István từng xem bản thiết kế ban đầu của đài tưởng niệm. Dự án còn có một hòn đá lấy từ gần căn lều du mục của ông ở Hungary. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## Đọc thêm {#further-reading}
 
 - [Đọc một cuộc phỏng vấn với István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

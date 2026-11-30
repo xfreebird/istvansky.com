@@ -17,7 +17,7 @@ lang: sk
 
 Dátum, začiatok: 1. december o 14: 00
 Umiestnenie:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Kultúrne centrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Originálna udalosť na Facebooku](https://www.facebook.com/events/929464517432973)
 
 Zobuďte sa, moji prekrásni ľudia!
@@ -37,7 +37,7 @@ Osvietený koncert
 
 Dátum: 1. december 14:00
 Umiestnenie:
-[IH Event Center](https://goo.gl/maps/RF3wWT29iUP6qB63A)
+[Kultúrne centrum IH](https://goo.gl/maps/RF3wWT29iUP6qB63A)
 [Originálna udalosť na Facebooku](https://www.facebook.com/events/929464517432973)
 
 Zobuďte mojich krásnych ľudí!

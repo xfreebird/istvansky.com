@@ -132,7 +132,7 @@ Místa k návštěvě v blízkosti:
 - Sümeg, 9 km: hrad Sümeg.
 - Tapolca, 12 km: Tapolca Lake Cave a Lake Tapolca.
 - Balatonederics, 12 km: pláž, Africké muzeum a golfové hřiště.
-- Zalaszántó, 15 km: Peace Stupa.
+- Zalaszántó, 15 km: Stúpa míru.
 - Szigliget, 21 km: pláž, hrad Szigliget a staré město.
 - Keszthely, 22 km: Festetics Palace, pěší stezky v Keszthely Hills, výlety lodí, pláž, lidová kosmetické Doll Museum, Marzipan Museum, Muzeum maďarských vynálezců a Cadillac Museum.
 - Kiss-Balaton.

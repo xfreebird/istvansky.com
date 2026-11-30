@@ -127,14 +127,14 @@ V areáli sa nachádza centrálna budova s kuchyňou a jedálenským kútom, pen
 Turistické atrakcie v oblasti:
 
 - Sümeg 9 km: Zámok Sümeg
-- Tapolca 12 km: Tavas Cave in Tapolca, Lake Tapolca
+- Tapolca 12 km: jazerná jaskyňa a jazero v Tapolci
 - Balatonederics 12 km: Pláž, Africké múzeum, Golfové ihrisko
-- Zalaszántó 15 km: Peace Stupa
+- Zalaszántó 15 km: Stúpa mieru
 - Szigliget 21 km: Pláž, Zámok Szigliget, Staré Mesto
 - Keszthely 22 km: Festetický hrad, Keszthely Hory s mnohými výletnými trasami, Plavby, Pláž, Ľudové kostýmové múzeum, Marzipanské múzeum, Múzeum maďarských vynálezcov, Cadillac Museum
 - Kis Balaton
 - Zrúcaniny rímskej pevnosti Fenékpuszta
-- Georgikon Major Museum
+- Poľnohospodárske múzeum Georgikon
 - Termálne kúpele a kúpele v okolí: Hévíz, Sárvár, Zalakaros, Kehidakustány
 - V okolí sa nachádzajú jazdecké stajne: Nemesvita, Gyulakeszi, Sümeg
 

@@ -129,15 +129,15 @@ Kerekerdő má hlavnú budovu s kuchyňou a jedálňou, vyhrievaný penzión s d
 
 Miesta na návštevu v okolí:
 
-- Sümeg, 9 km: Sümeg Castle.
+- Sümeg, 9 km: hrad Sümeg.
 - Tapolca, 12 km: jaskyňa Tapolca a jazero Tapolca.
 - Balatonederics, 12 km: pláž, Africké múzeum a golfové ihrisko.
-- Zalaszántó, 15 km: Peace Stupa.
+- Zalaszántó, 15 km: Stúpa mieru.
 - Szigliget, 21 km: pláž, Zámok Szigliget a staré mesto.
 - Keszthely, 22 km: Festetics Palace, Turistické chodníky v Keszthely Hills, výlety loďou, pláž, Folk Costume Doll Museum, Marzipan Museum, Múzeum maďarských vynálezcov a Cadillac Museum.
 - Kis-Balaton.
 - Zrúcaniny rímskej pevnosti vo Fenékpuszte.
-- Georgikon Farm Museum.
+- Poľnohospodárske múzeum Georgikon.
 - Termálne kúpele a kúpele v Hévízi, Sárváre, Zalakarose a Kehidakustánoch.
 - Jazdecké stajne v Nemesvite, Gyulekeszi a Sümegu.
 

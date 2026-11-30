@@ -37,6 +37,14 @@ In seinen Workshops vermittelte er alte Gesangstechniken der Volksmusik. Anhand 
 
 ![István lächelt mit einem Kranz aus violetten Blumen auf dem Kopf.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Ein Kranz aus violetten Blüten.")
 
+## Unter dem alten Walnussbaum {#portraits-and-remembrance}
+
+Als Origo István 2014 besuchte, griff er unter dem alten Walnussbaum in seinem Garten zur Gitarre. Auf die Frage, wie er zum Singen gekommen sei, erzählte er von seiner Mutter. Sie sang, ob sie traurig oder fröhlich war, und schon als Kind wollte er mitsingen. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+Zwei Jahre später sprach Csilla Benedek für Bukaresti Rádió mit ihm. Er war mit Eszter Tóth und Pablo Arellano aufgetreten. Im Gespräch erzählte er auch, was für ein Geschenk die Stille für ihn war. Die Sendung ist im Archiv zu hören. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+
+Nach seinem Tod gaben Freunde einem kleinen Platz in Greiz den Namen Istvanplatz. Einen frühen Entwurf für das Denkmal hatte István noch gesehen. Zum Projekt gehört ein Stein, der in der Nähe seiner Jurte in Ungarn lag. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+
 ## Zum Weiterlesen {#further-reading}
 
 - [Interview mit István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)

@@ -1,5 +1,5 @@
 ---
-title: "Fényszertartás Szegeden"
+title: "Light Ceremony in Szeged"
 slug: /szeget-concert/
 mdx:
   format: mdx
@@ -10,27 +10,7 @@ kind: event
 
 ![István Sky outdoors in the forest](pathname:///wp-content/uploads/2019/10/bekescsaba-concert.jpg)
 
-<section lang="hu">
-
-## Magyar
-
-Időpont, kezdés: december 1 14 órakor
-Helyszín:
-[IH Rendezvényközpont](https://goo.gl/maps/RF3wWT29iUP6qB63A)
-[Original event on Facebook](https://www.facebook.com/events/929464517432973)
-
-Ébredj fel gyönyörű népem!
-
-Minden ember életében eljön az a pillanat, amikor fel szeretne ébredni és igazán tisztán
-szeretne látni.
-Őszinte lenni magához, a létezéshez és újra át szeretné élni a hétköznapi csodákat, mint egy gyermek. Ez az érzékelés művészete, szeretetben lenni minden lénnyel, és tisztelni az Életet, amit ajándékba kaptunk.
-Szeretettel adom közre ezt meghívót az áldott FÉNY-SZERtartásra.
-
-Legyetek nagyon Boldogok!
-
-</section>
-
-## English
+## István’s invitation
 
 Szeged Enlightening Concert
 

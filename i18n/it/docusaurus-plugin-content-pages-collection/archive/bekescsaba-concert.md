@@ -37,7 +37,7 @@ Concerto di Békéscsaba
 
 Data: 22 ottobre 17:00
 Posizione:
-[Békéscsaba, Körös Valley Visitor Centre](https://goo.gl/maps/kvyC6wQD3wYqnz5BA)
+[Békéscsaba, Centro visitatori della valle del Körös](https://goo.gl/maps/kvyC6wQD3wYqnz5BA)
 [Evento originale su Facebook](https://www.facebook.com/events/725091351235269/)
 
 Sveglia la mia bella gente!

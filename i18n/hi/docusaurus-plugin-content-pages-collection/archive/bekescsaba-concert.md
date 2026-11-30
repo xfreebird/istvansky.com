@@ -37,7 +37,7 @@ Békéscsaba कॉन्सर्ट
 
 तिथि: 22 अक्टूबर 17:00 बजे
 स्थान:
-[Békéscsaba, Körös Valley Visitor Centre](https://goo.gl/maps/kvyC6wQD3wYqnz5BA)
+[Békéscsaba, कोरोश घाटी आगंतुक केंद्र](https://goo.gl/maps/kvyC6wQD3wYqnz5BA)
 [फेसबुक पर मूल घटना](https://www.facebook.com/events/725091351235269/)
 
 मेरे सुंदर लोगों को जगाओ!

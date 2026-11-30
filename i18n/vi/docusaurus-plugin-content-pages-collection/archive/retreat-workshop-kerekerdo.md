@@ -106,7 +106,7 @@ Hoạt động buổi tối: cuộc hành trình suy ngẫm/âm thanh, trầm ng
 - 11-13h nghi lễ đóng cửa xung quanh đám cháy
 - 13h Farewell
 
-## Kiểu kết hợp
+## Các loại chỗ ở
 
 - Nhà khách: 2 giường, 3 giường và 4 phòng ngủ có phòng tắm riêng, chăn trải giường và vải lanh
 - Bungalow: 4 giường hoặc 5 tòa nhà gỗ bị xích dọc theo khu vực. Giấy và khăn trải giường được cung cấp. Có những phòng tắm nam và nữ trong một tòa nhà riêng biệt gần các ngôi nhà gỗ.
@@ -118,25 +118,25 @@ Hai bữa ăn chính hàng ngày gồm trà, trái cây và thức ăn nhẹ đ�
 
 ## Về vị trí
 
-Krekerd tôm sông nằm trong dãy núi Keszthely, bao quanh là rừng, 2.2 hectares. Đó là một nơi yên tĩnh tuyệt vời cho các trại tập yoga và rút lui do vị trí xa xôi của nó trong rừng. Khung cảnh ngay lập tức của khu vực này là một điểm đến tuyệt vời cho việc đi bộ và đi bộ trong rừng.
+Kerekerdő nằm trong dãy núi Keszthely, bao quanh là rừng, 2,2 hecta. Đó là một nơi yên tĩnh tuyệt vời cho các trại tập yoga và rút lui do vị trí xa xôi của nó trong rừng. Khung cảnh ngay lập tức của khu vực này là một điểm đến tuyệt vời cho việc đi bộ và đi bộ trong rừng.
 
 Nơi này có một tòa nhà trung tâm với nhà bếp và khu vực ăn uống, một nhà khách (với 9 phòng, hệ thống sưởi trung tâm và phòng tắm riêng cho mỗi phòng), 14 nhà gỗ trong một hàng, một dãy nhà tắm và nhà vệ sinh, một ngôi nhà bằng thép 100 mét được xây trong nhà kính cho các hoạt động trong nhà, một sân khấu rộng 100 phòng, một hồ bơi, một sân chơi nhỏ và một hồ nước.
 
-[Phim trên không KerekerdName](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
+[Phim trên không Kerekerdő](pathname:///wp-content/uploads/2022/02/kerekerdo-legivido-HD.mp4)
 
-Điểm thu hút của những người nổi loạn trong vùng:
+Các điểm tham quan trong vùng:
 
-- Sümeg 9 km: Sümeg Castle
-- Tapolca 12km: Tavas Cave in Tapolca, Lake Tapolca
-- Balatonedics 12km: Beach, Africa Museum, golf course
-- Zalaszántó 15 km: Peace Stupa
-- Szigliget 21 km: Beach, Szigliget Castle, Old Town
-- Keszthely 22km: Festetics Castle, Keszthely Mountains với nhiều lộ trình du lịch du lịch, các con đường, các con thuyền, bãi biển, Folk Costume Baby Museum, Marzipan Museum, Bảo tàng bảo tàng viện của các nhà phát minh Hungary, Bảo tàng Cadillac
-- Kis Balaton
-- Tàn tích của pháo đài La Mã ở Fenékpuszta
-- Viện bảo tàng tư vấn Georgikon
-- Nhà tắm nhiệt và spa trong vùng: Hévíz, Sávár, Zalakaros, Kehidakusány
-- Có những chuồng ngựa trong vùng: Nemesvita, Gyakepszi, Sümeg
+- Sümeg (9 km): lâu đài Sümeg.
+- Tapolca (12 km): hang hồ và hồ Tapolca.
+- Balatonederics (12 km): bãi tắm, Bảo tàng Châu Phi và sân gôn.
+- Zalaszántó (15 km): bảo tháp Hòa Bình.
+- Szigliget (21 km): bãi tắm, lâu đài và phố cổ.
+- Keszthely (22 km): cung điện Festetics, các tuyến đi bộ trên dãy núi Keszthely, du thuyền và bãi tắm. Thành phố còn có các bảo tàng về búp bê mặc trang phục dân gian, bánh hạnh nhân marzipan, các nhà phát minh Hungary và xe Cadillac.
+- Vùng hồ Kis-Balaton.
+- Tàn tích pháo đài La Mã ở Fenékpuszta.
+- Bảo tàng nông nghiệp Georgikon.
+- Suối khoáng và khu tắm nước nóng ở Hévíz, Sárvár, Zalakaros và Kehidakustány.
+- Các cơ sở cưỡi ngựa ở Nemesvita, Gyulakeszi và Sümeg.
 
 ## Làm thế nào để đến đó
 
