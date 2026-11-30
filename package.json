@@ -1,0 +1,36 @@
+{
+  "name": "istvan-sky-archive",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/plugin-content-pages": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@fontsource/baskervville": "5.3.0",
+    "@mdx-js/react": "3.1.1",
+    "bootstrap-icons": "1.13.2",
+    "gray-matter": "4.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 3 chrome versions",
+      "last 3 firefox versions",
+      "last 5 safari versions"
+    ]
+  }
+}

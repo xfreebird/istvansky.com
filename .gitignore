@@ -1,0 +1,9 @@
+node_modules/
+.docusaurus/
+build/
+.DS_Store
+.env*
+*.p8
+*.pem
+*.sql
+*.tar.gz

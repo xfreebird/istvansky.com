@@ -1,0 +1,90 @@
+.memorial {margin: 0; color: #643718;}
+.sky {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-height: clamp(415px, 34.25vw, 545px);
+  padding: clamp(18px, 1.8vw, 32px) 20px clamp(22px, 2vw, 36px);
+  background: #fff2ce url('/images/sunlit-paper.webp') center / 100% 100% no-repeat;
+  text-align: center;
+}
+.emblem {
+  display: block;
+  width: clamp(138px, 15.4vw, 235px);
+  height: auto;
+  aspect-ratio: 373 / 372;
+}
+.dedication, .sky h1, .listen {font-style: italic; font-weight: 400;}
+.dedication {font-size: clamp(1.45rem, 2.05vw, 2rem); line-height: 1.22; margin: .35rem 0 0;}
+.sky h1 {
+  color: inherit;
+  font-size: clamp(5rem, 7.7vw, 8.2rem);
+  letter-spacing: -.035em;
+  line-height: 1.02;
+  margin: 0 0 clamp(.8rem, 1.5vw, 1.5rem);
+}
+.listen {
+  color: #884111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.65rem, 1.1vw, 1.2rem);
+  min-height: 46px;
+  font-size: clamp(1.15rem, 1.85vw, 1.9rem);
+  line-height: 1.25;
+  text-decoration: none;
+}
+.listen:hover {color: #69300e; text-decoration: underline; text-underline-offset: .25em;}
+.playIcon {
+  width: clamp(35px, 3.3vw, 51px);
+  aspect-ratio: 1;
+  flex: 0 0 auto;
+  background: currentColor;
+  mask: url('bootstrap-icons/icons/play-circle.svg') center / contain no-repeat;
+}
+.meadow {
+  display: block;
+  width: 100%;
+  height: min(53vw, 1000px);
+  object-fit: cover;
+  object-position: 50% 37%;
+}
+.life {
+  width: min(100% - 3rem, 76rem);
+  margin: clamp(2.75rem, 6vw, 6rem) auto;
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+.life h2 {font-size: clamp(2.3rem, 4.2vw, 4.4rem); font-style: italic; line-height: 1.05; margin: 0; text-wrap: balance;}
+.life p {font-size: clamp(1.1rem, 1.4vw, 1.4rem); line-height: 1.6;}
+.life .filmCredit {color: #874516; font-size: 1rem; margin: 0 0 .65rem;}
+.life .originalTitle {margin: .45rem 0 1.2rem; font-style: italic;}
+.life a {text-decoration: underline; text-underline-offset: .2em;}
+.life figure {margin: 0; min-width: 0;}
+.life figcaption {margin-top: .65rem;}
+@media (max-width: 760px) {
+  .life {grid-template-columns: 1fr; gap: 1.4rem;}
+}
+.player {
+  border: 0;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  width: min(94vw, 60rem);
+  max-height: 92dvh;
+  background: #fff8ed;
+  color: #582f19;
+}
+.player::backdrop {background: rgb(39 25 18 / 85%);}
+body:has(.player[open]) {overflow: hidden;}
+.controls {display: flex; align-items: center; gap: 1rem; justify-content: space-between; margin-bottom: 1rem;}
+.controls h2 {font-weight: 400; font-size: clamp(1.2rem, 3vw, 1.9rem); line-height: 1.2; margin: 0;}
+.controls button {color: inherit; background: transparent; border: 1px solid currentColor; min-height: 44px; padding: .35rem .8rem; font: inherit; cursor: pointer;}
+.player p {margin: 1rem 0 0;}
+@media (max-width: 620px) {
+  .sky {min-height: 350px; padding-inline: 1rem;}
+  .sky h1 {font-size: clamp(4.2rem, 18vw, 5.7rem);}
+  .listen {font-size: clamp(1rem, 4.2vw, 1.35rem);}
+  .meadow {height: auto; object-position: center;}
+}

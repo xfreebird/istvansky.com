@@ -1,0 +1,91 @@
+# Apache configuration for the static Bluehost document root.
+DirectoryIndex index.html index.xml
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^home/?$ / [R=301,L]
+RewriteRule ^feed/(?:rss2/?)?$ /feed/index.xml [L]
+RewriteRule ^comments/feed/?$ /comments/feed/index.xml [L]
+# Subscribers may still use WordPress query URLs.
+RewriteCond %{QUERY_STRING} (^|&)p=292(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/09/17/the-best-music-and-singing/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=286(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/08/28/istvan-sky-jeszenszky-music-monk/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=132(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/08/13/spiritual-singing-and-instrumental-workshop/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)cat=8(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /category/interview/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)cat=4(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /category/teaching/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)cat=1(&|$)
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /category/uncategorized/feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed)(&|$)
+RewriteRule ^(?:index\.php)?$ /feed/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)feed=comments-(rss|rss2)(&|$)
+RewriteRule ^(?:index\.php)?$ /comments/feed/ [R=301,L,QSD]
+
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1697(&|$)
+RewriteRule ^(?:index\.php)?$ /argentina/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1659(&|$)
+RewriteRule ^(?:index\.php)?$ /1659-2/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1391(&|$)
+RewriteRule ^(?:index\.php)?$ /retreat-workshop-kerekerdo/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1366(&|$)
+RewriteRule ^(?:index\.php)?$ /kerekerdoelvonulas/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1302(&|$)
+RewriteRule ^(?:index\.php)?$ /jelentkezes/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1268(&|$)
+RewriteRule ^(?:index\.php)?$ /book-your-retreat/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1136(&|$)
+RewriteRule ^(?:index\.php)?$ /to-register/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=1002(&|$)
+RewriteRule ^(?:index\.php)?$ /retreat-workshop/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=926(&|$)
+RewriteRule ^(?:index\.php)?$ /bali-healing-2020/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=879(&|$)
+RewriteRule ^(?:index\.php)?$ /szeget-concert/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=841(&|$)
+RewriteRule ^(?:index\.php)?$ /oradea-castle/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=812(&|$)
+RewriteRule ^(?:index\.php)?$ /bekescsaba-concert/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=747(&|$)
+RewriteRule ^(?:index\.php)?$ /shamanic-retreat/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=687(&|$)
+RewriteRule ^(?:index\.php)?$ /yurt-concert/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=653(&|$)
+RewriteRule ^(?:index\.php)?$ /pachamama-pecs-concert/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=413(&|$)
+RewriteRule ^(?:index\.php)?$ /my-account/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=352(&|$)
+RewriteRule ^(?:index\.php)?$ /newsletter/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=240(&|$)
+RewriteRule ^(?:index\.php)?$ /240-2/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=206(&|$)
+RewriteRule ^(?:index\.php)?$ /photos/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=128(&|$)
+RewriteRule ^(?:index\.php)?$ /ashram/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=108(&|$)
+RewriteRule ^(?:index\.php)?$ /contact/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=98(&|$)
+RewriteRule ^(?:index\.php)?$ /donate/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=76(&|$)
+RewriteRule ^(?:index\.php)?$ /about/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=63(&|$)
+RewriteRule ^(?:index\.php)?$ /tour-dates/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=47(&|$)
+RewriteRule ^(?:index\.php)?$ / [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=292(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/09/17/the-best-music-and-singing/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=286(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/08/28/istvan-sky-jeszenszky-music-monk/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=132(&|$)
+RewriteRule ^(?:index\.php)?$ /2017/08/13/spiritual-singing-and-instrumental-workshop/ [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} (^|&)s=([^&]*)(&|$)
+RewriteRule ^(?:index\.php)?$ /archive/?q=%2 [R=302,L,NE]
+</IfModule>
