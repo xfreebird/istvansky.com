@@ -1,15 +1,29 @@
 import React, {useRef, useState} from 'react';
-import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
+import archiveText from '@site/content/locale/archive-ui.json';
+import galleryText from '@site/content/locale/gallery-text.json';
 import photographs from '@site/content/gallery.json';
 import styles from './Reader.module.css';
 
+export function photoAnchor(photo) {
+  return 'photo-' + photo.thumbnail.split('/').pop().replace(/\.webp$/, '');
+}
+
 export default function Gallery() {
-  const {withBaseUrl} = useBaseUrlUtils();
+  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const {collectAnchor} = useBrokenLinks();
+  const copy = archiveText[currentLocale];
+  const photos = photographs.map(photo => {
+    const anchor = photoAnchor(photo);
+    collectAnchor(anchor);
+    return {...photo, ...galleryText[photo.thumbnail]?.[currentLocale], anchor};
+  });
   const dialog = useRef(null);
   const closeButton = useRef(null);
   const origin = useRef(null);
   const [selected, setSelected] = useState(null);
-  const current = photographs[selected];
+  const current = photos[selected];
 
   function openPhoto(event, index) {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
@@ -27,17 +41,17 @@ export default function Gallery() {
 
   return (
     <>
-      <ul className={styles.grid} aria-label="Photographs from István’s archive">
-        {photographs.map((photo, index) => (
-          <li key={photo.src}>
-            <a href={withBaseUrl(photo.src)} onClick={event => openPhoto(event, index)} aria-haspopup="dialog">
-              <img src={withBaseUrl(photo.thumbnail)} alt={photo.alt} width={photo.width} height={photo.height}
+      <ul className={styles.grid} aria-label={copy.gallery}>
+        {photos.map((photo, index) => (
+          <li key={photo.src} id={photo.anchor}>
+            <a href={photo.src} onClick={event => openPhoto(event, index)} aria-haspopup="dialog">
+              <img src={photo.thumbnail} alt={photo.alt} width={photo.width} height={photo.height}
                 decoding="async" loading={index < 3 ? 'eager' : 'lazy'} />
             </a>
           </li>
         ))}
       </ul>
-      <dialog ref={dialog} className={styles.viewer} aria-label="Photograph viewer"
+      <dialog ref={dialog} className={styles.viewer} aria-label={copy.viewer}
         onClose={() => {
           setSelected(null);
           origin.current?.focus();
@@ -49,19 +63,19 @@ export default function Gallery() {
         }}>
         <div className={styles.viewerBar}>
           <span aria-live="polite" aria-atomic="true">
-            {current && 'Photograph ' + (selected + 1) + ' of ' + photographs.length}
+            {current && copy.position.replace('{current}', selected + 1).replace('{total}', photos.length)}
           </span>
-          <button ref={closeButton} type="button" onClick={() => dialog.current.close()}>Close</button>
+          <button ref={closeButton} type="button" onClick={() => dialog.current.close()}>{copy.close}</button>
         </div>
         {current && (
           <figure className={styles.enlargement}>
-            <img src={withBaseUrl(current.src)} alt={current.alt} width={current.width} height={current.height} />
+            <img src={current.src} alt={current.alt} width={current.width} height={current.height} />
             {current.caption && <figcaption>{current.caption}</figcaption>}
           </figure>
         )}
         <div className={styles.viewerBar}>
-          <button type="button" onClick={() => move(-1)}>Previous</button>
-          <button type="button" onClick={() => move(1)}>Next</button>
+          <button type="button" onClick={() => move(-1)}>{copy.previous}</button>
+          <button type="button" onClick={() => move(1)}>{copy.next}</button>
         </div>
       </dialog>
     </>

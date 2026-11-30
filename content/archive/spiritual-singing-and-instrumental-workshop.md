@@ -8,7 +8,7 @@ kind: article
 
 **13 August 2017** · [Teaching](/category/teaching/)
 
-![István seated with instruments inside the ashram](pathname:///wp-content/uploads/2017/08/ashram_.jpg)
+![A musician seated among instruments and candles in the round, white-walled ashram.](pathname:///wp-content/uploads/2017/08/ashram_.jpg "Inside Surya Sangita Ashram.")
 
 We are sitting in the garden of Istvan’s Surya Sangita Ashram, in the shade of an old walnut tree. All around us peace and quiet. Then he takes his guitar and breaks the silence with song.
 
@@ -35,6 +35,8 @@ We are sitting in the garden of Istvan’s Surya Sangita Ashram, in the shade of
 **What do you teach to anyone who goes to the Surya Sangita Ashram?**
 
 “First of all, I urge you to cast off your fears. Leave at home the kind of defense, constant control, and fear with which you have traveled so far. Arrive at the site, among the flowers and caress them. Just sit in the grass and feel this divine state. Arrive into the sanctuary. Then I ask you to forgive yourself and others. Step inside the shrine and meditate. Listen to the sound of cosmic creation, return to the womb. Be reborn without pain, sadness or any kind of compliance. Just listen, be the witness, the observer. Do not judge, just listen, flow with the nature, wave with the wind. Just be in the moment, just be. Become who you are. Then start singing the sounds of the chakras. Because the chakras have not only colors, they have voices too.”
+
+![István turns toward the pond, a frame drum resting in his lap.](pathname:///wp-content/uploads/2019/05/WhatsApp-Image-2019-05-05-at-21.38.24.jpeg "At the water’s edge, beside the yellow irises.")
 
 **How are your songs born?**
 

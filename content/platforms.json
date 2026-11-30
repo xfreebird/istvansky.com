@@ -1,0 +1,44 @@
+{
+  "bandcamp": {
+    "name": "Bandcamp",
+    "url": "https://istvansky.bandcamp.com/music",
+    "logoWidth": 637,
+    "logoHeight": 100
+  },
+  "facebook": {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/istvanskyspiritual",
+    "logoWidth": 560,
+    "logoHeight": 100
+  },
+  "youtube": {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/channel/UColJKcjFMJPzAS9R9rcZWkA",
+    "logoWidth": 465,
+    "logoHeight": 100
+  },
+  "instagram": {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/istvansky1/",
+    "logoWidth": 452,
+    "logoHeight": 100
+  },
+  "spotify": {
+    "name": "Spotify",
+    "url": "https://open.spotify.com/artist/3ASrFORWae2H8quuvPPcdm",
+    "logoWidth": 366,
+    "logoHeight": 100
+  },
+  "appleMusic": {
+    "name": "Apple Music",
+    "url": "https://music.apple.com/us/artist/istvan-sky/965794026",
+    "logoWidth": 533,
+    "logoHeight": 100
+  },
+  "deezer": {
+    "name": "Deezer",
+    "url": "https://www.deezer.com/artist/7523014",
+    "logoWidth": 356,
+    "logoHeight": 100
+  }
+}

@@ -1,0 +1,43 @@
+.player {display: inline-flex; max-width: 100%; align-items: center; justify-content: center; gap: .95rem; text-align: start; color: #13384e;}
+.toggle {
+  flex: none; position: relative; display: grid; place-items: center;
+  width: clamp(3.7rem, 5.1vw, 5.25rem); aspect-ratio: 1; padding: 0;
+  background: none; border: 0; border-radius: 50%; cursor: pointer;
+}
+.disc {
+  position: relative; display: grid; width: 100%; height: 100%; place-items: center; border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 1.5px, rgb(222 228 230 / 20%) 1.7px 2px, transparent 2.4px 3.25px),
+    conic-gradient(from 25deg, #192329, #53616a 12%, #152028 26%, #141a1e 54%, #61717a 65%, #19262d 81%, #192329);
+  box-shadow: 0 2px 4px rgb(15 35 45 / 22%);
+}
+.disc img {width: 36%; height: 36%; object-fit: cover; border-radius: 50%;}
+.disc::after {content: ''; position: absolute; width: 4%; height: 4%; background: #132e3e; border-radius: 50%;}
+@media (prefers-reduced-motion: no-preference) {
+  .disc {animation: spin 6s linear infinite; animation-play-state: paused;}
+  .disc[data-playing='true'] {animation-play-state: running;}
+}
+@keyframes spin {to {transform: rotate(1turn);}}
+.control {
+  position: absolute; right: -.1em; bottom: -.08em;
+  width: 1.55rem; aspect-ratio: 1; display: grid; place-items: center;
+  border-radius: 50%; background: #153748; box-shadow: 0 0 0 2px #c1d9ec;
+}
+.control::after {
+  content: ''; width: 74%; aspect-ratio: 1; background: white;
+  --icon: url('bootstrap-icons/icons/play-fill.svg');
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+.control[data-playing='true']::after {--icon: url('bootstrap-icons/icons/pause-fill.svg');}
+@media (forced-colors: active) {
+  .toggle {border: 1px solid ButtonText;}
+  .control {forced-color-adjust: none; background: ButtonFace; outline: 1px solid ButtonText;}
+  .control::after {background: ButtonText;}
+}
+.track {min-width: 0;}
+.track strong {display: block; font-weight: 570; font-size: clamp(1.04rem, 1.55vw, 1.42rem); line-height: 1.2;}
+.progress {display: flex; align-items: center; min-height: 30px; gap: .55rem;}
+.progress input {flex: 1 1 7rem; width: 7rem; min-width: 2rem; height: 24px; margin: 0; accent-color: #1c4960; cursor: pointer;}
+.progress span {white-space: nowrap; font-variant-numeric: tabular-nums; font-size: .84rem; font-weight: 500;}
+.track audio[controls] {display: block; max-width: 100%; margin-top: .3rem;}
+.fallback {display: inline-block; color: inherit; text-decoration: underline;}

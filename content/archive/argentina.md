@@ -1,103 +1,103 @@
 ---
-title: "István Sky en Argentina"
+title: István Sky in Argentina
 slug: /argentina/
-lang: es
+lang: en
 kind: event
 ---
 
-**22 de marzo – 7 de abril de 2024 · Argentina**
+**22 March – 7 April 2024 · Argentina**
 
-![István Sky con los brazos abiertos ante una pared de piedra](pathname:///wp-content/uploads/2017/08/pyr.jpg)
+![István Sky with his arms outstretched in front of a stone wall](pathname:///wp-content/uploads/2017/08/pyr.jpg)
 
-Amigos de Sudamérica: con alegría y amor, anuncio una nueva gira por Argentina, un país de seres y naturalezas maravillosas. Pronto volveremos a re-unirnos.
+Friends of South America, with joy and love I announce another tour of Argentina, a country of wonderful people and nature. Soon we will come together again.
 
-Estaré compartiendo un concierto, dos workshops y un retiro de tres días con ustedes en esta misión del despertar del amor y la sanación en este planeta a través de mis cantos, músicas, meditaciones, respiraciones, danzas, caminatas, silencios, círculos, fuegos… Los invito a unirse conmigo en esta nueva misión de Luz en Argentina.
+I will share a concert, two workshops and a three-day retreat with you on this mission to awaken love and healing on our planet through my songs, music, meditations, breathing, dances, walks, silences, circles and fires. I invite you to join me on this new mission of light in Argentina.
 
-La gira en Instagram [@istvanskyargentina](https://www.instagram.com/istvanskyargentina) o mi cuenta principal [@istvansky](https://www.instagram.com/istvansky).
+Follow the tour on Instagram at [@istvanskyargentina](https://www.instagram.com/istvanskyargentina) or on my main account, [@istvansky](https://www.instagram.com/istvansky).
 
-Los espero en el círculo de cantos.
+I look forward to seeing you in the singing circle.
 
 With Peace and Love,
 
 Isvan Sky.
 
-## Concierto en Buenos Aires
+## Concert in Buenos Aires
 
 Istvan Sky Voice Healing and Angelic Chants Concert
 
-Viernes 22 de marzo, 20.30 hs. Auditorio San Rafael, Ramallo 2606, Ciudad de Buenos Aires. [Ubicación](https://maps.app.goo.gl/nkdqykyYtxpyH2mz8).
+Friday, 22 March at 20:30. Auditorio San Rafael, Ramallo 2606, Buenos Aires. [Location](https://maps.app.goo.gl/nkdqykyYtxpyH2mz8).
 
-## Workshop en Buenos Aires
+## Workshop in Buenos Aires
 
-Domingo 24 de marzo de 9.30 a 19.30 hs
+Sunday, 24 March, 09:30–19:30
 
-[@tierrafirmeOK](https://www.instagram.com/tierrafirmeok/) (El Remanso KM 70 Ruta 8, Capilla del Señor)
+[@tierrafirmeOK](https://www.instagram.com/tierrafirmeok/) (El Remanso, km 70 on Route 8, Capilla del Señor)
 
-- Entrenamiento Healing voice y cantos tibetanos
-- Dinámicas con respiración y sonidos
-- Práctica de cantos armónicos
-- Baño de sonidos con cuencos de cuarzo
-- Experiencia meditativa en un bosque
-- Círculo de fuego
+- Healing voice training and Tibetan chants
+- Exercises with breath and sound
+- Overtone singing practice
+- Sound bath with crystal singing bowls
+- Meditation in the forest
+- Fire circle
 
-![Sala circular con cojines y una claraboya en forma de estrella](pathname:///wp-content/uploads/2023/09/1691750128936-min-scaled.jpg)
+![A circular room with cushions and a star-shaped skylight](pathname:///wp-content/uploads/2023/09/1691750128936-min-scaled.jpg)
 
-![Pabellón de madera entre los árboles](pathname:///wp-content/uploads/2023/09/1691750563776-min-scaled.jpg)
+![A wooden pavilion among the trees](pathname:///wp-content/uploads/2023/09/1691750563776-min-scaled.jpg)
 
-![Personas sentadas en círculo en el pabellón](pathname:///wp-content/uploads/2023/09/1691750563643-min-scaled.jpg)
+![People seated in a circle in the pavilion](pathname:///wp-content/uploads/2023/09/1691750563643-min-scaled.jpg)
 
-![Vista exterior del pabellón junto al bosque](pathname:///wp-content/uploads/2023/09/1691750129004-min.jpg)
+![The outside of the pavilion beside the forest](pathname:///wp-content/uploads/2023/09/1691750129004-min.jpg)
 
-## Workshop en Mar del Plata
+## Workshop in Mar del Plata
 
-Sábado 30 de marzo de 9.30 a 19.30 hs
+Saturday, 30 March, 09:30–19:30
 
-[Espacio de Luz](https://www.instagram.com/espaciodeluz_mdp/) (Barrio Colinalegre junto a Ruta 88) [UBICACION](https://www.google.com/maps?q=-38.011265,-57.6789874)
+[Espacio de Luz](https://www.instagram.com/espaciodeluz_mdp/) (Barrio Colinalegre, near Route 88). [Location](https://www.google.com/maps?q=-38.011265,-57.6789874).
 
-- Entrenamiento Healing voice y cantos tibetanos
-- Dinámicas con respiración y sonidos
-- Práctica de cantos armónicos
-- Baño de sonidos con cuencos de cuarzo
-- Experiencia meditativa en un bosque alejado de la ciudad
-- Círculo de fuego de cierre
+- Healing voice training and Tibetan chants
+- Exercises with breath and sound
+- Overtone singing practice
+- Sound bath with crystal singing bowls
+- Meditation in a forest away from the city
+- Closing fire circle
 
-![Cúpula iluminada al anochecer](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-2-min.jpg)
+![A dome lit up at dusk](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-2-min.jpg)
 
-![Entrada hexagonal entre los árboles](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-3-min.jpg)
+![A hexagonal entrance among the trees](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-3-min.jpg)
 
-![Pradera y árboles en Espacio de Luz](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-min.jpg)
+![Meadow and trees at Espacio de Luz](pathname:///wp-content/uploads/2023/09/Imagen-de-WhatsApp-2023-08-29-a-las-12.51.41-min.jpg)
 
-## Retiro en Centro Umepay, Sierras de Córdoba
+## Retreat at Centro Umepay in the Sierras de Córdoba
 
-4 al 7 de abril 2024 (después de Semana Santa)
+4–7 April 2024, after Holy Week
 
 [@centroumepay](https://www.instagram.com/centroumepay/?hl=es) / [centroumepay.com](https://www.centroumepay.com)
 
-- Masterclass de cantos tibetanos y mantras
-- Respiración y músicas de 7beats (“hearthbeats”)
-- Danzas en movimiento con cantos y respiraciones
-- Baño de sonidos con cuencos de cuarzo
-- Circulo meditativo sonoro en la playa frente al río y el bosque
-- Caminatas de silencio en la naturaleza
-- Cantos en círculo en fuego en la noche
-- Clases matinales de Tantra Yoga por [@lucianaorit](https://www.instagram.com/lucianaorit/)
+- Masterclass in Tibetan chants and mantras
+- Breathing and music in seven beats (“hearthbeats”)
+- Dance and movement with singing and breathwork
+- Sound bath with crystal singing bowls
+- A sound meditation circle on the beach facing the river and forest
+- Silent walks in nature
+- Singing around the fire at night
+- Morning Tantra Yoga classes with [@lucianaorit](https://www.instagram.com/lucianaorit/)
 
-![Camino de madera hacia la sala del retiro](pathname:///wp-content/uploads/2023/09/DSC00223-min-scaled.jpg)
+![Wooden path leading to the retreat hall](pathname:///wp-content/uploads/2023/09/DSC00223-min-scaled.jpg)
 
-![Sala circular de madera vacía](pathname:///wp-content/uploads/2023/09/DSC00139-min-scaled.jpg)
+![An empty circular wooden hall](pathname:///wp-content/uploads/2023/09/DSC00139-min-scaled.jpg)
 
-![Río rodeado de vegetación](pathname:///wp-content/uploads/2023/09/oSHaFsBg-min.jpg)
+![A river surrounded by greenery](pathname:///wp-content/uploads/2023/09/oSHaFsBg-min.jpg)
 
-![Comedor con techos de madera en Centro Umepay](pathname:///wp-content/uploads/2023/09/DSC00412-min-scaled.jpg)
+![A dining room with a wooden ceiling at Centro Umepay](pathname:///wp-content/uploads/2023/09/DSC00412-min-scaled.jpg)
 
-![Plato de comida servido durante el retiro](pathname:///wp-content/uploads/2023/09/DSC00249-min.jpg)
+![A meal served during the retreat](pathname:///wp-content/uploads/2023/09/DSC00249-min.jpg)
 
-![Habitación con paredes blancas y azules](pathname:///wp-content/uploads/2023/09/DSC00821-min.jpg)
+![A room with white and blue walls](pathname:///wp-content/uploads/2023/09/DSC00821-min.jpg)
 
-![Cabaña entre las colinas](pathname:///wp-content/uploads/2023/09/DSC00058-min-scaled.jpg)
+![A cabin among the hills](pathname:///wp-content/uploads/2023/09/DSC00058-min-scaled.jpg)
 
-![Agua del río entre rocas](pathname:///wp-content/uploads/2023/09/5JYeScdw-min.jpg)
+![River water flowing between rocks](pathname:///wp-content/uploads/2023/09/5JYeScdw-min.jpg)
 
-## Ejemplo Retiro Istvan Sky
+## An example of an Istvan Sky retreat
 
-[Ver el taller de voz en Bali, 2020](https://www.youtube.com/watch?v=GHlNqQ-ZRgU)
+[Watch the 2020 voice workshop in Bali](https://www.youtube.com/watch?v=GHlNqQ-ZRgU)

@@ -12,6 +12,8 @@ He talks about the secrets of the healing sounds like this: “The healing sound
 
 “The longing soul is like a butterfly flying over the flowers of a huge garden. In its aspiration to be fully satisfied in its brief existence, sometimes gets lost among colors, shapes, loves and pains. And it only realize its endless search when notices that on the essence of all that exists, itself and the flowers are one. The Essence of Everything has no name. The existence of Everything which owns a name is an illusion.”
 
+![István sits cross-legged in an open field, wearing saffron and white.](pathname:///wp-content/uploads/2017/08/IMG_0548.png "István at rest in an open field.")
+
 Thank you for this music inspiration……Ezequiel Belchior
 
 [Cosmic Ritual Dance from the Sky](https://istvansky.bandcamp.com/track/cosmic-ritual-dance-from-the-sky)

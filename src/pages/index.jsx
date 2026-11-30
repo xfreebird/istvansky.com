@@ -1,68 +1,101 @@
-import React, {useRef, useState} from 'react';
+import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Film from '../components/Film';
+import useMusicLocale from '../components/musicLocale';
+import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
+import Reveal from '../components/Reveal';
+import VinylPlayer from '../components/VinylPlayer';
+import releases from '@site/content/music-releases.json';
 import styles from '../css/meadow.module.css';
 
-const meadow = '/images/istvan-meadow-restored.webp';
-const recording = 'https://www.youtube.com/watch?v=roTqa0EaZM4';
+const meadow = '/images/flower-crown-meadow.webp';
+
+const featuredReleases = releases.filter(release => release.featured);
+const performances = [
+  {id: 'YiD7B1uclYc', title: 'Divine Love Chanting with Magic Hang Drum'},
+  {id: 'Aetp_ac2xV8', title: 'Fényünnep · Szeged, 2019'},
+];
 
 export default function Home() {
-  const [playing, setPlaying] = useState(false);
-  const player = useRef(null);
-  const trigger = useRef(null);
-  const closeButton = useRef(null);
-
-  function begin(event) {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !player.current?.showModal) return;
-    event.preventDefault();
-    setPlaying(true);
-    player.current.showModal();
-    closeButton.current.focus();
-  }
-
+  const {t, locale} = useMusicLocale();
   return (
-    <Layout wrapperClassName="memorial-page" title="In memory of Istvan Sky" description="Remembering Jeszenszky István through his music, his photographs, and the places where he lived and played.">
+    <Layout wrapperClassName="memorial-page" title={t('homeTitle')} description={t('homeDescription')}>
       <Head>
         <meta property="og:image" content={'https://www.istvansky.com' + meadow} />
         <meta name="twitter:image" content={'https://www.istvansky.com' + meadow} />
       </Head>
       <main>
         <section className={styles.memorial} aria-labelledby="artist-name">
-          <img className={styles.meadow} src={meadow} width="1536" height="1024" alt="István standing with open arms in a wildflower meadow, with hills behind him." fetchPriority="high" />
+          <picture>
+            <source media="(max-width: 620px)" srcSet="/images/flower-crown-meadow-mobile.webp" width="900" height="1600" />
+            <img className={styles.meadow} src={meadow} width="1536" height="1024" alt={t('meadowAlt')} fetchPriority="high" />
+          </picture>
           <div className={styles.sky}>
-            <span className={styles.emblem} role="img" aria-label="Flower of Life" />
-            <p className={styles.dedication}>In memory of</p>
+            <span className={styles.emblem} role="img" aria-label={t('emblem')} />
+            <p className={styles.dedication}>{t('dedication')}</p>
             <h1 id="artist-name">Istvan Sky</h1>
-            <a className={styles.listen} href={recording} onClick={begin} ref={trigger}>
-              <span className={styles.playIcon} aria-hidden="true" />
-              <span>Listen to The Song of the Butterfly</span>
-            </a>
+            <VinylPlayer />
           </div>
         </section>
-        <section className={styles.life} id="documentary" aria-labelledby="documentary-heading">
-          <div>
-            <p className={styles.filmCredit}>A documentary by Szilárd Horváth</p>
-            <h2 id="documentary-heading">The Man Who Heals with Music</h2>
-            <p className={styles.originalTitle} lang="hu">Az ember, aki zenével gyógyít</p>
-            <p>István learned music from his family and from nature. This Hungarian-language film visits him near the forest where he lived and made music.</p>
-            <Link to="/about/">Read István’s story</Link>
+        <Reveal as="section" className={styles.life} id="documentary" aria-labelledby="documentary-heading">
+          <div className={styles.filmText}>
+            <p className={styles.credit}>{t('documentaryBy')}</p>
+            <h2 id="documentary-heading">{t('documentaryTitle')}</h2>
+            {locale !== 'hu' && <p className={styles.originalTitle} lang="hu">Az ember, aki zenével gyógyít</p>}
+            <p>{t('documentaryDescription')}</p>
+            <Link className={styles.textLink} to="/about/">{t('readStory')} <span aria-hidden="true">→</span></Link>
           </div>
-          <Film id="l8Xc2amoUz8" title="The Man Who Heals with Music" poster="/films/l8Xc2amoUz8.jpg" start={1} alwaysShowWatchLink />
+          <Film id="l8Xc2amoUz8" title={t('documentaryTitle')} start={1} editorial alwaysShowWatchLink />
+        </Reveal>
+
+        <section className={styles.recordings} id="bandcamp" aria-labelledby="bandcamp-heading">
+          <Reveal className={styles.recordingHead}>
+            <div>
+              <PlatformLink className={styles.platform} platform="bandcamp" aria-label={t('bandcampCatalogue')} />
+              <h2 id="bandcamp-heading">{t('selected')}</h2>
+            </div>
+            <Link className={styles.textLink} to="/music/">{t('exploreAll', {count: releases.length})} <span aria-hidden="true">→</span></Link>
+          </Reveal>
+          <ul className={styles.recordGrid}>
+            {featuredReleases.map(release => <Reveal as="li" key={release.url}>
+              <a className={styles.record} href={release.url} aria-label={t('listenBandcamp', {title: release.title})}>
+                <img src={release.cover} loading="lazy" width="500" height="500" alt="" />
+                <div><h3>{release.title}</h3><span>{release.year}</span></div>
+              </a>
+            </Reveal>)}
+          </ul>
+          <Reveal as="nav" aria-label={t('streamingServices')} className={styles.streams}>
+            <span>{t('alsoListen')}</span>
+            {streamingPlatforms.map(platform => <PlatformLink key={platform} platform={platform} />)}
+          </Reveal>
+        </section>
+
+        <Reveal as="section" className={styles.memories} id="facebook" aria-labelledby="facebook-heading">
+          <img className={styles.pond} src="/wp-content/uploads/2019/05/WhatsApp-Image-2019-05-05-at-21.38.21.jpeg"
+            alt={t('pondAlt')} width="1280" height="960" loading="lazy" />
+          <div className={styles.memoryText}>
+            <PlatformLink className={styles.platform} platform="facebook" aria-label={t('facebookProfile')} />
+            <h2 id="facebook-heading">{t('photographs')}</h2>
+            <p>{t('meadowStory')}</p>
+            <a className={styles.textLink} href="https://www.facebook.com/photo/?fbid=1567736936593002">{t('originalPost')} <span aria-hidden="true">↗</span></a>
+            <Link className={styles.textLink} to="/photos/">{t('browsePhotos')} <span aria-hidden="true">→</span></Link>
+          </div>
+        </Reveal>
+        <section className={styles.performances} id="youtube" aria-labelledby="youtube-heading">
+          <Reveal className={styles.recordingHead}>
+            <h2 id="youtube-heading">{t('channel')}</h2>
+            <PlatformLink className={styles.textLink} platform="youtube" href="https://www.youtube.com/channel/UColJKcjFMJPzAS9R9rcZWkA/videos" action="allVideosOn" />
+          </Reveal>
+          <div className={styles.performancesGrid}>
+            {performances.map(({id, title}) => <Reveal key={id}>
+              <Film id={id} title={title} editorial />
+              <h3>{title}</h3>
+            </Reveal>)}
+          </div>
         </section>
       </main>
-      <dialog className={styles.player} ref={player} aria-labelledby="recording-title" onClose={() => {
-        setPlaying(false);
-        trigger.current?.focus();
-      }}>
-        <div className={styles.controls}>
-          <h2 id="recording-title">The Song of the Butterfly</h2>
-          <button type="button" ref={closeButton} onClick={() => player.current.close()}>Close</button>
-        </div>
-        {playing && <iframe className="film-frame" src="https://www.youtube-nocookie.com/embed/roTqa0EaZM4?autoplay=1" title="The Song of the Butterfly" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />}
-        <p>Istvan Sky, Estas Tonne and Pablo Arellano. <a href={recording}>Watch on YouTube</a></p>
-      </dialog>
     </Layout>
   );
 }

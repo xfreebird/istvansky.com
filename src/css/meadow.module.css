@@ -34,75 +34,142 @@
 }
 .emblem {
   display: block;
-  width: clamp(7rem, 10.5vw, 12rem);
+  width: clamp(6rem, 9.2vw, 10.5rem);
   aspect-ratio: 373 / 372;
-  background-color: #245980;
+  background: linear-gradient(137deg, #e3bc58 4%, #c78c48 27%, #926768 44%, #575080 67%, #374977 95%);
   mask: url('/images/flower-of-life.png') center / contain no-repeat;
 }
-.dedication, .sky h1, .listen {font-style: italic; font-weight: 400;}
-.dedication {font-size: clamp(1.45rem, 2.05vw, 2rem); line-height: 1.22; margin: .35rem 0 0;}
+.dedication {font-weight: 440;}
+.dedication {font-size: clamp(1.2rem, 1.6vw, 1.6rem); line-height: 1.22; margin: .35rem 0 0;}
 .sky h1 {
   color: inherit;
-  font-size: clamp(5rem, 7.7vw, 8.2rem);
-  letter-spacing: -.035em;
+  font-size: clamp(4.5rem, 7.3vw, 7.8rem);
+  font-weight: 525;
+  font-style: italic;
+  letter-spacing: -.015em;
   line-height: 1.02;
   margin: 0 0 clamp(.8rem, 1.5vw, 1.5rem);
 }
-.listen {
+.life, .recordings, .memories, .performances {
+  --gutter: max(clamp(1.35rem, 5.8vw, 7rem), calc((100vw - 90rem) / 2));
+  --space: clamp(3.75rem, 7.6vw, 8rem);
+  color: #193e51;
+}
+.life h2, .recordings h2, .memories h2, .performances h2 {
+  margin: .35rem 0 0;
   color: inherit;
+  font-weight: 520;
+  font-size: clamp(2.5rem, 4.25vw, 4.7rem);
+  letter-spacing: -.022em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+.platform {
+  font-size: 1.03rem;
+  color: #355e6b;
+}
+.textLink {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: clamp(.65rem, 1.1vw, 1.2rem);
-  min-height: 46px;
-  font-size: clamp(1.15rem, 1.85vw, 1.9rem);
-  line-height: 1.25;
-  text-decoration: none;
-}
-.listen:hover {color: #0b2b40; text-decoration: underline; text-underline-offset: .25em;}
-.playIcon {
-  width: clamp(35px, 3.3vw, 51px);
-  aspect-ratio: 1;
-  flex: 0 0 auto;
-  background: currentColor;
-  mask: url('bootstrap-icons/icons/play-circle.svg') center / contain no-repeat;
+  gap: .5em;
+  width: fit-content;
+  min-height: 2.75rem;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .25em;
 }
 .life {
-  width: min(100% - 3rem, 76rem);
-  margin: clamp(2.75rem, 6vw, 6rem) auto;
   display: grid;
-  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
-  gap: clamp(2rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.4fr);
   align-items: center;
+  gap: clamp(2rem, 5.2vw, 6.5rem);
+  margin: 0;
+  padding: var(--space) 0 var(--space) var(--gutter);
 }
-.life h2 {font-size: clamp(2.3rem, 4.2vw, 4.4rem); font-style: italic; line-height: 1.05; margin: 0; text-wrap: balance;}
-.life p {font-size: clamp(1.1rem, 1.4vw, 1.4rem); line-height: 1.6;}
-.life .filmCredit {color: #315a6b; font-size: 1rem; margin: 0 0 .65rem;}
-.life .originalTitle {margin: .45rem 0 1.2rem; font-style: italic;}
-.life a {text-decoration: underline; text-underline-offset: .2em;}
+.filmText > p, .memoryText > p {
+  max-width: 35ch;
+  font-size: clamp(1.12rem, 1.45vw, 1.45rem);
+  line-height: 1.55;
+  margin: 1.3rem 0 .8rem;
+}
+.filmText .credit {margin: 0; font-size: 1rem; color: #355e6b;}
+.filmText .originalTitle {margin: .7rem 0 0; font-size: clamp(1rem, 1.35vw, 1.25rem);}
 .life figure {margin: 0; min-width: 0;}
-.life figcaption {margin-top: .65rem;}
+.life figcaption {margin: .65rem var(--gutter) 0 0; text-align: end; font-size: .96rem;}
+.recordings {padding: 0 var(--gutter) var(--space);}
+.recordingHead {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: clamp(1.35rem, 2.8vw, 2.75rem);
+}
+.recordGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 3rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.recordGrid li {margin: 0;}
+.record {display: block; color: inherit; text-decoration: none;}
+.record img {display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain;}
+.record > div {display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin-top: .85rem;}
+.record h3 {margin: 0; font-size: clamp(1.22rem, 2.1vw, 2.2rem); line-height: 1.13; font-weight: 520; letter-spacing: -.015em;}
+.record > div > span {color: #48616a; font-size: .95rem;}
+.record:is(:hover, :focus-visible) {color: var(--ifm-link-hover-color); text-decoration: none;}
+.record:is(:hover, :focus-visible) h3 {text-decoration: underline; text-underline-offset: .2em;}
+.streams {display: flex; align-items: center; gap: .1rem clamp(1rem, 2.2vw, 2.2rem); flex-wrap: wrap; margin-top: clamp(1.25rem, 3vw, 2.5rem);}
+.streams > span {color: #425e69;}
+.memories {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2.5rem, 7vw, 8rem);
+  padding: 0 var(--gutter) 0 0;
+  background: #eaf1f2;
+}
+.pond {width: 100%; height: auto; display: block;}
+.memoryText {padding: clamp(1.5rem, 4.5vw, 4.5rem) 0;}
+.memories h2 {max-width: 11ch;}
+
+.memoryText .textLink {display: flex;}
 @media (max-width: 760px) {
-  .life {grid-template-columns: 1fr; gap: 1.4rem;}
+  .life, .memories {grid-template-columns: 1fr; gap: 1.4rem;}
+  .life {padding: var(--space) 0;}
+  .filmText {padding: 0 var(--gutter);}
+  .filmText > p, .memoryText > p {max-width: 42ch;}
+  .recordingHead {align-items: start; flex-direction: column; gap: .2rem;}
+  .recordGrid {gap: 1.15rem;}
+  .record > div {display: block;}
+  .record > div > span {display: inline-block; margin-top: .25rem;}
+  .memories {padding: 0; gap: 0;}
+  .memoryText {padding: 1.8rem var(--gutter) 3rem;}
+  .pond {max-height: 32rem; object-fit: cover;}
 }
-.player {
-  border: 0;
-  padding: clamp(1rem, 2.5vw, 2rem);
-  width: min(94vw, 60rem);
-  max-height: 92dvh;
-  background: #f7fafb;
-  color: #193b4e;
+@media (max-width: 540px) {
+  .recordGrid {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem;}
+  .recordGrid li:first-child {grid-column: 1 / -1;}
+  .recordGrid li:first-child .record > div {display: flex;}
+  .streams > span {width: 100%;}
 }
-.player::backdrop {background: rgb(16 38 51 / 85%);}
-body:has(.player[open]) {overflow: hidden;}
-.controls {display: flex; align-items: center; gap: 1rem; justify-content: space-between; margin-bottom: 1rem;}
-.controls h2 {font-weight: 400; font-size: clamp(1.2rem, 3vw, 1.9rem); line-height: 1.2; margin: 0;}
-.controls button {color: inherit; background: transparent; border: 1px solid currentColor; min-height: 44px; padding: .35rem .8rem; font: inherit; cursor: pointer;}
-.player p {margin: 1rem 0 0;}
+.performances {padding: var(--space) var(--gutter);}
+.performancesGrid {display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.8rem, 3.5vw, 4rem);}
+.performancesGrid figure {margin: 0;}
+.performancesGrid h3 {margin: .9rem 0 0; font-size: clamp(1.35rem, 2.2vw, 2.25rem); font-weight: 520; letter-spacing: -.015em; line-height: 1.2;}
+@media (max-width: 620px) {
+  .performancesGrid {grid-template-columns: 1fr;}
+}
 @media (max-width: 620px) {
   .memorial {min-height: clamp(42.5rem, 86svh, 53rem); aspect-ratio: auto;}
   .sky {padding-top: 6rem;}
-  .emblem {width: clamp(5.1rem, 16vw, 6rem);}
+  .emblem {width: clamp(4.55rem, 14.5vw, 5.35rem);}
   .sky h1 {font-size: clamp(4.1rem, 15vw, 5rem);}
-  .listen {font-size: clamp(1rem, 4.2vw, 1.35rem);}
+}
+
+@media (max-width: 360px) {
+  .sky {padding-top: 7.9rem;}
+  .sky h1 {font-size: clamp(3.25rem, 17vw, 4.1rem);}
 }

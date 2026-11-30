@@ -1,40 +1,90 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
+import Link from '@docusaurus/Link';
 import MDXContent from '@theme/MDXContent';
+import MDXLink from '@theme/MDXComponents/A';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import Gallery from './Gallery';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import archiveText from '@site/content/locale/archive-ui.json';
+import platforms from '@site/content/platforms.json';
+import photographs from '@site/content/gallery.json';
+import Gallery, {photoAnchor} from './Gallery';
 import Film, {videoId} from './Film';
+import PlatformLink from './PlatformLink';
 import styles from './Reader.module.css';
 
+const galleryPhotos = new Map(photographs.map(photo => [photo.src, photo]));
+const photoCredits = {
+  en: 'István Sky photo archive', hu: 'István Sky fotóarchívuma', it: 'Archivio fotografico di István Sky',
+  es: 'Archivo fotográfico de István Sky', de: 'Fotoarchiv von István Sky', fr: 'Archives photographiques d’István Sky',
+  ro: 'Arhiva foto a lui István Sky',
+};
+
+function EditorialPhoto({photo, alt, caption}) {
+  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const sources = photo.width > 640 ? photo.thumbnail + ' 640w, ' + (photo.display ?? photo.src) + ' ' + photo.width + 'w' : undefined;
+  return (
+    <figure className={styles.editorialPhoto} style={{maxWidth: photo.width}}>
+      <img src={photo.thumbnail} srcSet={sources} sizes="(max-width: 50.5rem) calc(100vw - 2.5rem), 48rem"
+        alt={alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
+      <figcaption>{caption}{' '}
+        <Link to={'/photos/#' + photoAnchor(photo)}>{photoCredits[currentLocale]}</Link>
+      </figcaption>
+    </figure>
+  );
+}
+
 function LocalFilm({path, title}) {
-  const source = useBaseUrl(path);
   return (
     <figure className={styles.localFilm}>
-      <video aria-label={title} src={source} controls playsInline preload="none" />
-      <figcaption><a href={source}>{title}</a></figcaption>
+      <video aria-label={title} src={path} controls playsInline preload="none" />
+      <figcaption><a href={path}>{title}</a></figcaption>
     </figure>
   );
 }
 
 function ArchiveParagraph({children, ...props}) {
-  // Only a link that occupies an entire paragraph becomes a player.
-  if (React.isValidElement(children) && typeof children.props.children === 'string') {
-    const href = children.props.href;
-    if (href) {
-      const title = children.props.children;
-      const id = videoId(href);
-      if (id) return <Film id={id} title={title.replace(/^(?:Watch|Ver) /i, '')} />;
+  const parts = React.Children.toArray(children);
+  const image = parts.length === 1 && React.isValidElement(parts[0]) ? parts[0].props : null;
+  const photo = image?.title && galleryPhotos.get(image.src);
+  if (photo) return <EditorialPhoto photo={photo} alt={image.alt} caption={image.title} />;
+  const films = new Map();
+  for (const part of parts) {
+    if (!React.isValidElement(part) || typeof part.props.href !== 'string' || typeof part.props.children !== 'string') continue;
+    const {href, children: title} = part.props;
+    const id = videoId(href);
+    if (id) {
+      films.set(id, title.replace(/^(?:Watch|Ver|Vezi|Urmărește|Vizionează|Guarda|Voir|Regarder|Ansehen|Video ansehen)\s*[:–-]?\s+/i, ''));
+    } else if (parts.length === 1) {
       const path = href.replace(/^pathname:\/\//, '');
       if (/^\/[^/].*\.mp4$/i.test(path)) return <LocalFilm path={path} title={title} />;
     }
   }
-  return <p {...props}>{children}</p>;
+  return <>
+    {(parts.length !== 1 || !films.size) && <p {...props}>{children}</p>}
+    {Array.from(films, ([id, title]) => <Film key={id} id={id} title={title} />)}
+  </>;
 }
 
 const components = {p: ArchiveParagraph};
+const profileLinks = new Map(Object.entries(platforms).map(([key, profile]) => [profile.url.replace(/\/$/, ''), key]));
+profileLinks.set('https://istvansky.bandcamp.com', 'bandcamp');
+profileLinks.set('https://www.facebook.com/istvan.sky.3', 'facebook');
 
-function ArticleSharing({permalink, title}) {
+function ProfileLink({href, children, ...props}) {
+  const key = profileLinks.get(href?.replace(/\/$/, ''));
+  if (!key || typeof children !== 'string') return <MDXLink href={href} {...props}>{children}</MDXLink>;
+  const name = platforms[key].name;
+  if (children.includes(name)) {
+    return <PlatformLink platform={key} href={href} label={children.replace(name, '{platform}')} {...props} />;
+  }
+  return <MDXLink href={href} {...props}>{children}</MDXLink>;
+}
+
+const profileComponents = {...components, a: ProfileLink};
+
+function ArticleSharing({permalink, title, heading}) {
   const url = encodeURIComponent(useBaseUrl(permalink, {absolute: true}));
   const label = encodeURIComponent(title);
   const services = [
@@ -47,31 +97,34 @@ function ArticleSharing({permalink, title}) {
   ];
   return (
     <footer className={styles.sharing}>
-      <h2>Share this article</h2>
+      <h2>{heading}</h2>
       <ul>{services.map(([name, href]) => <li key={name}><a href={href}>{name}</a></li>)}</ul>
     </footer>
   );
 }
 
 export default function ArchivePage({content: Content}) {
+  const {i18n: {currentLocale, defaultLocale}} = useDocusaurusContext();
+  const copy = archiveText[currentLocale];
   const {metadata, contentTitle} = Content;
   const {title, description, permalink, frontMatter} = metadata;
   const isGallery = frontMatter.slug === '/photos/';
+  const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (
     <Layout title={title} description={description}>
-      {(frontMatter.kind === 'article' || permalink.startsWith('/category/')) && (
-        <Head><link rel="alternate" type="application/rss+xml" href={permalink + 'feed/'}
-          title={frontMatter.kind === 'article' ? 'Comments on ' + title : title} /></Head>
+      {(frontMatter.kind === 'article' || frontMatter.slug.startsWith('/category/')) && (
+        <Head><link rel="alternate" type="application/rss+xml" href={frontMatter.slug + 'feed/'}
+          title={frontMatter.kind === 'article' ? copy.commentsOn.replace('{title}', title) : title} /></Head>
       )}
       <main className={isGallery ? styles.galleryPage : styles.readingPage}>
-        <article lang={frontMatter.lang}>
-          {frontMatter.kind === 'event' && <p lang="en" className={styles.eventStatus}>Past event</p>}
+        <article lang={currentLocale === defaultLocale ? frontMatter.lang : currentLocale}>
+          {frontMatter.kind === 'event' && <p lang={currentLocale} className={styles.eventStatus}>{copy.pastEvent}</p>}
           {!contentTitle && <h1>{title}</h1>}
           <div className={styles.prose}>
-            <MDXContent><Content components={components} /></MDXContent>
+            <MDXContent><Content components={hasProfileLinks ? profileComponents : components} /></MDXContent>
           </div>
           {isGallery && <Gallery />}
-          {frontMatter.kind === 'article' && <ArticleSharing permalink={permalink} title={title} />}
+          {frontMatter.kind === 'article' && <ArticleSharing permalink={permalink} title={title} heading={copy.sharing} />}
         </article>
       </main>
     </Layout>

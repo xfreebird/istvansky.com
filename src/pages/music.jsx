@@ -1,22 +1,127 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import releases from '@site/content/music-releases.json';
 import Film from '../components/Film';
+import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
+import Reveal from '../components/Reveal';
+import useMusicLocale from '../components/musicLocale';
+import styles from './music.module.css';
 
-const films = [
-  {id: 'roTqa0EaZM4', title: 'The Song of the Butterfly', credit: 'A collaboration with Estas Tonne and Pablo Arellano.'},
-  {id: 'l8Xc2amoUz8', title: 'The Man Who Heals with Music', credit: 'Szilárd Horváth’s Hungarian-language portrait of Jeszenszky István.'},
-  {id: 'noiUzKtx8FE', title: 'Avatar Healing Channeling', credit: 'Filmed in Bali in 2020. Music by Pablo Arellano, Murtyan Tibor and Jeszenszky István.'},
+const formats = [
+  {value: 'all', label: 'all', count: releases.length},
+  {value: 'album', label: 'albums', count: releases.filter(release => release.type === 'album').length},
+  {value: 'track', label: 'tracks', count: releases.filter(release => release.type === 'track').length},
 ];
 
+const films = [
+  {id: 'roTqa0EaZM4', title: 'The Song of the Butterfly', credit: 'butterflyCredit'},
+  {id: 'l8Xc2amoUz8', credit: 'documentaryCredit'},
+  {id: 'noiUzKtx8FE', title: 'Avatar Healing Channeling', credit: 'baliCredit'},
+];
+
+// Preserve the date order of releases and give each series one place in that order.
+const catalogue = [];
+const series = new Map();
+for (const release of releases) {
+  if (!release.series) {
+    catalogue.push(release);
+    continue;
+  }
+  if (!series.has(release.series)) {
+    const entry = {series: release.series, parts: []};
+    series.set(release.series, entry);
+    catalogue.push(entry);
+  }
+  series.get(release.series).parts.push(release);
+}
+for (const entry of series.values()) entry.parts.sort((a, b) => a.part - b.part);
+
+function ReleaseCard({release, eager = false}) {
+  const {t} = useMusicLocale();
+  const Heading = release.series ? 'h4' : 'h3';
+  return (
+    <Reveal as="li" data-format={release.type}>
+      <a href={release.url} className={styles.release} aria-label={t('listenBandcamp', {title: release.title})}>
+        <img src={release.cover} alt="" width="500" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        <Heading>{release.title}<span aria-hidden="true" className={styles.albumArrow}>↗</span></Heading>
+      </a>
+      <p className={styles.year}>
+        {t(release.type)} · {release.dateType === 'published' && t('published') + ' '}
+        <time dateTime={release.date}>{release.year}</time>
+      </p>
+      {release.services && (
+        <div className={styles.releaseServices} role="group" aria-label={t('moreServices', {title: release.title})}>
+          {Object.entries(release.services).map(([platform, href]) => (
+            href && href !== release.url && <PlatformLink key={platform} platform={platform} href={href} />
+          ))}
+        </div>
+      )}
+    </Reveal>
+  );
+}
+
 export default function Music() {
-  return <Layout title="Music and films" description="Listen to Istvan Sky on Bandcamp and watch three films from his original website.">
-    <main className="collection-page"><h1>Music and films</h1>
-      <p><a href="https://istvansky.bandcamp.com/">Listen to Istvan’s albums on Bandcamp</a></p>
-      {films.map(film => <section className="music-entry" key={film.id} id={film.id}>
-        <h2>{film.title}</h2><p>{film.credit}</p>
-        <Film id={film.id} title={film.title} poster={'/films/' + film.id + '.jpg'} />
-      </section>)}
-      <p><a href="https://www.youtube.com/channel/UColJKcjFMJPzAS9R9rcZWkA">More recordings on Istvan’s YouTube channel</a></p>
-    </main>
-  </Layout>;
+  const {t} = useMusicLocale();
+  return (
+    <Layout title={t('musicTitle')} description={t('musicDescription')}>
+      <main className={styles.catalogue}>
+        <header className={styles.intro}>
+          <div>
+            <h1>{t('musicTitle')}</h1>
+            <nav className={styles.services} aria-label={t('listenArtist')}>
+              <PlatformLink platform="bandcamp" />
+              {streamingPlatforms.map(platform => <PlatformLink key={platform} platform={platform} />)}
+            </nav>
+          </div>
+          <a className={styles.sectionLink} href="#films">{t('jumpFilms')} <span aria-hidden="true">↓</span></a>
+        </header>
+
+        <section className={styles.releases} aria-labelledby="releases-heading">
+          <div className={styles.sectionHeader}>
+            <h2 id="releases-heading">{t('recordings')}</h2>
+            <fieldset className={styles.filters}>
+              <legend className={styles.srOnly}>{t('filter')}</legend>
+              {formats.map(({value, label, count}) => (
+                <label key={value}>
+                  <input type="radio" name="release-format" value={value} defaultChecked={value === 'all'} />
+                  <span>{t(label)} <small>{count}</small></span>
+                </label>
+              ))}
+            </fieldset>
+          </div>
+          <ul className={styles.releaseGrid}>
+            {catalogue.map((entry, index) => entry.parts ? (
+              <li key={entry.series} className={styles.series} data-series-format={entry.parts[0].type}>
+                <section aria-labelledby={entry.series}>
+                  <h3 id={entry.series}>{t(entry.series)}</h3>
+                  <ol className={styles.seriesParts}>
+                    {entry.parts.map(part => <ReleaseCard key={part.url} release={part} />)}
+                  </ol>
+                </section>
+              </li>
+            ) : <ReleaseCard key={entry.url} release={entry} eager={index < 4} />)}
+          </ul>
+        </section>
+
+        <Reveal as="section" className={styles.films} id="films" aria-labelledby="films-heading">
+          <div className={styles.sectionHeader}>
+            <h2 id="films-heading">{t('films')}</h2>
+            <PlatformLink platform="youtube" />
+          </div>
+          <div className={styles.filmGrid}>
+            {films.map(film => {
+              const title = film.title ?? t('documentaryTitle');
+              return (
+                <section id={film.id} key={film.id} className={styles.film} aria-labelledby={'title-' + film.id}>
+                  <Film id={film.id} title={title} editorial />
+                  <h3 id={'title-' + film.id}>{title}</h3>
+                  <p>{t(film.credit)}</p>
+                </section>
+              );
+            })}
+          </div>
+        </Reveal>
+      </main>
+    </Layout>
+  );
 }

@@ -1,10 +1,10 @@
 ---
-title: A kerekerdői elvonulás
+title: The Kerekerdő retreat
 slug: /jelentkezes/
-lang: hu
+lang: en
 kind: page
 ---
 
-Ezen az oldalon lehetett jelentkezni a 2022. július 12–17. közötti kerekerdői zenei elvonulásra. A találkozó programja és István meghívója az archívumban olvasható.
+This page once accepted registrations for the music retreat held at Kerekerdő from 12 to 17 July 2022. The programme and István’s invitation are preserved in the archive.
 
-[A kerekerdői elvonulás programja](/kerekerdoelvonulas/) · [Programme in English](/retreat-workshop-kerekerdo/)
+[The Kerekerdő retreat programme](/kerekerdoelvonulas/) · [Programme in English](/retreat-workshop-kerekerdo/)

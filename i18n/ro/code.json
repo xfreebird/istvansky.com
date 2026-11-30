@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Înapoi la începutul paginii"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Pagina nu s-a putut afișa."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Încearcă din nou"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se deschide într-o filă nouă)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navigare principală"
+  },
+  "theme.NotFound.title": {
+    "message": "Pagina nu a fost găsită"
+  },
+  "theme.NotFound.p1": {
+    "message": "Nu am găsit pagina pe care o cauți."
+  },
+  "theme.NotFound.p2": {
+    "message": "Dacă ai urmat un link de pe alt site, poți anunța administratorul acelui site că linkul nu mai funcționează."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Pe această pagină"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Link direct către „{heading}”"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Sari la conținutul principal"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Pagina de pornire"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Cale de navigare"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Navigare între pagini"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Pagina următoare"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Pagina precedentă"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Limbi"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Înapoi la meniul principal"
+  }
+}

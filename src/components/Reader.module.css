@@ -12,7 +12,7 @@
 .galleryPage h1 {
   font-size: clamp(2.7rem, 6vw, 5rem);
   line-height: 1.06;
-  letter-spacing: -.035em;
+  letter-spacing: -.015em;
   margin: 0 0 1.8rem;
   text-wrap: balance;
 }
@@ -55,6 +55,29 @@
 .localFilm video {
   max-width: 100%;
   height: auto;
+}
+
+.editorialPhoto {
+  margin: clamp(1.75rem, 5vw, 3rem) auto;
+}
+
+.editorialPhoto img {
+  display: block;
+  width: 100%;
+}
+
+.editorialPhoto figcaption {
+  margin: .55rem 0 0;
+  color: var(--ifm-color-content-secondary);
+  font-size: .88rem;
+  line-height: 1.55;
+}
+
+.editorialPhoto figcaption a {
+  display: inline-block;
+  min-height: 24px;
+  color: inherit;
+  text-underline-offset: .16em;
 }
 
 .prose blockquote {
@@ -104,6 +127,10 @@
 .grid a {
   display: block;
   margin: 0;
+}
+
+.grid li {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
 
 .grid a,

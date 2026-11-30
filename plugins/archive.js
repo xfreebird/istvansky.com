@@ -1,31 +1,69 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const matter = require('gray-matter');
+const archiveText = require('../content/locale/archive-ui.json');
 
-async function readEntries(siteDir) {
-  const entries = [];
-  for (const section of ['pages', 'archive']) {
-    const directory = path.join(siteDir, 'content', section);
-    const files = (await fs.readdir(directory)).filter(file => /\.mdx?$/.test(file)).sort();
-    for (const file of files) {
-      const {data, content} = matter(await fs.readFile(path.join(directory, file), 'utf8'));
-      if (!data.slug || !data.title) throw new Error('Missing slug or title in ' + file);
-      if (data.kind === 'index' || data.slug.startsWith('/category/') || /^\/2017\/(?:\d+\/)*$/.test(data.slug)) continue;
-      const searchable = content.replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1').replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
-      entries.push({title: data.title, slug: data.slug, kind: data.kind, text: searchable});
+async function loadPage(relativePath, sourceDir, translatedDir) {
+  if (translatedDir) {
+    try {
+      return await fs.readFile(path.join(translatedDir, relativePath), 'utf8');
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error;
     }
   }
-  return entries.sort((a, b) => a.title.localeCompare(b.title, 'en'));
+  return fs.readFile(path.join(sourceDir, relativePath), 'utf8');
 }
 
-module.exports = function archivePlugin({siteDir}) {
+async function readEntries(sourceDir, translatedDir, locale) {
+  const entries = [];
+  for (const section of ['pages', 'archive']) {
+    const files = await fs.readdir(path.join(sourceDir, section));
+    for (const file of files.filter(name => /\.mdx?$/.test(name)).sort()) {
+      const {data, content} = matter(await loadPage(path.join(section, file), sourceDir, translatedDir));
+      if (!data.slug || !data.title) throw new Error('Missing slug or title in ' + file);
+      if (data.kind === 'index' || data.slug.startsWith('/category/') || /^\/2017\/(?:\d+\/)*$/.test(data.slug)) continue;
+      const text = content.replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')
+        .replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
+      entries.push({title: data.title, slug: data.slug, kind: data.kind, text});
+    }
+  }
+  return entries.sort((a, b) => a.title.localeCompare(b.title, locale));
+}
+
+module.exports = function archivePlugin({siteDir, localizationDir, baseUrl, i18n}) {
+  const sourceDir = path.join(siteDir, 'content');
+  const localized = i18n.currentLocale !== i18n.defaultLocale;
+  const translatedDir = localized ? path.join(localizationDir, 'docusaurus-plugin-content-pages-collection') : null;
   return {
     name: 'istvan-sky-archive',
-    getPathsToWatch() { return [path.join(siteDir, 'content/**/*.md{,x}')]; },
-    loadContent() { return readEntries(siteDir); },
+    injectHtmlTags() {
+      const {articleFeed, commentFeed} = archiveText[i18n.currentLocale];
+      return {headTags: [
+        {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: articleFeed, href: '/feed/'}},
+        {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: commentFeed, href: '/comments/feed/'}},
+      ]};
+    },
+    getPathsToWatch() {
+      return [sourceDir, translatedDir].filter(Boolean).map(dir => path.join(dir, '**/*.md{,x}'));
+    },
+    loadContent() {
+      return readEntries(sourceDir, translatedDir, i18n.currentLocale);
+    },
     async contentLoaded({content, actions}) {
       const entries = await actions.createData('archive.json', JSON.stringify(content));
-      actions.addRoute({path: '/archive/', component: '@site/src/components/ArchiveIndex', exact: true, modules: {entries}});
+      actions.addRoute({
+        path: baseUrl + 'archive/',
+        component: '@site/src/components/ArchiveIndex',
+        exact: true,
+        modules: {entries},
+      });
+    },
+    async postBuild({outDir}) {
+      if (localized && baseUrl !== '/') {
+        // Each locale's error response must keep its language and the HTTP 404 status.
+        await fs.writeFile(path.join(outDir, '.htaccess'),
+          'DirectoryIndex index.html index.xml\nErrorDocument 404 ' + baseUrl + '404.html\n');
+      }
     },
   };
 };

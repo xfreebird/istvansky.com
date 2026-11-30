@@ -1,21 +1,26 @@
+const platforms = require('./content/platforms.json');
+
 /** @type {import('@docusaurus/types').Config} */
 module.exports = {
   title: 'Istvan Sky',
   tagline: 'Music, photographs and writings from the life of Jeszenszky István.',
   url: 'https://www.istvansky.com',
   baseUrl: '/',
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'hu', 'it', 'es', 'de', 'fr', 'ro'],
+    localeConfigs: {
+      en: {label: 'English'},
+      hu: {label: 'Magyar'},
+      it: {label: 'Italiano'},
+      es: {label: 'Español'},
+      de: {label: 'Deutsch'},
+      fr: {label: 'Français'},
+      ro: {label: 'Română'},
+    },
+  },
   favicon: 'images/flower-of-life.png',
   clientModules: [require.resolve('./src/legacy-links')],
-  headTags: [
-    {
-      tagName: 'link',
-      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Istvan Sky articles', href: '/feed/'},
-    },
-    {
-      tagName: 'link',
-      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Istvan Sky comments', href: '/comments/feed/'},
-    },
-  ],
   trailingSlash: true,
   onBrokenLinks: 'throw',
   markdown: {format: 'detect', hooks: {onBrokenMarkdownLinks: 'throw'}},
@@ -49,12 +54,9 @@ module.exports = {
       ],
     },
     footer: {
-      links: [
-        {label: 'Bandcamp', href: 'https://istvansky.bandcamp.com/'},
-        {label: 'YouTube', href: 'https://www.youtube.com/channel/UColJKcjFMJPzAS9R9rcZWkA'},
-        {label: 'Instagram', href: 'https://www.instagram.com/istvansky1/'},
-        {label: 'Facebook', href: 'https://www.facebook.com/istvan.sky.3'},
-      ],
+      links: ['bandcamp', 'youtube', 'instagram', 'facebook'].map(key => ({
+        label: platforms[key].name, href: platforms[key].url,
+      })),
     },
   },
 };

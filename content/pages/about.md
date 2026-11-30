@@ -10,9 +10,13 @@ István Sky Jeszenszky was a Hungarian musician, composer and teacher. This biog
 
 — István Sky
 
+![István smiles beneath a crown of purple flowers.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Purple flowers woven into a crown.")
+
 ## Short biography
 
 Istvan is a Hungarian musician and composer. He started learning music as a child, from his family and from nature, then he went to India to deepen his singing and musical skills with Indian and Tibetan teachers. In 1990 he became a disciple of the renowned master of sarod Smt. Sharan Rani in New Delhi. During 15 years under the supervision of his master, Istvan learned complex musical and spiritual art (voice, tabla and sarod), and also acquired a broader understanding of the oriental way of life and philosophy. Istvan taught and participated in various international concerts and workshops, including the World Music Festival in Delhi. He had full house concerts in India, Switzerland, Austria, Hungary and toured all around the world from Singapore to Mexico.
+
+![Black-and-white view from the audience toward István in the stage lights.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "A view from the audience at one of István’s concerts.")
 
 ## About his music
 

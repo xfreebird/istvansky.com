@@ -1,11 +1,11 @@
-@import '@fontsource/baskervville/400.css';
-@import '@fontsource/baskervville/400-italic.css';
-@import '@fontsource/baskervville/600.css';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css';
 
 :root {
-  --ifm-font-family-base: 'Baskervville', Georgia, serif;
+  --ifm-font-family-base: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
   --ifm-heading-font-family: var(--ifm-font-family-base);
-  --ifm-heading-font-weight: 400;
+  --ifm-heading-font-weight: 560;
+  --ifm-line-height-base: 1.6;
   --ifm-background-color: #f8f6ef;
   --ifm-background-surface-color: #f8f6ef;
   --ifm-font-color-base: #2b4248;
@@ -41,13 +41,13 @@
 .archive-film {margin: .8rem 0 2rem;}
 .film-frame, .film-link.with-poster {aspect-ratio: 16 / 9; display: block; width: 100%; border: 0;}
 .film-link.with-poster {position: relative; background: #202a25;}
-.film-link.with-poster img {width: 100%; height: 100%; object-fit: cover; display: block;}
+.film-link.with-poster img {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;}
 .film-link.with-poster span {
   position: absolute; bottom: .8rem; left: .8rem; right: auto; max-width: calc(100% - 1.6rem);
   padding: .5rem .85rem; background: #1d2b24; color: #fff; line-height: 1.4;
 }
 .archive-film figcaption {margin-top: .4rem;}
-a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #b56917; outline-offset: 3px;}
+a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #175a84; outline-offset: 3px;}
 
 .site-header {
   min-height: clamp(54px, 4.22vw, 68px);
@@ -55,7 +55,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   background: #f5f3ed; color: #294c56;
 }
-.site-signature {font-style: italic; font-size: clamp(1.5rem, 2.18vw, 2.35rem); white-space: nowrap; line-height: 1.1;}
+.site-signature {font-weight: 580; font-size: clamp(1.5rem, 2.18vw, 2.35rem); white-space: nowrap; line-height: 1.1;}
 .site-header a {color: inherit; text-decoration: none;}
 .site-header nav {display: flex; align-items: center; gap: clamp(1.2rem, 2.6vw, 3.5rem);}
 .site-header nav a {font-size: clamp(1rem, 1.45vw, 1.5rem); padding: .45rem 0;}
@@ -83,4 +83,113 @@ body:has(.memorial-page) .site-header {
   background: transparent;
   color: #13384e;
 }
-.memorial-page .film-link.with-poster span {background: #23495c; color: white;}
+/* The play control belongs to the image; captions and links sit on the page. */
+.editorial-film .film-link.with-poster {background: #183746; display: grid; place-items: center;}
+.film-play {
+  grid-area: 1 / 1;
+  position: relative;
+  width: clamp(3rem, 4.8vw, 4.75rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgb(19 43 54 / 78%);
+  color: white;
+  display: grid;
+  place-items: center;
+}
+.film-play::after {
+  content: '';
+  width: 52%;
+  height: 52%;
+  margin-left: .12em;
+  background: currentColor;
+  mask: url('bootstrap-icons/icons/play-fill.svg') center / contain no-repeat;
+}
+.film-link:is(:hover, :focus-visible) .film-play {background: #173d50;}
+
+.platform-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .48em;
+  color: inherit;
+  min-height: 2.75rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+.platform-link:is(:hover, :focus-visible) {
+  color: var(--ifm-link-hover-color);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.platform-lockup {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: .32em;
+}
+.platform-lockup img {
+  display: block;
+  height: var(--brand-height, 1.32em);
+  width: auto;
+  max-width: 7.5em;
+  object-fit: contain;
+}
+.platform-bandcamp {--brand-height: 1.08em;}
+.platform-appleMusic {--brand-height: 1.08em;}
+.platform-facebook {--brand-height: 1.05em;}
+.platform-instagram {--brand-height: 1.38em;}
+.platform-facebook .platform-lockup::before, .platform-instagram .platform-lockup::before {
+  content: '';
+  width: 1.16em;
+  aspect-ratio: 1;
+  background-color: currentColor;
+  mask: var(--mark) center / contain no-repeat;
+}
+.platform-facebook {--mark: url('bootstrap-icons/icons/facebook.svg');}
+.platform-instagram {--mark: url('bootstrap-icons/icons/instagram.svg');}
+.platform-facebook .platform-lockup::before {background-color: #0866ff;}
+@media (forced-colors: active) {
+  .platform-lockup {background: white; padding: .15em; forced-color-adjust: none;}
+}
+.footer .footer__links .footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .1rem clamp(1rem, 3vw, 3rem);
+}
+.footer__link-separator {display: none;}
+
+.site-header .site-signature {margin-right: auto;}
+.site-header {position: relative; z-index: 3;}
+.language-picker {position: relative; font-size: 1rem;}
+.language-picker summary {
+  display: flex; gap: .4em; align-items: center;
+  min-height: 44px; cursor: pointer; list-style: none;
+}
+.language-picker summary::-webkit-details-marker {display: none;}
+.language-picker summary:focus-visible {outline: 3px solid #175a84; outline-offset: 3px;}
+.language-symbol, .language-chevron {background: currentColor; flex: none;}
+.language-symbol {width: 1.05em; height: 1.05em; mask: url('bootstrap-icons/icons/globe2.svg') center / contain no-repeat;}
+.language-chevron {width: .75em; height: .75em; mask: url('bootstrap-icons/icons/chevron-down.svg') center / contain no-repeat;}
+.language-picker[open] .language-chevron {transform: rotate(180deg);}
+.language-picker ul {
+  position: absolute; top: 100%; right: 0; min-width: 9.5rem;
+  margin: 0; padding: .35rem; list-style: none;
+  color: #17394b; background: #fff; box-shadow: 0 4px 18px rgb(13 32 44 / 17%);
+}
+.language-picker li {margin: 0;}
+.language-picker li a {display: block; padding: .55rem .75rem;}
+.language-picker li a[aria-current], .language-picker li a:hover {background: #e7f0f3;}
+@media (max-width: 760px) {
+  .site-header {
+    display: grid; grid-template-columns: minmax(0,1fr) auto;
+    gap: 0 .5rem; padding: .3rem 1rem 0;
+  }
+  .site-header .site-signature {grid-column: 1; grid-row: 1;}
+  .site-header > nav {
+    grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap;
+    justify-content: center; gap: 0 clamp(.6rem, 3.5vw, 1.35rem);
+  }
+  .site-header > nav a {font-size: 1rem; min-height: 40px; display: inline-flex; align-items: center;}
+  .language-picker {grid-column: 2; grid-row: 1;}
+}

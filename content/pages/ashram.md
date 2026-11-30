@@ -6,6 +6,8 @@ kind: page
 
 At Szentbékkálla, Hungary, István welcomed visitors into his garden to sing and play. [Three pieces from 2017](/2017/) preserve his words, music and teaching there.
 
+![A musician seated among instruments and candles in the round, white-walled ashram.](pathname:///wp-content/uploads/2017/08/ashram_.jpg "Inside Surya Sangita Ashram.")
+
 ## [The Best Music and Singing](/2017/09/17/the-best-music-and-singing/)
 
 17 September 2017. István describes listening in silence in nature. A film accompanies his reflections on the sounds that became *The Song of the Butterfly*.
