@@ -122,6 +122,9 @@ export default function ArchivePage({content: Content}) {
     );
   }
   const source = press.find(item => item.id === frontMatter.source);
+  const edition = source?.editions?.[currentLocale];
+  const linkedLanguage = edition ? currentLocale : source?.language;
+  const languageName = source && new Intl.DisplayNames([currentLocale], {type: 'language'}).of(linkedLanguage);
   const isGallery = frontMatter.slug === '/photos/';
   const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (
@@ -139,8 +142,8 @@ export default function ArchivePage({content: Content}) {
           <div className={styles.prose}>
             <MDXContent><Content components={hasProfileLinks ? profileComponents : components} /></MDXContent>
             {source && <footer>
-              <strong>{copy.originalSource}</strong> · {source.publisher}{source.year && ' · ' + source.year}
-              <p><a lang={source.language} hrefLang={source.language} href={source.url}>{source.title}</a></p>
+              <strong>{copy.originalSource}</strong> · {source.publisher}{source.year && ' · ' + source.year} · {languageName}
+              <p><a lang={linkedLanguage} hrefLang={linkedLanguage} href={edition?.url ?? source.url}>{edition?.title ?? source.title}</a></p>
             </footer>}
           </div>
           {isGallery && <Gallery />}

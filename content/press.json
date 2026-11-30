@@ -28,6 +28,24 @@
     "publisher": "Artifex-Babel",
     "language": "en",
     "url": "https://artifex-babel.de/en/haus/istvan_platz_en.html",
-    "title": "Istvanplatz"
+    "title": "Istvanplatz",
+    "editions": {
+      "de": {
+        "url": "https://artifex-babel.de/de/haus/istvan_platz_de.html",
+        "title": "Istvanplatz"
+      },
+      "es": {
+        "url": "https://artifex-babel.de/es/haus/istvan_platz_es.html",
+        "title": "Istvanplatz"
+      },
+      "hu": {
+        "url": "https://artifex-babel.de/hu/haus/istvan_platz_hu.html",
+        "title": "Istvanplatz"
+      },
+      "ru": {
+        "url": "https://artifex-babel.de/ru/haus/istvan_platz_ru.html",
+        "title": "Иштванплатц"
+      }
+    }
   }
 ]
