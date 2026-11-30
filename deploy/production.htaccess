@@ -1,0 +1,38 @@
+# Install once in public_html after staging the first complete release.
+ErrorDocument 404 /404.html
+RewriteEngine On
+RewriteRule ^\.well-known(?:/|$) - [END]
+RewriteCond %{HTTP_HOST} ^istvansky\.com(?::[0-9]+)?$ [NC]
+RewriteRule ^ https://www.istvansky.com%{REQUEST_URI} [R=301,L,NE]
+RewriteRule ^toobigimages/[^/]+\.jpe?g$ - [END,NC]
+RewriteRule ^apple-app-site-association$ - [END]
+<Files "apple-app-site-association">
+  ForceType application/json
+</Files>
+RewriteRule ^memorial-static(?:/|$) - [L]
+RewriteRule ^ - [E=MEMORIAL_PUBLIC:1]
+RewriteRule ^(.*)$ memorial-static/$1 [L]
+
+<If "%{THE_REQUEST} =~ m# /+hu(?:/|[? ])#">
+  ErrorDocument 404 /hu/404.html
+</If>
+
+<If "%{THE_REQUEST} =~ m# /+it(?:/|[? ])#">
+  ErrorDocument 404 /it/404.html
+</If>
+
+<If "%{THE_REQUEST} =~ m# /+es(?:/|[? ])#">
+  ErrorDocument 404 /es/404.html
+</If>
+
+<If "%{THE_REQUEST} =~ m# /+de(?:/|[? ])#">
+  ErrorDocument 404 /de/404.html
+</If>
+
+<If "%{THE_REQUEST} =~ m# /+fr(?:/|[? ])#">
+  ErrorDocument 404 /fr/404.html
+</If>
+
+<If "%{THE_REQUEST} =~ m# /+ro(?:/|[? ])#">
+  ErrorDocument 404 /ro/404.html
+</If>

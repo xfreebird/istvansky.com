@@ -1,0 +1,51 @@
+name: Deploy to Bluehost
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      stage_first_release:
+        description: Stage the first release before the Bluehost document-root switch
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bluehost-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Build all languages
+        run: |
+          npm ci
+          npm run build
+      - name: Confirm this revision is still on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$GITHUB_SHA" = "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+      - name: Publish and verify
+        env:
+          STAGE_FIRST_RELEASE: ${{ github.event_name == 'workflow_dispatch' && inputs.stage_first_release }}
+          BLUEHOST_SSH_HOST: ${{ vars.BLUEHOST_SSH_HOST }}
+          BLUEHOST_SSH_USER: ${{ vars.BLUEHOST_SSH_USER }}
+          BLUEHOST_KNOWN_HOSTS: ${{ vars.BLUEHOST_KNOWN_HOSTS }}
+          BLUEHOST_DEPLOY_KEY: ${{ secrets.BLUEHOST_DEPLOY_KEY }}
+        run: |
+          options=()
+          if [[ "$STAGE_FIRST_RELEASE" = true ]]; then options+=(--first-cutover); fi
+          deploy/publish.sh build "$GITHUB_SHA-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" "${options[@]}"
