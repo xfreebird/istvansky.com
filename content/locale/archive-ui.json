@@ -32,7 +32,9 @@
     "facebookAlbums": "István’s albums on {platform}",
     "articleIndex": "Articles",
     "press": "Interviews and remembrances",
-    "originalSource": "Original source"
+    "originalSource": "Original source",
+    "summary": "Summary",
+    "summariesIntro": "Read a short summary here, then follow the source link for the full article or broadcast."
   },
   "hu": {
     "title": "Archívum",
@@ -67,7 +69,9 @@
     "facebookAlbums": "István fotóalbumai – {platform}",
     "articleIndex": "Cikkek",
     "press": "Interjúk és visszaemlékezések",
-    "originalSource": "Eredeti forrás"
+    "originalSource": "Eredeti forrás",
+    "summary": "Összefoglaló",
+    "summariesIntro": "Itt rövid összefoglalók olvashatók. A teljes cikk vagy rádióadás a forráshivatkozáson érhető el."
   },
   "it": {
     "title": "Archivio",
@@ -102,7 +106,9 @@
     "facebookAlbums": "Gli album di István su {platform}",
     "articleIndex": "Articoli",
     "press": "Interviste e ricordi",
-    "originalSource": "Fonte originale"
+    "originalSource": "Fonte originale",
+    "summary": "Sintesi",
+    "summariesIntro": "Qui trovi una breve sintesi. Il collegamento alla fonte porta all’articolo o alla trasmissione integrale."
   },
   "es": {
     "title": "Archivo",
@@ -137,7 +143,9 @@
     "facebookAlbums": "Los álbumes de fotos de István en {platform}",
     "articleIndex": "Artículos",
     "press": "Entrevistas y recuerdos",
-    "originalSource": "Fuente original"
+    "originalSource": "Fuente original",
+    "summary": "Resumen",
+    "summariesIntro": "Lee aquí un breve resumen. El enlace a la fuente te lleva al artículo o al programa de radio completo."
   },
   "de": {
     "title": "Archiv",
@@ -172,7 +180,9 @@
     "facebookAlbums": "Istváns Fotoalben auf {platform}",
     "articleIndex": "Artikel",
     "press": "Interviews und Erinnerungen",
-    "originalSource": "Originalquelle"
+    "originalSource": "Originalquelle",
+    "summary": "Zusammenfassung",
+    "summariesIntro": "Hier finden Sie kurze Zusammenfassungen. Über den Quellenlink gelangen Sie zum vollständigen Artikel oder zur Radiosendung."
   },
   "fr": {
     "title": "Archives",
@@ -207,7 +217,9 @@
     "facebookAlbums": "Les albums photo d’István sur {platform}",
     "articleIndex": "Articles",
     "press": "Entretiens et hommages",
-    "originalSource": "Source originale"
+    "originalSource": "Source originale",
+    "summary": "Résumé",
+    "summariesIntro": "Lisez ici un court résumé. Le lien vers la source permet de lire l’article ou d’écouter l’émission en entier."
   },
   "ro": {
     "title": "Arhivă",
@@ -242,7 +254,9 @@
     "facebookAlbums": "Albumele foto ale lui István pe {platform}",
     "articleIndex": "Articole",
     "press": "Interviuri și evocări",
-    "originalSource": "Sursa originală"
+    "originalSource": "Sursa originală",
+    "summary": "Rezumat",
+    "summariesIntro": "Aici poți citi câte un rezumat. Linkul către sursă te duce la articolul sau la emisiunea integrală."
   },
   "cs": {
     "title": "Archiv",
@@ -277,7 +291,9 @@
     "facebookAlbums": "Istvánova alba na {platform}",
     "articleIndex": "Články",
     "press": "Rozhovory a vzpomínky",
-    "originalSource": "Původní zdroj"
+    "originalSource": "Původní zdroj",
+    "summary": "Shrnutí",
+    "summariesIntro": "Zde si můžete přečíst krátké shrnutí. Odkaz na zdroj vede k celému článku nebo rozhlasovému pořadu."
   },
   "ru": {
     "title": "Архив",
@@ -312,7 +328,9 @@
     "facebookAlbums": "Фотоальбомы Иштвана на {platform}",
     "articleIndex": "Статьи",
     "press": "Интервью и воспоминания",
-    "originalSource": "Первоисточник"
+    "originalSource": "Первоисточник",
+    "summary": "Краткое изложение",
+    "summariesIntro": "Здесь можно прочитать краткое изложение. По ссылке на источник доступна полная статья или запись передачи."
   },
   "sk": {
     "title": "Archív",
@@ -347,7 +365,9 @@
     "facebookAlbums": "Istvánove albumy na {platform}",
     "articleIndex": "Články",
     "press": "Rozhovory a spomienky",
-    "originalSource": "Pôvodný zdroj"
+    "originalSource": "Pôvodný zdroj",
+    "summary": "Zhrnutie",
+    "summariesIntro": "Tu si môžete prečítať krátke zhrnutie. Odkaz na zdroj vedie k celému článku alebo rozhlasovej relácii."
   },
   "fa": {
     "title": "بایگانی",
@@ -382,7 +402,9 @@
     "facebookAlbums": "آلبوم‌های عکس ایشتوان در {platform}",
     "articleIndex": "مقاله‌ها",
     "press": "گفت‌وگوها و یادنامه‌ها",
-    "originalSource": "منبع اصلی"
+    "originalSource": "منبع اصلی",
+    "summary": "خلاصه",
+    "summariesIntro": "اینجا می‌توانید خلاصه‌ای کوتاه بخوانید. پیوند منبع شما را به متن کامل مقاله یا ضبط برنامهٔ رادیویی می‌برد."
   },
   "ar": {
     "title": "الأرشيف",
@@ -417,7 +439,9 @@
     "facebookAlbums": "ألبومات إشتفان على {platform}",
     "articleIndex": "مقالات",
     "press": "مقابلات وذكريات",
-    "originalSource": "المصدر الأصلي"
+    "originalSource": "المصدر الأصلي",
+    "summary": "ملخّص",
+    "summariesIntro": "اقرأ هنا ملخّصاً قصيراً، ثم اتبع رابط المصدر لقراءة المقال كاملاً أو الاستماع إلى الحلقة الإذاعية."
   },
   "vi": {
     "title": "Kho lưu trữ",
@@ -452,7 +476,9 @@
     "facebookAlbums": "Album ảnh của István trên {platform}",
     "articleIndex": "Bài viết",
     "press": "Phỏng vấn và hồi ức",
-    "originalSource": "Nguồn gốc"
+    "originalSource": "Nguồn gốc",
+    "summary": "Tóm tắt",
+    "summariesIntro": "Bạn có thể đọc bản tóm tắt tại đây. Đường dẫn đến nguồn gốc sẽ đưa bạn đến toàn văn bài viết hoặc bản thu chương trình phát thanh."
   },
   "hi": {
     "title": "अभिलेखागार",
@@ -487,6 +513,8 @@
     "facebookAlbums": "{platform} पर इश्तवान के फ़ोटो एल्बम",
     "articleIndex": "लेख",
     "press": "साक्षात्कार और संस्मरण",
-    "originalSource": "मूल स्रोत"
+    "originalSource": "मूल स्रोत",
+    "summary": "सारांश",
+    "summariesIntro": "यहाँ संक्षिप्त सारांश पढ़ें। पूरा लेख पढ़ने या रेडियो कार्यक्रम सुनने के लिए मूल स्रोत का लिंक खोलें।"
   }
 }

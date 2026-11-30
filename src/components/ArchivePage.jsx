@@ -135,6 +135,7 @@ export default function ArchivePage({content: Content}) {
           {frontMatter.kind === 'event' && <p lang={currentLocale} className={styles.eventStatus}>{copy.pastEvent}</p>}
           {source && <p><Link to="/about/articles/">{copy.press}</Link></p>}
           {!contentTitle && <h1>{title}</h1>}
+          {source && <p className={styles.eventStatus}>{copy.summary} · {source.publisher}</p>}
           <div className={styles.prose}>
             <MDXContent><Content components={hasProfileLinks ? profileComponents : components} /></MDXContent>
             {source && <footer>

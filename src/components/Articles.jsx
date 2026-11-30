@@ -15,6 +15,7 @@ export default function Articles({entries}) {
       <p><Link to="/about/">{biography.label}</Link></p>
       <h1>{copy.articleIndex}</h1>
       <section className="archive-group"><h2>{copy.press}</h2>
+        <p>{copy.summariesIntro}</p>
         <ArchiveEntries entries={entries.filter(entry => entry.kind === 'press')} />
       </section>
       <section className="archive-group"><h2>{copy.articles}</h2>
