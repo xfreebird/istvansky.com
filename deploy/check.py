@@ -38,7 +38,8 @@ def check(release, origin="https://www.istvansky.com"):
         page = body.decode()
         expected = json.loads((messages / f"{language}.json").read_text())["documentaryTitle"]
         heading = re.search(r'<h2\b[^>]*\bid="documentary-heading"[^>]*>(.*?)</h2>', page, re.S)
-        if f'<html lang="{language}"' not in page or not heading or html.unescape(heading[1]) != expected:
+        direction = "rtl" if language in ("ar", "fa") else "ltr"
+        if f'<html lang="{language}" dir="{direction}"' not in page or not heading or html.unescape(heading[1]) != expected:
             raise ValueError(f"Unexpected {language} homepage or documentary heading")
         direct, _ = fetch(prefix + "/index.html")
         missing, _ = fetch(prefix + "/missing-deployment-check/", status=404)
@@ -65,7 +66,7 @@ def check(release, origin="https://www.istvansky.com"):
     audio, _ = fetch("/audio/heal-my-love.mp3", status=206, headers={"Range": "bytes=0-9"})
     if len(audio) != 10:
         raise ValueError("Audio seek request did not return the requested range")
-    print(f"Verified {release} on {origin} in all seven languages.")
+    print(f"Verified {release} on {origin} in all {len(LANGUAGES)} languages.")
 
 
 if __name__ == "__main__":

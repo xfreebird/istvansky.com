@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "إلى أعلى الصفحة"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "تعذّر عرض الصفحة."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "حاول مجددًا"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يفتح في علامة تبويب جديدة)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "التنقل الرئيسي"
+  },
+  "theme.NotFound.title": {
+    "message": "الصفحة غير موجودة"
+  },
+  "theme.NotFound.p1": {
+    "message": "لم نعثر على الصفحة التي تبحث عنها."
+  },
+  "theme.NotFound.p2": {
+    "message": "إذا اتبعت رابطًا من موقع آخر، يمكنك إبلاغ مديره بأن الرابط معطّل."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "في هذه الصفحة"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "رابط مباشر إلى «{heading}»"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "انتقل إلى المحتوى الرئيسي"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الصفحة الرئيسية"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسار التنقل"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "التنقل بين الصفحات"
+  },
+  "theme.docs.paginator.next": {
+    "message": "الصفحة التالية"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "الصفحة السابقة"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "اللغات"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "عد إلى القائمة الرئيسية"
+  }
+}

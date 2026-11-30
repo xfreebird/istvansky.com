@@ -18,7 +18,9 @@ const galleryPhotos = new Map(photographs.map(photo => [photo.src, photo]));
 const photoCredits = {
   en: 'István Sky photo archive', hu: 'István Sky fotóarchívuma', it: 'Archivio fotografico di István Sky',
   es: 'Archivo fotográfico de István Sky', de: 'Fotoarchiv von István Sky', fr: 'Archives photographiques d’István Sky',
-  ro: 'Arhiva foto a lui István Sky',
+  ro: 'Arhiva foto a lui István Sky', cs: 'Fotoarchiv Istvána Skye', ru: 'Фотоархив Иштвана Ская',
+  vi: 'Kho ảnh của István Sky', hi: 'इश्तवान स्काई का फ़ोटो संग्रह',
+  sk: 'Fotoarchív Istvána Skya', fa: 'بایگانی عکس‌های ایشتوان اسکای', ar: 'أرشيف صور إشتفان سكاي',
 };
 
 function EditorialPhoto({photo, alt, caption}) {

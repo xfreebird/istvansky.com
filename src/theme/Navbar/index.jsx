@@ -13,6 +13,13 @@ const navigation = {
   de: ['Hauptnavigation', 'Sprache'],
   fr: ['Navigation principale', 'Langue'],
   ro: ['Navigare principală', 'Limbă'],
+  vi: ['Điều hướng chính', 'Ngôn ngữ'],
+  hi: ['मुख्य नेविगेशन', 'भाषा'],
+  cs: ['Hlavní navigace', 'Jazyk'],
+  ru: ['Основная навигация', 'Язык'],
+  sk: ['Hlavná navigácia', 'Jazyk'],
+  fa: ['پیمایش اصلی', 'زبان'],
+  ar: ['التنقل الرئيسي', 'اللغة'],
 };
 
 export default function Navbar() {
@@ -54,7 +61,7 @@ export default function Navbar() {
         </summary>
         <ul aria-label={languageLabel}>
           {locales.map(locale => <li key={locale}>
-            <a lang={locale} hrefLang={locale} aria-current={locale === currentLocale ? 'true' : undefined}
+            <a lang={locale} dir={localeConfigs[locale].direction} hrefLang={locale} aria-current={locale === currentLocale ? 'true' : undefined}
               href={createUrl({locale, fullyQualified: false}) + search + hash}>{localeConfigs[locale].label}</a>
           </li>)}
         </ul>

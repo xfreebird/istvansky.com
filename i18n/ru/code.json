@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Наверх"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Не удалось отобразить страницу."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Попробовать снова"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Основная навигация"
+  },
+  "theme.NotFound.title": {
+    "message": "Страница не найдена"
+  },
+  "theme.NotFound.p1": {
+    "message": "Мы не нашли страницу, которую вы искали."
+  },
+  "theme.NotFound.p2": {
+    "message": "Если вы перешли по ссылке с другого сайта, сообщите его администратору о неработающей ссылке."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "На этой странице"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Прямая ссылка на «{heading}»"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Перейти к основному содержимому"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Главная"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Навигационная цепочка"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Переход между страницами"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Следующая страница"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Предыдущая страница"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Языки"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "В главное меню"
+  }
+}

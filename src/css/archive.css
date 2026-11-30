@@ -205,7 +205,7 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
 }
 .footer__link-separator {display: none;}
 
-.site-header .site-signature {margin-right: auto;}
+.site-header .site-signature {margin-inline-end: auto;}
 .site-header {position: relative; z-index: 3;}
 .language-picker {position: relative; font-size: 1rem;}
 .language-picker summary {
@@ -219,7 +219,8 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
 .language-chevron {width: .75em; height: .75em; mask: url('bootstrap-icons/icons/chevron-down.svg') center / contain no-repeat;}
 .language-picker[open] .language-chevron {transform: rotate(180deg);}
 .language-picker ul {
-  position: absolute; top: 100%; right: 0; min-width: 9.5rem;
+  position: absolute; top: 100%; inset-inline-end: 0; min-width: 9.5rem;
+  max-height: min(68vh, 35rem); overflow-y: auto;
   margin: 0; padding: .35rem; list-style: none;
   color: #17394b; background: #fff; box-shadow: 0 4px 18px rgb(13 32 44 / 17%);
 }

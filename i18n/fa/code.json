@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "بازگشت به بالای صفحه"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "نمایش صفحه ممکن نشد."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "تلاش دوباره"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(در زبانهٔ جدید باز می‌شود)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "پیمایش اصلی"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحه پیدا نشد"
+  },
+  "theme.NotFound.p1": {
+    "message": "صفحه‌ای که می‌خواستید پیدا نشد."
+  },
+  "theme.NotFound.p2": {
+    "message": "اگر از وب‌سایت دیگری وارد شدید، می‌توانید خراب بودن پیوند را به مدیر آن اطلاع دهید."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "در این صفحه"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "پیوند مستقیم به «{heading}»"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "رفتن به محتوای اصلی"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "صفحهٔ اصلی"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسیر پیمایش"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "پیمایش صفحه‌ها"
+  },
+  "theme.docs.paginator.next": {
+    "message": "صفحهٔ بعد"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "صفحهٔ قبل"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبان‌ها"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "بازگشت به منوی اصلی"
+  }
+}

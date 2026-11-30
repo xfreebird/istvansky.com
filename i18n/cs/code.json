@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Zpět nahoru"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Stránku se nepodařilo zobrazit."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Zkusit znovu"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(otevře se v nové kartě)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Hlavní navigace"
+  },
+  "theme.NotFound.title": {
+    "message": "Stránka nenalezena"
+  },
+  "theme.NotFound.p1": {
+    "message": "Hledanou stránku se nepodařilo najít."
+  },
+  "theme.NotFound.p2": {
+    "message": "Pokud jste přišli přes odkaz z jiného webu, dejte jeho správci vědět, že odkaz nefunguje."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Na této stránce"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Přímý odkaz na „{heading}“"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Přejít na hlavní obsah"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Hlavní stránka"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Navigační cesta"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Přechod mezi stránkami"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Další stránka"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Předchozí stránka"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Jazyky"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "Zpět do hlavní nabídky"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "item.label.Music": {
+    "message": "Музыка"
+  },
+  "item.label.His life": {
+    "message": "Биография"
+  },
+  "item.label.Photos": {
+    "message": "Фото"
+  },
+  "item.label.Archive": {
+    "message": "Архив"
+  }
+}

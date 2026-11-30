@@ -12,7 +12,7 @@ export function photoAnchor(photo) {
 }
 
 export default function Gallery() {
-  const {i18n: {currentLocale}} = useDocusaurusContext();
+  const {i18n: {currentLocale, localeConfigs}} = useDocusaurusContext();
   const {collectAnchor} = useBrokenLinks();
   const copy = archiveText[currentLocale];
   const photos = photographs.map(photo => {
@@ -67,7 +67,8 @@ export default function Gallery() {
         onKeyDown={event => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          move(event.key === 'ArrowLeft' ? -1 : 1);
+          const nextKey = localeConfigs[currentLocale].direction === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          move(event.key === nextKey ? 1 : -1);
         }}>
         <div className={styles.viewerBar}>
           <span aria-live="polite" aria-atomic="true">

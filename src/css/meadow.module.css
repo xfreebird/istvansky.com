@@ -19,6 +19,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  /* rtl:ignore */
   object-position: 60% 54%;
 }
 .memorial::before {
@@ -26,6 +27,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
+  /* rtl:ignore */
   background:
     linear-gradient(180deg, rgb(12 23 19 / 58%), transparent 18%),
     linear-gradient(90deg, rgb(12 27 22 / 76%), rgb(12 27 22 / 66%) 27%, transparent 63%);
@@ -48,6 +50,16 @@
   line-height: 1.05;
   margin: 0 0 clamp(1.1rem, 1.6vw, 1.75rem);
 }
+/* The portrait is on the right. Keep the controls over the shaded left side. */
+html[dir='rtl'] .sky {
+  justify-self: end;
+  max-width: 52%;
+  padding-inline: 1rem max(7vw, calc((100vw - 92rem) / 2));
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  html[dir='rtl'] .sky {justify-self: stretch; max-width: 100%; padding-inline: clamp(1.1rem, 6vw, 3rem);}
+}
+html[dir='rtl'] .textLink > span {display: inline-block; transform: scaleX(-1);}
 .sky :focus-visible {outline-color: currentColor;}
 
 @media (max-width: 760px), (max-width: 1000px) and (max-height: 540px) {
@@ -90,6 +102,9 @@
   letter-spacing: -.022em;
   line-height: 1.02;
   text-wrap: balance;
+}
+html:is(:lang(ar), :lang(fa), :lang(hi)) :is(.life, .recordings, .memories, .performances) h2 {
+  line-height: 1.35;
 }
 .platform {
   font-size: 1.03rem;

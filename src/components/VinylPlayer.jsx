@@ -87,7 +87,7 @@ export default function VinylPlayer() {
             audio.current.currentTime = next;
             setElapsed(next);
           }} />
-        <span>{clockTime(elapsedSeconds)} / {clockTime(totalSeconds)}</span>
+        <span dir="ltr">{clockTime(elapsedSeconds)} / {clockTime(totalSeconds)}</span>
       </div>}
       <audio ref={audio} src={mp3} controls={!enhanced} preload="metadata" aria-label={title}
         onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}

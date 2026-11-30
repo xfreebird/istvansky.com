@@ -8,7 +8,7 @@ module.exports = {
   baseUrl: '/',
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'hu', 'it', 'es', 'de', 'fr', 'ro'],
+    locales: ['en', 'hu', 'it', 'es', 'de', 'fr', 'ro', 'cs', 'ru', 'sk', 'fa', 'ar', 'vi', 'hi'],
     localeConfigs: {
       en: {label: 'English'},
       hu: {label: 'Magyar'},
@@ -17,6 +17,13 @@ module.exports = {
       de: {label: 'Deutsch'},
       fr: {label: 'Français'},
       ro: {label: 'Română'},
+      vi: {label: 'Tiếng Việt'},
+      hi: {label: 'हिन्दी'},
+      cs: {label: 'Čeština'},
+      ru: {label: 'Русский'},
+      sk: {label: 'Slovenčina'},
+      fa: {label: 'فارسی', direction: 'rtl'},
+      ar: {label: 'العربية', direction: 'rtl'},
     },
   },
   favicon: 'images/flower-of-life.png',

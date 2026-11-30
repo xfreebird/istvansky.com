@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "पृष्ठ के शीर्ष पर जाएँ"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "पृष्ठ दिखाया नहीं जा सका।"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "फिर प्रयास करें"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य नेविगेशन"
+  },
+  "theme.NotFound.title": {
+    "message": "पृष्ठ नहीं मिला"
+  },
+  "theme.NotFound.p1": {
+    "message": "आप जो पृष्ठ ढूँढ रहे हैं वह नहीं मिला।"
+  },
+  "theme.NotFound.p2": {
+    "message": "अगर आप किसी और साइट के लिंक से यहाँ आए हैं, तो उस साइट के व्यवस्थापक को बता सकते हैं कि लिंक काम नहीं करता।"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "इस पृष्ठ पर"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "“{heading}” का सीधा लिंक"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "मुख्य सामग्री पर जाएँ"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "मुखपृष्ठ"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "नेविगेशन पथ"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "पृष्ठों के बीच जाएँ"
+  },
+  "theme.docs.paginator.next": {
+    "message": "अगला पृष्ठ"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "पिछला पृष्ठ"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "भाषाएँ"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "मुख्य मेन्यू पर लौटें"
+  }
+}

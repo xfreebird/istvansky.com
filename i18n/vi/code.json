@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Về đầu trang"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Không thể hiển thị trang."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Thử lại"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(mở trong thẻ mới)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Điều hướng chính"
+  },
+  "theme.NotFound.title": {
+    "message": "Không tìm thấy trang"
+  },
+  "theme.NotFound.p1": {
+    "message": "Không tìm thấy trang bạn yêu cầu."
+  },
+  "theme.NotFound.p2": {
+    "message": "Nếu bạn đến từ trang khác, hãy báo với quản trị viên trang đó về liên kết bị hỏng."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Trên trang này"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Liên kết trực tiếp đến “{heading}”"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Đến nội dung chính"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Trang chủ"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Đường dẫn điều hướng"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Chuyển trang"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Trang sau"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Trang trước"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Ngôn ngữ"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "Về trình đơn chính"
+  }
+}

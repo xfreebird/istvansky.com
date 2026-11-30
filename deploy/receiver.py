@@ -16,7 +16,7 @@ from urllib.parse import unquote
 HOME = Path.home().resolve()
 ROOT = HOME / "public_html/memorial-static"
 STATE = HOME / ".local/state/istvansky-release"
-LANGUAGES = ("en", "hu", "it", "es", "de", "fr", "ro")
+LANGUAGES = ("en", "hu", "it", "es", "de", "fr", "ro", "cs", "ru", "sk", "fa", "ar", "vi", "hi")
 MEDIA = ("audio", "films", "images", "wp-content")
 REVISION = r"[a-f0-9]{40}(?:-[0-9]+-[0-9]+)?"
 EXTENSIONS = set("html css js json xml txt svg png jpg jpeg webp gif ico avif woff woff2 ttf mp3 mp4 m4a webm vtt pdf".split())
@@ -145,7 +145,7 @@ def build_public_view(release, config):
     tree = safe_path(ROOT / "releases" / release, ROOT)
     # Read only the fixed media rules produced by the receiver. Earlier releases
     # have the same rules and can be materialized during rollback without uploading again.
-    media_rule = re.compile(r"RewriteRule \^((?:hu|it|es|de|fr|ro)/)?(audio|films|images|wp-content)/\(\.\+\)\$ media/\2-([a-f0-9]{64})/\$1 \[END\]")
+    media_rule = re.compile(rf"RewriteRule \^((?:{'|'.join(LANGUAGES[1:])})/)?(audio|films|images|wp-content)/\(\.\+\)\$ media/\2-([a-f0-9]{{64}})/\$1 \[END\]")
     with tempfile.TemporaryDirectory(dir=STATE) as temp:
         view = Path(temp) / "view"
         view.mkdir(mode=0o755)

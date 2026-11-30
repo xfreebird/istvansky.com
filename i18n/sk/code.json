@@ -1,0 +1,56 @@
+{
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Späť nahor"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Stránku sa nepodarilo zobraziť."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Skúsiť znova"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(otvorí sa na novej karte)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Hlavná navigácia"
+  },
+  "theme.NotFound.title": {
+    "message": "Stránka sa nenašla"
+  },
+  "theme.NotFound.p1": {
+    "message": "Hľadanú stránku sa nepodarilo nájsť."
+  },
+  "theme.NotFound.p2": {
+    "message": "Ak ste sem prišli cez odkaz z inej stránky, oznámte jej správcovi, že odkaz nefunguje."
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Na tejto stránke"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Priamy odkaz na „{heading}“"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Prejsť na hlavný obsah"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Hlavná stránka"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Navigačná cesta"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Prechod medzi stránkami"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Nasledujúca stránka"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Predchádzajúca stránka"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Jazyky"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "Späť do hlavnej ponuky"
+  }
+}
