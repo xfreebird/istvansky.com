@@ -162,14 +162,14 @@ def build_public_view(release, config):
                 source = safe_path(ROOT / "media" / f"{name}-{digest}", ROOT)
                 require(source.is_dir(), "Missing public media collection")
                 link = view / (prefix or "") / name
-                link.symlink_to(os.path.relpath(source, (final / link.relative_to(view)).parent))
+                link.symlink_to(source)
         for language in LANGUAGES:
             prefix = "" if language == "en" else language
             source = safe_path(ROOT / "bundles" / prefix / "assets", ROOT)
             require(source.is_dir(), "Missing public client assets")
             for name in MEDIA:
                 require((view / prefix / name).is_symlink(), "Missing public media route")
-            (view / prefix / "assets").symlink_to(os.path.relpath(source, final / prefix))
+            (view / prefix / "assets").symlink_to(source)
         # Apache reads this file via the fixed .htaccess symlink in the jail.
         (view / ".htaccess").write_text(config)
         view.rename(final)
@@ -250,12 +250,15 @@ def activate(release, expected):
     else:
         require(not public.exists(), "Unmanaged public release directory")
     with tempfile.TemporaryDirectory(dir=STATE) as tmp:
-        next_view = Path(tmp) / "next-view"
+        # Bluehost requires a symlink target to exist at creation time. Create
+        # relative pointer links beside their final names before renaming.
+        suffix = Path(tmp).name
+        next_view = ROOT / (".next-view-" + suffix)
         next_view.symlink_to("views/" + release)
         os.replace(next_view, public)
         # One-time upgrade for releases deployed before physical URLs were needed.
         if not (ROOT / ".htaccess").is_symlink():
-            next_router = Path(tmp) / "next-router"
+            next_router = ROOT / (".next-router-" + suffix)
             next_router.symlink_to("public-current/.htaccess")
             os.replace(next_router, ROOT / ".htaccess")
     print(f"Activated {release}")
