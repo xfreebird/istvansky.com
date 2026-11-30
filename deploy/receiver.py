@@ -133,15 +133,63 @@ def unpack(work):
             require(dest.stat().st_size == size, "Incomplete uploaded file")
 
 
+def build_public_view(release, config):
+    """Create actual public filenames for Bluehost's static-file handler."""
+    views = safe_path(ROOT / "views", ROOT)
+    views.mkdir(exist_ok=True)
+    final = safe_path(views / release, ROOT)
+    if final.exists():
+        require((final / ".htaccess").is_file() and (final / ".htaccess").read_text() == config,
+                "Existing public view does not match the release")
+        return
+    tree = safe_path(ROOT / "releases" / release, ROOT)
+    # Read only the fixed media rules produced by the receiver. Earlier releases
+    # have the same rules and can be materialized during rollback without uploading again.
+    media_rule = re.compile(r"RewriteRule \^((?:hu|it|es|de|fr|ro)/)?(audio|films|images|wp-content)/\(\.\+\)\$ media/\2-([a-f0-9]{64})/\$1 \[END\]")
+    with tempfile.TemporaryDirectory(dir=STATE) as temp:
+        view = Path(temp) / "view"
+        view.mkdir(mode=0o755)
+        for file in tree.rglob("*"):
+            if file.is_file():
+                safe_path(file, ROOT)
+                destination = view / file.relative_to(tree)
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                os.link(file, destination)
+        for line in config.splitlines():
+            match = media_rule.fullmatch(line)
+            if match:
+                prefix, name, digest = match.groups()
+                source = safe_path(ROOT / "media" / f"{name}-{digest}", ROOT)
+                require(source.is_dir(), "Missing public media collection")
+                link = view / (prefix or "") / name
+                link.symlink_to(os.path.relpath(source, (final / link.relative_to(view)).parent))
+        for language in LANGUAGES:
+            prefix = "" if language == "en" else language
+            source = safe_path(ROOT / "bundles" / prefix / "assets", ROOT)
+            require(source.is_dir(), "Missing public client assets")
+            for name in MEDIA:
+                require((view / prefix / name).is_symlink(), "Missing public media route")
+            (view / prefix / "assets").symlink_to(os.path.relpath(source, final / prefix))
+        # Apache reads this file via the fixed .htaccess symlink in the jail.
+        (view / ".htaccess").write_text(config)
+        view.rename(final)
+
+
 def current():
-    pointer = safe_path(ROOT / ".htaccess", ROOT)
+    pointer = ROOT / ".htaccess"
+    if pointer.is_symlink():
+        require(os.readlink(pointer) == "public-current/.htaccess", "Unmanaged Apache pointer")
+        public = ROOT / "public-current"
+        require(public.is_symlink(), "Missing public release pointer")
+        found = re.fullmatch(f"views/({REVISION})", os.readlink(public))
+        require(found and safe_path(ROOT / "views" / found[1] / ".htaccess", ROOT).is_file(), "Invalid public release pointer")
+        return found[1]
     if not pointer.exists():
         return "none"
-    first = pointer.read_text().splitlines()[0]
+    first = safe_path(pointer, ROOT).read_text().splitlines()[0]
     found = re.fullmatch(f"# Istvan Sky static release ({REVISION})", first)
     require(found, "Existing routing file is not a managed site release")
     return found[1]
-
 
 def stage(release):
     with tempfile.TemporaryDirectory(dir=STATE) as tmp:
@@ -182,6 +230,7 @@ def stage(release):
             require(tree_digest(published) == tree_digest(tree), "Release identifier is already used")
         else:
             tree.rename(published)
+        build_public_view(release, config)
         record = safe_path(STATE / (release + ".router"), STATE)
         require(not record.exists() or record.read_text() == config, "Immutable router collision")
         staged = work / "validated-router"
@@ -194,13 +243,21 @@ def activate(release, expected):
     require(current() == expected, "Current revision changed; switch cancelled")
     record = safe_path(STATE / (release + ".router"), STATE)
     require(record.is_file() and safe_path(ROOT / "releases" / release / "index.html", ROOT).is_file(), "Release has not been staged")
-    # Create privately, then use one rename to switch what every public request sees.
-    with tempfile.NamedTemporaryFile(mode="w", dir=STATE, delete=False) as temp:
-        temp.write(record.read_text())
-        os.fchmod(temp.fileno(), 0o644)
-        temp.flush()
-        os.fsync(temp.fileno())
-    os.replace(temp.name, ROOT / ".htaccess")
+    build_public_view(release, record.read_text())
+    public = ROOT / "public-current"
+    if public.is_symlink():
+        require(re.fullmatch(f"views/{REVISION}", os.readlink(public)), "Unmanaged public release pointer")
+    else:
+        require(not public.exists(), "Unmanaged public release directory")
+    with tempfile.TemporaryDirectory(dir=STATE) as tmp:
+        next_view = Path(tmp) / "next-view"
+        next_view.symlink_to("views/" + release)
+        os.replace(next_view, public)
+        # One-time upgrade for releases deployed before physical URLs were needed.
+        if not (ROOT / ".htaccess").is_symlink():
+            next_router = Path(tmp) / "next-router"
+            next_router.symlink_to("public-current/.htaccess")
+            os.replace(next_router, ROOT / ".htaccess")
     print(f"Activated {release}")
 
 

@@ -9,6 +9,9 @@ RewriteRule ^apple-app-site-association$ - [END]
 <Files "apple-app-site-association">
   ForceType application/json
 </Files>
+# Let the host serve existing client files and media through their physical URLs.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(?:(?:hu|it|es|de|fr|ro)/)?(?:assets|audio|films|images|wp-content/uploads)/ - [END]
 RewriteRule ^memorial-static(?:/|$) - [L]
 RewriteRule ^ - [E=MEMORIAL_PUBLIC:1]
 RewriteRule ^(.*)$ memorial-static/$1 [L]
