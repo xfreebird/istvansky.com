@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const matter = require('gray-matter');
+const legacyRedirects = require('./legacy-redirects');
 const archiveText = require('../content/locale/archive-ui.json');
 
 async function loadPage(relativePath, sourceDir, translatedDir) {
@@ -63,6 +64,10 @@ module.exports = function archivePlugin({siteDir, localizationDir, baseUrl, i18n
         // Each locale's error response must keep its language and the HTTP 404 status.
         await fs.writeFile(path.join(outDir, '.htaccess'),
           'DirectoryIndex index.html index.xml\nErrorDocument 404 ' + baseUrl + '404.html\n');
+      } else {
+        const original = await fs.readFile(path.join(siteDir, 'static/.htaccess'), 'utf8');
+        const redirects = '<IfModule mod_rewrite.c>\n' + legacyRedirects() + '</IfModule>\n';
+        await fs.writeFile(path.join(outDir, '.htaccess'), original + redirects);
       }
     },
   };
