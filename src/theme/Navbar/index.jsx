@@ -34,7 +34,10 @@ export default function Navbar() {
 
   return (
     <header className="site-header">
-      <Link className="site-signature" to="/">{navbar.title}</Link>
+      <Link className="site-signature" to="/">
+        <span className="site-emblem" aria-hidden="true" />
+        {navbar.title}
+      </Link>
       <nav aria-label={navLabel}>
         {navbar.items.map(({to, label}) => <Link key={to} to={to} activeClassName="current-section">{label}</Link>)}
       </nav>

@@ -40,5 +40,29 @@
     "url": "https://www.deezer.com/artist/7523014",
     "logoWidth": 356,
     "logoHeight": 100
+  },
+  "youtubeMusic": {
+    "name": "YouTube Music",
+    "url": "https://music.youtube.com/channel/UCFhGaNPhftvJAWhu-ONW2sQ",
+    "logoWidth": 292,
+    "logoHeight": 100
+  },
+  "amazonMusic": {
+    "name": "Amazon Music",
+    "url": "https://music.amazon.com/artists/B00TE07GIQ/istvan-sky",
+    "logoWidth": 500,
+    "logoHeight": 100
+  },
+  "tidal": {
+    "name": "TIDAL",
+    "url": "https://tidal.com/artist/istvan-sky/6529537",
+    "logoWidth": 707,
+    "logoHeight": 100
+  },
+  "qobuz": {
+    "name": "Qobuz",
+    "url": "https://www.qobuz.com/us-en/interpreter/istvan-sky/2137340",
+    "logoWidth": 252,
+    "logoHeight": 100
   }
 }

@@ -19,6 +19,8 @@ Documentarul *Az ember, aki zenével gyógyít* ne duce în vizită la István, 
 
 [Urmărește Omul care vindecă prin muzică](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
+Printre bujori, István se întreabă ce muzică ascunde o floare. [Citește povestea câtorva zile de mai petrecute în casa lui din pădure.](/the-man-who-heals-with-music/)
+
 [Citește biografia lui István](/about/)
 
 ## Avatar Healing Channeling · Bali, 2020

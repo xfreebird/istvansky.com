@@ -15,9 +15,11 @@ Eine gemeinsame Arbeit von István Sky, Estas Tonne und Pablo Arellano.
 
 ## Der Mann, der mit Musik heilt
 
-Der ungarische Film *Az ember, aki zenével gyógyít* besucht István am Rand des Waldes, in dessen Nähe er lebte und musizierte.
+Für seinen Dokumentarfilm *Az ember, aki zenével gyógyít* besuchte Szilárd Horváth István in seinem Zuhause im Wald.
 
 [Der Mann, der mit Musik heilt](https://www.youtube.com/watch?v=l8Xc2amoUz8)
+
+[Ein Besuch bei István, von den Pfingstrosen im Garten bis zum Abendessen am warmen Herd](/the-man-who-heals-with-music/)
 
 [Istváns Biografie](/about/)
 

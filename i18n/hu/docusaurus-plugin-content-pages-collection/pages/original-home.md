@@ -19,6 +19,8 @@ A film magyar címe *Az ember, aki zenével gyógyít*. Istvánt annak az erdőn
 
 [Az ember, aki zenével gyógyít](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
+A bazsarózsák között István elgondolkodik azon, vajon milyen zene lakik egy virágban. [Olvasd el, hogyan telt néhány májusi nap Istvánnál.](/the-man-who-heals-with-music/)
+
 [István életrajza](/about/)
 
 ## Avatar Healing Channeling · Bali, 2020

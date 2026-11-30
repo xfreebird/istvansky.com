@@ -5,6 +5,7 @@ import Link from '@docusaurus/Link';
 import Film from '../components/Film';
 import useMusicLocale from '../components/musicLocale';
 import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
+import {ReleaseCoverLink, ReleaseLinks} from '../components/RecordingLinks';
 import Reveal from '../components/Reveal';
 import VinylPlayer from '../components/VinylPlayer';
 import releases from '@site/content/music-releases.json';
@@ -29,11 +30,10 @@ export default function Home() {
       <main>
         <section className={styles.memorial} aria-labelledby="artist-name">
           <picture>
-            <source media="(max-width: 760px)" srcSet="/images/istvan-frame-drum-mobile.webp" width="1080" height="810" />
+            <source media="(max-width: 760px) and (orientation: portrait)" srcSet="/images/istvan-frame-drum-mobile.webp" width="1280" height="1600" />
             <img className={styles.portrait} src={portrait} width="2100" height="1400" alt={t('portraitAlt')} fetchPriority="high" />
           </picture>
           <div className={styles.sky}>
-            <span className={styles.emblem} role="img" aria-label={t('emblem')} />
             <p className={styles.dedication}>{t('dedication')}</p>
             <h1 id="artist-name">Istvan Sky</h1>
             <VinylPlayer />
@@ -45,7 +45,7 @@ export default function Home() {
             <h2 id="documentary-heading">{t('documentaryTitle')}</h2>
             {locale !== 'hu' && <p className={styles.originalTitle} lang="hu">Az ember, aki zenével gyógyít</p>}
             <p>{t('documentaryDescription')}</p>
-            <Link className={styles.textLink} to="/about/">{t('readStory')} <span aria-hidden="true">→</span></Link>
+            <Link className={styles.textLink} to="/the-man-who-heals-with-music/">{t('readStory')} <span aria-hidden="true">→</span></Link>
           </div>
           <Film id="l8Xc2amoUz8" title={t('documentaryTitle')} start={1} editorial alwaysShowWatchLink />
         </Reveal>
@@ -60,10 +60,11 @@ export default function Home() {
           </Reveal>
           <ul className={styles.recordGrid}>
             {featuredReleases.map(release => <Reveal as="li" key={release.url}>
-              <a className={styles.record} href={release.url} aria-label={t('listenBandcamp', {title: release.title})}>
+              <ReleaseCoverLink release={release} className={styles.record}>
                 <img src={release.cover} loading="lazy" width="500" height="500" alt="" />
                 <div><h3>{release.title}</h3><span>{release.year}</span></div>
-              </a>
+              </ReleaseCoverLink>
+              <ReleaseLinks release={release} />
             </Reveal>)}
           </ul>
           <Reveal as="nav" aria-label={t('streamingServices')} className={styles.streams}>

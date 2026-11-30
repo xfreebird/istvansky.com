@@ -196,17 +196,6 @@
   white-space: nowrap;
 }
 
-.releaseServices {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .25rem .75rem;
-  margin-top: .4rem;
-  font-size: .98rem;
-}
-
-.releaseServices:empty {display: none;}
-
 .films {
   margin-top: clamp(3.5rem, 7vw, 6rem);
 }

@@ -112,7 +112,7 @@ export default function ArchivePage({content: Content}) {
   const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (
     <Layout title={title} description={description}>
-      {(frontMatter.kind === 'article' || frontMatter.slug.startsWith('/category/')) && (
+      {((frontMatter.kind === 'article' && frontMatter.commentsFeed !== false) || frontMatter.slug.startsWith('/category/')) && (
         <Head><link rel="alternate" type="application/rss+xml" href={frontMatter.slug + 'feed/'}
           title={frontMatter.kind === 'article' ? copy.commentsOn.replace('{title}', title) : title} /></Head>
       )}

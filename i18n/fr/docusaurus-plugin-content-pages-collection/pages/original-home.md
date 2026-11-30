@@ -19,6 +19,8 @@ Le documentaire *Az ember, aki zenével gyógyít* nous emmène à la rencontre 
 
 [Voir L’homme qui soigne par la musique](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
+[Suivez István des pivoines du jardin jusqu’au repas qu’il prépare sur le poêle.](/the-man-who-heals-with-music/)
+
 [Lire sa biographie](/about/)
 
 ## Avatar Healing Channeling · Bali, 2020

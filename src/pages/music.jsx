@@ -3,6 +3,7 @@ import Layout from '@theme/Layout';
 import releases from '@site/content/music-releases.json';
 import Film from '../components/Film';
 import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
+import {ReleaseCoverLink, ReleaseLinks} from '../components/RecordingLinks';
 import Reveal from '../components/Reveal';
 import useMusicLocale from '../components/musicLocale';
 import styles from './music.module.css';
@@ -41,21 +42,15 @@ function ReleaseCard({release, eager = false}) {
   const Heading = release.series ? 'h4' : 'h3';
   return (
     <Reveal as="li" data-format={release.type}>
-      <a href={release.url} className={styles.release} aria-label={t('listenBandcamp', {title: release.title})}>
+      <ReleaseCoverLink release={release} className={styles.release}>
         <img src={release.cover} alt="" width="500" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" />
         <Heading>{release.title}<span aria-hidden="true" className={styles.albumArrow}>↗</span></Heading>
-      </a>
+      </ReleaseCoverLink>
       <p className={styles.year}>
         {t(release.type)} · {release.dateType === 'published' && t('published') + ' '}
         <time dateTime={release.date}>{release.year}</time>
       </p>
-      {release.services && (
-        <div className={styles.releaseServices} role="group" aria-label={t('moreServices', {title: release.title})}>
-          {Object.entries(release.services).map(([platform, href]) => (
-            href && href !== release.url && <PlatformLink key={platform} platform={platform} href={href} />
-          ))}
-        </div>
-      )}
+      <ReleaseLinks release={release} />
     </Reveal>
   );
 }

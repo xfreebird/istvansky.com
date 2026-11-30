@@ -13,11 +13,13 @@ Una colaboración entre István Sky, Estas Tonne y Pablo Arellano.
 
 [Ver The Song of the Butterfly](https://www.youtube.com/watch?v=roTqa0EaZM4)
 
-## El hombre que sana con la música
+## El hombre que cura con la música
 
 El documental húngaro *Az ember, aki zenével gyógyít* visita a István cerca del bosque donde vivía y hacía música.
 
-[Ver El hombre que sana con la música](https://www.youtube.com/watch?v=l8Xc2amoUz8)
+[Ver El hombre que cura con la música](https://www.youtube.com/watch?v=l8Xc2amoUz8)
+
+[Acompaña a István desde las peonías del jardín hasta la cena junto al fuego.](/the-man-who-heals-with-music/)
 
 [Leer su biografía](/about/)
 

@@ -10,7 +10,12 @@
     "cover": "/images/releases/pachamama.webp",
     "services": {
       "spotify": "https://open.spotify.com/album/74i508XUkANE6xcOXbdpZO",
-      "appleMusic": "https://music.apple.com/us/album/pachamama/1823297847"
+      "appleMusic": "https://music.apple.com/us/album/pachamama/1823297847",
+      "deezer": "https://www.deezer.com/album/778659241",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_kL5I7not6lgbRTLgqhk9Wu9Q3e4HzZiOo",
+      "amazonMusic": "https://music.amazon.com/albums/B0FFMYFVQV",
+      "tidal": "https://tidal.com/album/pachamama/444427180",
+      "qobuz": "https://www.qobuz.com/us-en/album/pachamama-istvan-sky/lf9e23g2bb1mc"
     },
     "featured": true
   },
@@ -54,7 +59,10 @@
     "url": "https://istvansky.bandcamp.com/album/healing-concert-moscow-part-2",
     "cover": "/images/releases/healing-concert-moscow-part-2.webp",
     "series": "moscowConcert",
-    "part": 2
+    "part": 2,
+    "services": {
+      "youtube": "https://www.youtube.com/watch?v=pfRFbKNHtCU"
+    }
   },
   {
     "title": "Healing concert Moscow Part 3",
@@ -66,7 +74,10 @@
     "url": "https://istvansky.bandcamp.com/album/healing-concert-moscow-part-3",
     "cover": "/images/releases/healing-concert-moscow-part-3.webp",
     "series": "moscowConcert",
-    "part": 3
+    "part": 3,
+    "services": {
+      "youtube": "https://www.youtube.com/watch?v=CHctbbiQsTQ"
+    }
   },
   {
     "title": "Voice Healing Meditation",
@@ -97,7 +108,12 @@
     "dateType": "released",
     "year": 2017,
     "url": "https://istvansky.bandcamp.com/track/miraculous-sky-voices",
-    "cover": "/images/releases/miraculous-sky-voices.webp"
+    "cover": "/images/releases/miraculous-sky-voices.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/732YAgLwIV5HvkSwOfRNnP",
+      "appleMusic": "https://music.apple.com/us/album/sky-voice/1231797971?i=1231797972",
+      "deezer": "https://www.deezer.com/track/356338961"
+    }
   },
   {
     "title": "Love dance - Szeretkezés tánc",
@@ -119,8 +135,28 @@
     "url": "https://istvansky.bandcamp.com/track/endless-dance-v-gtelen-t-nc",
     "cover": "/images/releases/endless-dance-v-gtelen-t-nc.webp",
     "services": {
-      "spotify": "https://open.spotify.com/album/6S7hBhhkjw44709vf8dmuL",
-      "appleMusic": "https://music.apple.com/us/album/endless-dance-ep/1223074831"
+      "spotify": "https://open.spotify.com/track/0QqG5YLL48B5YLWyF3fvvR",
+      "appleMusic": "https://music.apple.com/us/album/endless-dance/1223074831?i=1223075065",
+      "deezer": "https://www.deezer.com/track/346411171"
+    }
+  },
+  {
+    "title": "Avatar Chanting",
+    "artist": "Istvan Sky",
+    "type": "album",
+    "date": "2017-03-09",
+    "dateType": "released",
+    "year": 2017,
+    "platform": "appleMusic",
+    "url": "https://music.apple.com/us/album/avatar-chanting/1214025156",
+    "cover": "/images/releases/avatar-chanting.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/album/5148vcs2jgyAAeioc6e8KW",
+      "appleMusic": "https://music.apple.com/us/album/avatar-chanting/1214025156",
+      "deezer": "https://www.deezer.com/album/15586914",
+      "amazonMusic": "https://music.amazon.com/albums/B06XHF3342",
+      "tidal": "https://tidal.com/album/avatar-chanting/71372390",
+      "qobuz": "https://www.qobuz.com/us-en/album/avatar-chanting-istvan-sky/rwdad7jyjuxtc"
     }
   },
   {
@@ -141,7 +177,12 @@
     "dateType": "released",
     "year": 2017,
     "url": "https://istvansky.bandcamp.com/track/avatar-heart-t-nd-r-nek-life-recording",
-    "cover": "/images/releases/avatar-heart-t-nd-r-nek-life-recording.webp"
+    "cover": "/images/releases/avatar-heart-t-nd-r-nek-life-recording.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/7ivUXGOw96Pj8fT1BjW890",
+      "appleMusic": "https://music.apple.com/us/album/rainforest-1/1214071836?i=1214071975",
+      "deezer": "https://www.deezer.com/track/143859058"
+    }
   },
   {
     "title": "Istvan Sky - Om tare tu tare - Healing Mantra",
@@ -183,8 +224,9 @@
     "url": "https://istvansky.bandcamp.com/track/the-song-of-the-butterfly",
     "cover": "/images/releases/the-song-of-the-butterfly.webp",
     "services": {
-      "spotify": "https://open.spotify.com/album/2pjjklyEH12vtVMdnhPAal",
-      "appleMusic": "https://music.apple.com/us/album/the-song-of-the-butterfly-ep/1756328656"
+      "spotify": "https://open.spotify.com/track/2NGlg2JZXtF2bregDTWADI",
+      "appleMusic": "https://music.apple.com/us/album/the-song-of-the-butterfly/1756328656?i=1756328839",
+      "deezer": "https://www.deezer.com/track/2871658362"
     }
   },
   {
@@ -206,6 +248,26 @@
     "year": 2016,
     "url": "https://istvansky.bandcamp.com/track/the-greeting-of-the-master",
     "cover": "/images/releases/the-greeting-of-the-master.webp"
+  },
+  {
+    "title": "Voice of Avatar",
+    "artist": "Istvan Sky",
+    "type": "album",
+    "date": "2016-03-06",
+    "dateType": "released",
+    "year": 2016,
+    "platform": "appleMusic",
+    "url": "https://music.apple.com/us/album/voice-of-avatar/1090713032",
+    "cover": "/images/releases/voice-of-avatar.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/album/4VMEkg8wQoW4Sl1XUSCgWf",
+      "appleMusic": "https://music.apple.com/us/album/voice-of-avatar/1090713032",
+      "deezer": "https://www.deezer.com/album/12571036",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_lgJxeA0vgbGJM-ER9QlnBuSv8-Qq2aPVo",
+      "amazonMusic": "https://music.amazon.com/albums/B01CM8XLI0",
+      "tidal": "https://tidal.com/album/voice-of-avatar/58039295",
+      "qobuz": "https://www.qobuz.com/us-en/album/voice-of-avatar-istvan-sky/ke0zarl0up45b"
+    }
   },
   {
     "title": "SOUND OF WORLDS - VILÁGOK HANGJA",
@@ -255,7 +317,12 @@
     "dateType": "released",
     "year": 2015,
     "url": "https://istvansky.bandcamp.com/track/love-of-mauritius-live-concert",
-    "cover": "/images/releases/love-of-mauritius-live-concert.webp"
+    "cover": "/images/releases/love-of-mauritius-live-concert.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/13q33mxcb8Scd0FDWQI5fc",
+      "appleMusic": "https://music.apple.com/us/album/love-of-mauritius-live/1090713032?i=1090713038",
+      "deezer": "https://www.deezer.com/track/120477956"
+    }
   },
   {
     "title": "Miracle Voices",
@@ -276,7 +343,12 @@
     "dateType": "released",
     "year": 2015,
     "url": "https://istvansky.bandcamp.com/track/merkabah-earth-meditation",
-    "cover": "/images/releases/merkabah-earth-meditation.webp"
+    "cover": "/images/releases/merkabah-earth-meditation.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/3NPEgkucsQZdq8g15XKYXb",
+      "appleMusic": "https://music.apple.com/us/album/healing-avatar/1214071056?i=1214071201",
+      "deezer": "https://www.deezer.com/track/143862762"
+    }
   },
   {
     "title": "Dream Of Mauritius - Live Concert",
@@ -286,7 +358,12 @@
     "dateType": "published",
     "year": 2015,
     "url": "https://istvansky.bandcamp.com/track/dream-of-mauritius-live-concert",
-    "cover": "/images/releases/dream-of-mauritius-live-concert.webp"
+    "cover": "/images/releases/dream-of-mauritius-live-concert.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/7yDWIP2PTuUHnRmHPJAuxH",
+      "appleMusic": "https://music.apple.com/us/album/dream-of-mauritius/1214025156?i=1214025201",
+      "deezer": "https://www.deezer.com/track/143855726"
+    }
   },
   {
     "title": "Avatar Healing channeling",
@@ -296,7 +373,12 @@
     "dateType": "released",
     "year": 2015,
     "url": "https://istvansky.bandcamp.com/track/avatar-healing-channeling",
-    "cover": "/images/releases/avatar-healing-channeling.webp"
+    "cover": "/images/releases/avatar-healing-channeling.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/6obVKfhPEV3X2zV68jIQMA",
+      "appleMusic": "https://music.apple.com/us/album/light-avatar/1214025156?i=1214025198",
+      "deezer": "https://www.deezer.com/track/143855724"
+    }
   },
   {
     "title": "Merkabah Divine Meditation",
@@ -336,7 +418,12 @@
     "dateType": "released",
     "year": 2015,
     "url": "https://istvansky.bandcamp.com/track/cosmic-ritual-dance-from-the-sky",
-    "cover": "/images/releases/cosmic-ritual-dance-from-the-sky.webp"
+    "cover": "/images/releases/cosmic-ritual-dance-from-the-sky.webp",
+    "services": {
+      "spotify": "https://open.spotify.com/track/1K9oTwTAQEP8gCD32Xp7ZG",
+      "appleMusic": "https://music.apple.com/us/album/impossible-shamanic-voice/1090713032?i=1090713039",
+      "deezer": "https://www.deezer.com/track/120477958"
+    }
   },
   {
     "title": "Healing voices from the heart",
@@ -349,7 +436,12 @@
     "cover": "/images/releases/healing-voices-from-the-heart.webp",
     "services": {
       "spotify": "https://open.spotify.com/album/4M1F6zs0fTkJwDTjLjgDjU",
-      "appleMusic": "https://music.apple.com/us/album/healing-mantras-from-the-heart/1090805346"
+      "appleMusic": "https://music.apple.com/us/album/healing-mantras-from-the-heart/1090805346",
+      "deezer": "https://www.deezer.com/album/12573284",
+      "youtubeMusic": "https://music.youtube.com/playlist?list=OLAK5uy_k0POTBTFl12Iw68KYSN54m_UZfa1WdIIo",
+      "amazonMusic": "https://music.amazon.com/albums/B01CNQ6MM8",
+      "tidal": "https://tidal.com/album/healing-mantras-from-the-heart/58048577",
+      "qobuz": "https://www.qobuz.com/us-en/album/healing-mantras-from-the-heart-istvan-sky/rsb1n4qctusjb"
     }
   },
   {
@@ -362,6 +454,9 @@
     "url": "https://istvansky.bandcamp.com/album/healing-concert-moscow-part-1",
     "cover": "/images/releases/healing-concert-moscow-part-1.webp",
     "series": "moscowConcert",
-    "part": 1
+    "part": 1,
+    "services": {
+      "youtube": "https://www.youtube.com/watch?v=_wY3lTUe3SU"
+    }
   }
 ]

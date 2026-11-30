@@ -55,7 +55,17 @@ a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   background: #f5f3ed; color: #294c56;
 }
-.site-signature {font-weight: 580; font-size: clamp(1.5rem, 2.18vw, 2.35rem); white-space: nowrap; line-height: 1.1;}
+.site-signature {display: inline-flex; align-items: center; gap: .35em; font-weight: 580; font-size: clamp(1.5rem, 2.18vw, 2.35rem); white-space: nowrap; line-height: 1.1;}
+.site-emblem {
+  flex: none;
+  width: 1.24em;
+  aspect-ratio: 1;
+  background: linear-gradient(137deg, #b97716 4%, #c2814f 29%, #76629b 70%, #565589 95%);
+  mask: url('/images/flower-of-life.png') center / contain no-repeat;
+}
+body:has(.memorial-page) .site-emblem {
+  background: linear-gradient(137deg, #ffda75 4%, #f8b96e 27%, #d7a2a4 44%, #aca0d1 67%, #929acb 95%);
+}
 .site-header a {color: inherit; text-decoration: none;}
 .site-header nav {display: flex; align-items: center; gap: clamp(1.2rem, 2.6vw, 3.5rem);}
 .site-header nav a {font-size: clamp(1rem, 1.45vw, 1.5rem); padding: .45rem 0;}
@@ -84,9 +94,6 @@ body:has(.memorial-page) .site-header {
   color: #fff9eb;
 }
 body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColor;}
-@media (max-width: 760px) {
-  body:has(.memorial-page) .site-header {position: relative; color: #193e42; background: #f5f1e6;}
-}
 /* The play control belongs to the image; captions and links sit on the page. */
 .editorial-film .film-link.with-poster {background: #183746; display: grid; place-items: center;}
 .film-play {
@@ -124,6 +131,7 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
   text-decoration: underline;
   text-underline-offset: .22em;
 }
+.recording-links {display: flex; flex-wrap: wrap; align-items: center; gap: 0 .85rem; font-size: .95rem;}
 .platform-lockup {
   display: inline-flex;
   flex: none;
@@ -189,7 +197,7 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
     display: grid; grid-template-columns: minmax(0,1fr) auto;
     gap: 0 .5rem; padding: .3rem 1rem 0;
   }
-  .site-header .site-signature {grid-column: 1; grid-row: 1;}
+  .site-header .site-signature {grid-column: 1; grid-row: 1; font-size: clamp(1.12rem, 5.55vw, 1.5rem);}
   .site-header > nav {
     grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap;
     justify-content: center; gap: 0 clamp(.6rem, 3.5vw, 1.35rem);
