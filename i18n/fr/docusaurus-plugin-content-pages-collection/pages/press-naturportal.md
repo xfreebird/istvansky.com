@@ -1,0 +1,11 @@
+---
+title: "Natasa Nábozny se souvient d’István"
+slug: /about/articles/naturportal/
+kind: press
+source: naturportal
+lang: fr
+---
+
+Natasa Nábozny a entendu István pour la première fois lors d’un concert à guichets fermés dans un camp Pránanadi. Plus tard, il l’a invitée à Napfényszentély, sa maison en Hongrie. Dans son hommage de juillet 2024, elle situe le début de leur amitié lors de cette visite.
+
+À ses souvenirs personnels se mêlent des détails sur des instruments que le public connaît parfois moins bien, comme les bols chantants, la flûte et le handpan. Elle termine par une réflexion sur le deuil, nourrie de sa propre pratique bouddhiste.

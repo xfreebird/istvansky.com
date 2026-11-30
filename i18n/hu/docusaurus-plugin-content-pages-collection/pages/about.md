@@ -39,15 +39,15 @@ Műhelyfoglalkozásain régi népi énektechnikákat adott át. A hagyományos d
 
 ## Az öreg diófa alatt {#portraits-and-remembrance}
 
-Amikor 2014-ben az Origo felkereste Istvánt, a kert öreg diófája alatt gitárt vett a kezébe. Arra a kérdésre, hogy hogyan talált rá a hangjára, az édesanyjáról mesélt. Akár bánatos volt, akár örült, énekelt, a kis István pedig vele akart énekelni. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+Amikor 2014-ben az Origo felkereste Istvánt, a kert öreg diófája alatt gitárt vett a kezébe. Arra a kérdésre, hogy hogyan talált rá a hangjára, az édesanyjáról mesélt. Akár bánatos volt, akár örült, énekelt, a kis István pedig vele akart énekelni. [Beszélgetés a diófa alatt](/about/articles/origo/)
 
-Két évvel később Benedek Csilla beszélgetett vele a Bukaresti Rádió számára. István Tóth Eszterrel és Pablo Arellanóval lépett fel, az interjúban mégis a csendet emelte ki mint ajándékot. Az adás ma is meghallgatható. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+Két évvel később Benedek Csilla beszélgetett vele a Bukaresti Rádió számára. István Tóth Eszterrel és Pablo Arellanóval lépett fel, az interjúban mégis a csendet emelte ki mint ajándékot. Az adás ma is meghallgatható. [Rádióinterjú Istvánnal az énekről és a csendről](/about/articles/radio/)
 
-Halála után barátai a németországi Greiz egyik kis terét róla nevezték el. István még látta az Istvanplatzra tervezett emlékmű egyik korai változatát. A tervben egy kő is helyet kapott magyarországi jurtája mellől. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+Halála után barátai a németországi Greiz egyik kis terét róla nevezték el. István még látta az Istvanplatzra tervezett emlékmű egyik korai változatát. A tervben egy kő is helyet kapott magyarországi jurtája mellől. [Istvanplatz, emlékhely Greizban](/about/articles/greiz/)
 
 ## További olvasnivalók {#further-reading}
 
-- [Interjúk és visszaemlékezések](/articles/)
+- [Interjúk és visszaemlékezések](/about/articles/)
 - [Interjú Istvánnal](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Az ember, aki zenével gyógyít](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

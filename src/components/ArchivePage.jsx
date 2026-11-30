@@ -7,6 +7,7 @@ import MDXLink from '@theme/MDXComponents/A';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import archiveText from '@site/content/locale/archive-ui.json';
+import press from '@site/content/press.json';
 import platforms from '@site/content/platforms.json';
 import photographs from '@site/content/gallery.json';
 import Biography from './Biography';
@@ -120,6 +121,7 @@ export default function ArchivePage({content: Content}) {
       </Layout>
     );
   }
+  const source = press.find(item => item.id === frontMatter.source);
   const isGallery = frontMatter.slug === '/photos/';
   const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (
@@ -131,9 +133,14 @@ export default function ArchivePage({content: Content}) {
       <main className={isGallery ? styles.galleryPage : styles.readingPage}>
         <article lang={currentLocale === defaultLocale ? frontMatter.lang : currentLocale}>
           {frontMatter.kind === 'event' && <p lang={currentLocale} className={styles.eventStatus}>{copy.pastEvent}</p>}
+          {source && <p><Link to="/about/articles/">{copy.press}</Link></p>}
           {!contentTitle && <h1>{title}</h1>}
           <div className={styles.prose}>
             <MDXContent><Content components={hasProfileLinks ? profileComponents : components} /></MDXContent>
+            {source && <footer>
+              <strong>{copy.originalSource}</strong> · {source.publisher}{source.year && ' · ' + source.year}
+              <p><a lang={source.language} hrefLang={source.language} href={source.url}>{source.title}</a></p>
+            </footer>}
           </div>
           {isGallery && <Gallery />}
           {frontMatter.kind === 'article' && <ArticleSharing permalink={permalink} title={title} heading={copy.sharing} />}

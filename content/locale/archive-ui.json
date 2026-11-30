@@ -32,12 +32,7 @@
     "facebookAlbums": "István’s albums on {platform}",
     "articleIndex": "Articles",
     "press": "Interviews and remembrances",
-    "pressTitles": {
-      "origo": "A conversation under the walnut tree",
-      "radio": "Listen to István on singing and silence",
-      "naturportal": "Natasa Nábozny remembers István",
-      "greiz": "Istvanplatz, a memorial in Greiz"
-    }
+    "originalSource": "Original source"
   },
   "hu": {
     "title": "Archívum",
@@ -72,12 +67,7 @@
     "facebookAlbums": "István fotóalbumai – {platform}",
     "articleIndex": "Cikkek",
     "press": "Interjúk és visszaemlékezések",
-    "pressTitles": {
-      "origo": "Beszélgetés a diófa alatt",
-      "radio": "Rádióinterjú Istvánnal az énekről és a csendről",
-      "naturportal": "Nábozny Natasa visszaemlékezése Istvánra",
-      "greiz": "Istvanplatz, emlékhely Greizban"
-    }
+    "originalSource": "Eredeti forrás"
   },
   "it": {
     "title": "Archivio",
@@ -112,12 +102,7 @@
     "facebookAlbums": "Gli album di István su {platform}",
     "articleIndex": "Articoli",
     "press": "Interviste e ricordi",
-    "pressTitles": {
-      "origo": "Una conversazione sotto il noce",
-      "radio": "Ascolta István parlare del canto e del silenzio",
-      "naturportal": "Natasa Nábozny ricorda István",
-      "greiz": "Istvanplatz, un luogo della memoria a Greiz"
-    }
+    "originalSource": "Fonte originale"
   },
   "es": {
     "title": "Archivo",
@@ -152,12 +137,7 @@
     "facebookAlbums": "Los álbumes de fotos de István en {platform}",
     "articleIndex": "Artículos",
     "press": "Entrevistas y recuerdos",
-    "pressTitles": {
-      "origo": "Una conversación bajo el nogal",
-      "radio": "Escucha a István hablar del canto y el silencio",
-      "naturportal": "Natasa Nábozny recuerda a István",
-      "greiz": "Istvanplatz, un lugar de homenaje en Greiz"
-    }
+    "originalSource": "Fuente original"
   },
   "de": {
     "title": "Archiv",
@@ -192,12 +172,7 @@
     "facebookAlbums": "Istváns Fotoalben auf {platform}",
     "articleIndex": "Artikel",
     "press": "Interviews und Erinnerungen",
-    "pressTitles": {
-      "origo": "Ein Gespräch unter dem Walnussbaum",
-      "radio": "Das Radiointerview mit István über Gesang und Stille",
-      "naturportal": "Natasa Nábozny erinnert sich an István",
-      "greiz": "Istvanplatz, ein Gedenkort in Greiz"
-    }
+    "originalSource": "Originalquelle"
   },
   "fr": {
     "title": "Archives",
@@ -232,12 +207,7 @@
     "facebookAlbums": "Les albums photo d’István sur {platform}",
     "articleIndex": "Articles",
     "press": "Entretiens et hommages",
-    "pressTitles": {
-      "origo": "Une conversation sous le noyer",
-      "radio": "Écouter István parler du chant et du silence",
-      "naturportal": "Natasa Nábozny se souvient d’István",
-      "greiz": "Istvanplatz, un lieu de mémoire à Greiz"
-    }
+    "originalSource": "Source originale"
   },
   "ro": {
     "title": "Arhivă",
@@ -272,12 +242,7 @@
     "facebookAlbums": "Albumele foto ale lui István pe {platform}",
     "articleIndex": "Articole",
     "press": "Interviuri și evocări",
-    "pressTitles": {
-      "origo": "O conversație sub nucul bătrân",
-      "radio": "Ascultă-l pe István vorbind despre cântec și liniște",
-      "naturportal": "Natasa Nábozny își amintește de István",
-      "greiz": "Istvanplatz, un loc de comemorare la Greiz"
-    }
+    "originalSource": "Sursa originală"
   },
   "cs": {
     "title": "Archiv",
@@ -312,12 +277,7 @@
     "facebookAlbums": "Istvánova alba na {platform}",
     "articleIndex": "Články",
     "press": "Rozhovory a vzpomínky",
-    "pressTitles": {
-      "origo": "Rozhovor pod ořešákem",
-      "radio": "Poslechněte si Istvána o zpěvu a tichu",
-      "naturportal": "Natasa Nábozny vzpomíná na Istvána",
-      "greiz": "Istvanplatz, pamětní místo v Greizu"
-    }
+    "originalSource": "Původní zdroj"
   },
   "ru": {
     "title": "Архив",
@@ -352,12 +312,7 @@
     "facebookAlbums": "Фотоальбомы Иштвана на {platform}",
     "articleIndex": "Статьи",
     "press": "Интервью и воспоминания",
-    "pressTitles": {
-      "origo": "Беседа под ореховым деревом",
-      "radio": "Радиоинтервью с Иштваном о пении и тишине",
-      "naturportal": "Наташа Набозни вспоминает Иштвана",
-      "greiz": "Истванплац, памятное место в Грайце"
-    }
+    "originalSource": "Первоисточник"
   },
   "sk": {
     "title": "Archív",
@@ -392,12 +347,7 @@
     "facebookAlbums": "Istvánove albumy na {platform}",
     "articleIndex": "Články",
     "press": "Rozhovory a spomienky",
-    "pressTitles": {
-      "origo": "Rozhovor pod orechom",
-      "radio": "Vypočujte si Istvána o speve a tichu",
-      "naturportal": "Natasa Nábozny spomína na Istvána",
-      "greiz": "Istvanplatz, pamätné miesto v Greizi"
-    }
+    "originalSource": "Pôvodný zdroj"
   },
   "fa": {
     "title": "بایگانی",
@@ -432,12 +382,7 @@
     "facebookAlbums": "آلبوم‌های عکس ایشتوان در {platform}",
     "articleIndex": "مقاله‌ها",
     "press": "گفت‌وگوها و یادنامه‌ها",
-    "pressTitles": {
-      "origo": "گفت‌وگو زیر درخت گردو",
-      "radio": "گفت‌وگوی رادیویی با ایشتوان دربارهٔ آواز و سکوت",
-      "naturportal": "خاطرات ناتاشا نابوژنی از ایشتوان",
-      "greiz": "ایشتوان‌پلاتس، یادمانی در گرایتس"
-    }
+    "originalSource": "منبع اصلی"
   },
   "ar": {
     "title": "الأرشيف",
@@ -472,12 +417,7 @@
     "facebookAlbums": "ألبومات إشتفان على {platform}",
     "articleIndex": "مقالات",
     "press": "مقابلات وذكريات",
-    "pressTitles": {
-      "origo": "حديث تحت شجرة الجوز",
-      "radio": "استمع إلى إشتفان يتحدث عن الغناء والصمت",
-      "naturportal": "ناتاشا نابوجني تتذكّر إشتفان",
-      "greiz": "إشتفان بلاتس، ساحة تذكارية في غرايتس"
-    }
+    "originalSource": "المصدر الأصلي"
   },
   "vi": {
     "title": "Kho lưu trữ",
@@ -512,12 +452,7 @@
     "facebookAlbums": "Album ảnh của István trên {platform}",
     "articleIndex": "Bài viết",
     "press": "Phỏng vấn và hồi ức",
-    "pressTitles": {
-      "origo": "Cuộc trò chuyện dưới gốc óc chó",
-      "radio": "Nghe István nói về tiếng hát và sự tĩnh lặng",
-      "naturportal": "Natasa Nábozny nhớ về István",
-      "greiz": "Istvanplatz, nơi tưởng nhớ István ở Greiz"
-    }
+    "originalSource": "Nguồn gốc"
   },
   "hi": {
     "title": "अभिलेखागार",
@@ -552,11 +487,6 @@
     "facebookAlbums": "{platform} पर इश्तवान के फ़ोटो एल्बम",
     "articleIndex": "लेख",
     "press": "साक्षात्कार और संस्मरण",
-    "pressTitles": {
-      "origo": "अखरोट के पेड़ के नीचे एक बातचीत",
-      "radio": "गायन और मौन पर इश्तवान का रेडियो साक्षात्कार सुनें",
-      "naturportal": "नताशा नाबोज़्नी की इश्तवान से जुड़ी यादें",
-      "greiz": "ग्राइत्स में इश्तवान की याद में बना चौक"
-    }
+    "originalSource": "मूल स्रोत"
   }
 }

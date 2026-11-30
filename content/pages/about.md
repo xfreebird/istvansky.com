@@ -48,15 +48,15 @@ In a workshop you get to know about ancient folk music singing techniques. Throu
 
 ## Under the walnut tree {#portraits-and-remembrance}
 
-When Origo visited István in 2014, he picked up a guitar beneath the old walnut tree in his garden. Asked where his singing began, he spoke of his mother. Whether she was sad or happy, she sang, and as a child he wanted to join her. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+When Origo visited István in 2014, he picked up a guitar beneath the old walnut tree in his garden. Asked where his singing began, he spoke of his mother. Whether she was sad or happy, she sang, and as a child he wanted to join her. [A conversation under the walnut tree](/about/articles/origo/)
 
-Two years later, Csilla Benedek recorded a conversation with him for Bukaresti Rádió. He had performed with Eszter Tóth and Pablo Arellano, yet the gift he wanted to talk about was silence. The station has kept the broadcast available to hear. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+Two years later, Csilla Benedek recorded a conversation with him for Bukaresti Rádió. He had performed with Eszter Tóth and Pablo Arellano, yet the gift he wanted to talk about was silence. The station has kept the broadcast available to hear. [Listen to István on singing and silence](/about/articles/radio/)
 
-After his death, friends in Greiz, Germany, named a small square Istvanplatz in his memory. István had seen an early design for its monument. A stone from near his yurt in Hungary became part of the project. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+After his death, friends in Greiz, Germany, named a small square Istvanplatz in his memory. István had seen an early design for its monument. A stone from near his yurt in Hungary became part of the project. [Istvanplatz, a memorial in Greiz](/about/articles/greiz/)
 
 ## Further reading {#further-reading}
 
-- [Interviews and remembrances](/articles/)
+- [Interviews and remembrances](/about/articles/)
 - [Read an interview with István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [The Man Who Heals with Music](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

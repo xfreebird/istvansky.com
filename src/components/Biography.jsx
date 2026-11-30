@@ -1,4 +1,6 @@
 import React, {useEffect, useRef, useState} from 'react';
+import Link from '@docusaurus/Link';
+import archiveText from '@site/content/locale/archive-ui.json';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import reader from './Reader.module.css';
 import styles from './Biography.module.css';
@@ -53,6 +55,7 @@ export default function Biography({title, description, contentsLabel, toc, child
           <time dateTime="2024-07-13">{date.format(new Date('2024-07-13'))}</time>
         </p>
         <p>{description}</p>
+        <Link to="/about/articles/">{archiveText[currentLocale].press}</Link>
       </div>
       <img src="/images/istvan-biography.webp" width="840" height="560" alt="" />
     </header>

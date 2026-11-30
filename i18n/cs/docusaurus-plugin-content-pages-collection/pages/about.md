@@ -39,15 +39,15 @@ V workshopu se dozvíte o starých lidových zpěvných technikách. Prostředni
 
 ## Pod starým ořešákem {#portraits-and-remembrance}
 
-Když v roce 2014 přijela za Istvánem redakce Origa, vzal pod starým ořešákem na zahradě do ruky kytaru. Na otázku, jak objevil svůj hlas, zavzpomínal na matku. Zpívala v radosti i ve smutku a on se k ní jako dítě chtěl přidat. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+Když v roce 2014 přijela za Istvánem redakce Origa, vzal pod starým ořešákem na zahradě do ruky kytaru. Na otázku, jak objevil svůj hlas, zavzpomínal na matku. Zpívala v radosti i ve smutku a on se k ní jako dítě chtěl přidat. [Rozhovor pod ořešákem](/about/articles/origo/)
 
-O dva roky později s ním pro Bukaresti Rádió natočila rozhovor Csilla Benedek. Vystupoval s Eszter Tóth a Pablem Arellanem, ale v rozhovoru mluvil také o tichu jako o daru. Nahrávku lze dodnes poslouchat. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+O dva roky později s ním pro Bukaresti Rádió natočila rozhovor Csilla Benedek. Vystupoval s Eszter Tóth a Pablem Arellanem, ale v rozhovoru mluvil také o tichu jako o daru. Nahrávku lze dodnes poslouchat. [Poslechněte si Istvána o zpěvu a tichu](/about/articles/radio/)
 
-Po jeho smrti pojmenovali přátelé v německém Greizu malé náměstí na jeho památku Istvanplatz. První návrh památníku István ještě viděl. Součástí projektu je kámen z okolí jeho jurty v Maďarsku. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+Po jeho smrti pojmenovali přátelé v německém Greizu malé náměstí na jeho památku Istvanplatz. První návrh památníku István ještě viděl. Součástí projektu je kámen z okolí jeho jurty v Maďarsku. [Istvanplatz, pamětní místo v Greizu](/about/articles/greiz/)
 
 ## Další čtení {#further-reading}
 
-- [Rozhovory a vzpomínky](/articles/)
+- [Rozhovory a vzpomínky](/about/articles/)
 - [Přečtěte si rozhovor s Istvánem.](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Muž, který léčí hudbou](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

@@ -39,15 +39,15 @@ En sus talleres enseñaba antiguas técnicas vocales de la música popular. A tr
 
 ## Bajo el viejo nogal {#portraits-and-remembrance}
 
-Cuando Origo visitó a István en 2014, tomó la guitarra bajo el viejo nogal de su jardín. Le preguntaron cómo había descubierto su voz y recordó a su madre. Cantaba cuando estaba triste y cuando estaba contenta. De niño, él quería cantar con ella. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+Cuando Origo visitó a István en 2014, tomó la guitarra bajo el viejo nogal de su jardín. Le preguntaron cómo había descubierto su voz y recordó a su madre. Cantaba cuando estaba triste y cuando estaba contenta. De niño, él quería cantar con ella. [Una conversación bajo el nogal](/about/articles/origo/)
 
-Dos años después, Csilla Benedek lo entrevistó para Bukaresti Rádió. Había actuado con Eszter Tóth y Pablo Arellano, pero en la conversación destacó el regalo que para él suponía el silencio. La emisora conserva la grabación. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+Dos años después, Csilla Benedek lo entrevistó para Bukaresti Rádió. Había actuado con Eszter Tóth y Pablo Arellano, pero en la conversación destacó el regalo que para él suponía el silencio. La emisora conserva la grabación. [Escucha a István hablar del canto y el silencio](/about/articles/radio/)
 
-Tras su muerte, sus amigos de la ciudad alemana de Greiz dieron a una pequeña plaza el nombre de Istvanplatz. István había visto un primer diseño del monumento. El proyecto incorpora una piedra recogida cerca de su yurta en Hungría. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+Tras su muerte, sus amigos de la ciudad alemana de Greiz dieron a una pequeña plaza el nombre de Istvanplatz. István había visto un primer diseño del monumento. El proyecto incorpora una piedra recogida cerca de su yurta en Hungría. [Istvanplatz, un lugar de homenaje en Greiz](/about/articles/greiz/)
 
 ## Para seguir leyendo {#further-reading}
 
-- [Entrevistas y recuerdos](/articles/)
+- [Entrevistas y recuerdos](/about/articles/)
 - [Leer una entrevista con István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [El hombre que cura con la música](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

@@ -3,6 +3,7 @@ DirectoryIndex index.html index.xml
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^((?:[a-z]{2}/)?)articles/?$ /$1about/articles/ [R=301,L]
 RewriteRule ^(?:index\.php/)?home/?$ / [R=301,L]
 RewriteRule ^feed/(?:rss2/?)?$ /feed/index.xml [L]
 RewriteRule ^feed/(?:rss|atom|rdf)/?$ /feed/ [R=301,L]

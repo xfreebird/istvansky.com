@@ -39,15 +39,15 @@ Muzica plină de farmec pe care István o lasă să curgă în jurul său vine d
 
 ## Sub nucul bătrân {#portraits-and-remembrance}
 
-Când l-a vizitat Origo în 2014, István și-a luat chitara sub nucul bătrân din grădină. Întrebat cum și-a descoperit vocea, și-a amintit de mama lui. Cânta și la bucurie, și la necaz, iar el, copil fiind, își dorea să cânte alături de ea. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+Când l-a vizitat Origo în 2014, István și-a luat chitara sub nucul bătrân din grădină. Întrebat cum și-a descoperit vocea, și-a amintit de mama lui. Cânta și la bucurie, și la necaz, iar el, copil fiind, își dorea să cânte alături de ea. [O conversație sub nucul bătrân](/about/articles/origo/)
 
-Doi ani mai târziu, Csilla Benedek l-a intervievat pentru Bukaresti Rádió. István cântase cu Eszter Tóth și Pablo Arellano, dar în interviu a vorbit despre darul liniștii. Emisiunea poate fi ascultată în arhiva postului. [Bukaresti Rádió](https://www.bukarestiradio.ro/2016/12/28/jeszenszky-istvan-hangszerzetes-aki-enekel-orok-szabadsagban-van/)
+Doi ani mai târziu, Csilla Benedek l-a intervievat pentru Bukaresti Rádió. István cântase cu Eszter Tóth și Pablo Arellano, dar în interviu a vorbit despre darul liniștii. Emisiunea poate fi ascultată în arhiva postului. [Ascultă-l pe István vorbind despre cântec și liniște](/about/articles/radio/)
 
-După moartea lui, prietenii săi din orașul german Greiz au numit o piațetă Istvanplatz în amintirea sa. István apucase să vadă o schiță a monumentului. Din proiect face parte și o piatră adusă de lângă iurta sa din Ungaria. [Istvanplatz](https://artifex-babel.de/en/haus/istvan_platz_en.html)
+După moartea lui, prietenii săi din orașul german Greiz au numit o piațetă Istvanplatz în amintirea sa. István apucase să vadă o schiță a monumentului. Din proiect face parte și o piatră adusă de lângă iurta sa din Ungaria. [Istvanplatz, un loc de comemorare la Greiz](/about/articles/greiz/)
 
 ## Lecturi suplimentare {#further-reading}
 
-- [Interviuri și evocări](/articles/)
+- [Interviuri și evocări](/about/articles/)
 - [Citește un interviu cu István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Omul care vindecă prin muzică](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)
