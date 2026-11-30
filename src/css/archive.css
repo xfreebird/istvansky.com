@@ -68,13 +68,19 @@ a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #
 }
 
 body:has(.memorial-page) {
-  --ifm-background-color: #fffdf8;
-  --ifm-heading-color: #643718;
-  --ifm-font-color-base: #463729;
-  --ifm-link-color: #8e4013;
-  --ifm-link-hover-color: #633010;
-  --ifm-footer-background-color: #fff2d3;
-  --ifm-footer-link-color: #733b17;
+  --ifm-background-color: #f6f8f7;
+  --ifm-heading-color: #173f55;
+  --ifm-font-color-base: #293f4a;
+  --ifm-link-color: #235473;
+  --ifm-link-hover-color: #133a52;
+  --ifm-footer-background-color: #e6eef1;
+  --ifm-footer-link-color: #294b5c;
 }
-body:has(.memorial-page) .site-header {background: #fffdf8; color: #60371c;}
-.memorial-page .film-link.with-poster span {background: #85400e; color: white;}
+body:has(.memorial-page) .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  background: transparent;
+  color: #13384e;
+}
+.memorial-page .film-link.with-poster span {background: #23495c; color: white;}

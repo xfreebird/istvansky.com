@@ -5,7 +5,7 @@ import Link from '@docusaurus/Link';
 import Film from '../components/Film';
 import styles from '../css/meadow.module.css';
 
-const meadow = '/images/istvan-in-the-field.webp';
+const meadow = '/images/istvan-meadow-restored.webp';
 const recording = 'https://www.youtube.com/watch?v=roTqa0EaZM4';
 
 export default function Home() {
@@ -30,8 +30,9 @@ export default function Home() {
       </Head>
       <main>
         <section className={styles.memorial} aria-labelledby="artist-name">
+          <img className={styles.meadow} src={meadow} width="1536" height="1024" alt="István standing with open arms in a wildflower meadow, with hills behind him." fetchPriority="high" />
           <div className={styles.sky}>
-            <img className={styles.emblem} src="/images/flower-of-life.png" width="373" height="372" alt="Flower of Life" />
+            <span className={styles.emblem} role="img" aria-label="Flower of Life" />
             <p className={styles.dedication}>In memory of</p>
             <h1 id="artist-name">Istvan Sky</h1>
             <a className={styles.listen} href={recording} onClick={begin} ref={trigger}>
@@ -39,7 +40,6 @@ export default function Home() {
               <span>Listen to The Song of the Butterfly</span>
             </a>
           </div>
-          <img className={styles.meadow} src={meadow} srcSet={'/images/istvan-in-the-field-960.webp 960w, ' + meadow + ' 1920w'} sizes="100vw" alt="Istvan sits cross-legged among meadow flowers, wearing saffron and white, his palms open." width="1920" height="1280" fetchPriority="high" />
         </section>
         <section className={styles.life} id="documentary" aria-labelledby="documentary-heading">
           <div>
