@@ -3,7 +3,7 @@ const platforms = require('./content/platforms.json');
 /** @type {import('@docusaurus/types').Config} */
 module.exports = {
   title: 'Istvan Sky',
-  tagline: 'Music, photographs and writings from the life of Jeszenszky István.',
+  tagline: 'Music, photos and writings from the life of Jeszenszky István.',
   url: 'https://www.istvansky.com',
   baseUrl: '/',
   i18n: {
@@ -49,7 +49,7 @@ module.exports = {
       items: [
         {label: 'Music', to: '/music/'},
         {label: 'His life', to: '/about/'},
-        {label: 'Photographs', to: '/photos/'},
+        {label: 'Photos', to: '/photos/'},
         {label: 'Archive', to: '/archive/'},
       ],
     },

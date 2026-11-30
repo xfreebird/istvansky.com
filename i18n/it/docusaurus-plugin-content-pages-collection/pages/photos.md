@@ -1,6 +1,6 @@
 ---
-title: Fotografie
-description: Sfoglia 35 fotografie di István nel giardino di casa, tra le colline e sul palco con altri musicisti.
+title: Foto
+description: Sfoglia 35 foto di István nel suo giardino, tra le colline e sul palco con altri musicisti.
 slug: /photos/
 kind: page
 lang: it

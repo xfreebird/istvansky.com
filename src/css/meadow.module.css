@@ -1,13 +1,16 @@
 .memorial {
   position: relative;
   isolation: isolate;
+  display: grid;
+  align-items: center;
   width: 100%;
-  min-height: 43rem;
-  aspect-ratio: 5 / 3;
+  height: clamp(35rem, min(66.67vw, 100svh), 66rem);
   margin: 0;
-  background: #bbd7e9;
-  color: #13384e;
+  background: #20362c;
+  color: #fff9eb;
+  --record-accent: #e4b96f;
 }
+.memorial > picture {display: block; grid-area: 1 / 1;}
 .portrait {
   position: absolute;
   inset: 0;
@@ -16,58 +19,72 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 30%;
+  object-position: 60% 54%;
 }
 .memorial::before {
   content: '';
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to bottom, rgb(249 244 231 / 29%), rgb(249 244 231 / 9%) 38%, transparent 58%);
+  background:
+    linear-gradient(180deg, rgb(12 23 19 / 58%), transparent 18%),
+    linear-gradient(90deg, rgb(12 27 22 / 76%), rgb(12 27 22 / 66%) 27%, transparent 63%);
   pointer-events: none;
 }
 .sky {
+  grid-area: 1 / 1;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   flex-direction: column;
-  padding: clamp(4.5rem, 5.1vw, 6rem) 1rem 0;
-  text-align: center;
+  padding: 3.75rem 1rem 0 max(7vw, calc((100% - 92rem) / 2));
 }
 .emblem {
   display: block;
-  width: clamp(6rem, 9.2vw, 10.5rem);
+  width: clamp(4.75rem, 6.2vw, 7rem);
   aspect-ratio: 373 / 372;
-  background: linear-gradient(137deg, #e3bc58 4%, #c78c48 27%, #926768 44%, #575080 67%, #374977 95%);
+  background: linear-gradient(137deg, #ffda75 4%, #f8b96e 27%, #d7a2a4 44%, #aca0d1 67%, #929acb 95%);
   mask: url('/images/flower-of-life.png') center / contain no-repeat;
 }
-.dedication {font-weight: 440; font-size: clamp(1.2rem, 1.6vw, 1.6rem); line-height: 1.22; margin: .35rem 0 0;}
+.dedication {font-weight: 440; font-size: clamp(1.2rem, 1.6vw, 1.6rem); line-height: 1.22; margin: .7rem 0 0;}
 .sky h1 {
   color: inherit;
-  font-size: clamp(4.5rem, 7.3vw, 7.8rem);
+  font-size: clamp(4.4rem, 7.7vw, 8rem);
   font-weight: 525;
   font-style: italic;
   letter-spacing: -.015em;
-  line-height: 1.02;
-  margin: 0 0 clamp(.8rem, 1.5vw, 1.5rem);
+  line-height: 1.05;
+  margin: 0 0 clamp(1.1rem, 1.6vw, 1.75rem);
 }
+.sky :focus-visible {outline-color: currentColor;}
 
-@media (min-width: 761px) {
+@media (max-width: 760px) {
+  .memorial {
+    display: block;
+    height: auto;
+    color: #193e42;
+    background: #f5f1e6;
+    --record-accent: #1c4960;
+  }
+  .memorial::before {display: none;}
+  .portrait {position: static; height: auto; aspect-ratio: 4 / 3;}
   .sky {
-    align-items: flex-start;
-    padding: clamp(5.25rem, 7vw, 8rem) 2rem 0 max(7vw, calc((100% - 92rem) / 2));
-    text-align: left;
+    display: grid;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 4vw, 2rem) .8rem clamp(1.45rem, 4vw, 2rem);
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0 .9rem;
   }
-  .emblem {width: clamp(4.75rem, 6.2vw, 7rem);}
-  .dedication {margin-top: .7rem;}
-  .sky h1 {
-    font-size: clamp(4.6rem, 8.1vw, 8.7rem);
-    line-height: 1.05;
-    margin-bottom: clamp(1.1rem, 1.6vw, 1.75rem);
+  .emblem {
+    grid-area: 1 / 1 / 3 / 2;
+    width: clamp(2.8rem, 13vw, 4.7rem);
+    background: linear-gradient(137deg, #cb992e 4%, #bc793c 27%, #926768 44%, #575080 67%, #374977 95%);
   }
-}
-@media (min-width: 1051px) {
-  .memorial {max-height: 100svh;}
-  .portrait {object-position: 50% 52%;}
+  .dedication {grid-column: 2; margin: 0; font-size: 1rem;}
+  .sky h1 {grid-column: 2; font-size: clamp(2.75rem, 13vw, 4.5rem); margin: 0;}
+  .sky > [role='group'] {grid-column: 1 / -1; justify-self: center; margin-top: 1rem;}
 }
 .life, .recordings, .memories, .performances {
   --gutter: max(clamp(1.35rem, 5.8vw, 7rem), calc((100vw - 90rem) / 2));
@@ -180,18 +197,4 @@
 .performancesGrid h3 {margin: .9rem 0 0; font-size: clamp(1.35rem, 2.2vw, 2.25rem); font-weight: 520; letter-spacing: -.015em; line-height: 1.2;}
 @media (max-width: 620px) {
   .performancesGrid {grid-template-columns: 1fr;}
-}
-@media (min-width: 621px) and (max-width: 1050px) {
-  .portrait {object-position: 76% 30%;}
-}
-@media (max-width: 620px) {
-  .memorial {min-height: clamp(42.5rem, 86svh, 53rem); aspect-ratio: auto;}
-  .sky {padding-top: 6rem;}
-  .emblem {width: clamp(4.55rem, 14.5vw, 5.35rem);}
-  .sky h1 {font-size: clamp(4.1rem, 15vw, 5rem);}
-}
-
-@media (max-width: 360px) {
-  .sky {padding-top: 7.9rem;}
-  .sky h1 {font-size: clamp(3.25rem, 17vw, 4.1rem);}
 }

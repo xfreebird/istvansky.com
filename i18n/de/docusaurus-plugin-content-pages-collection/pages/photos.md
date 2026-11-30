@@ -1,6 +1,6 @@
 ---
-title: "Fotografien"
-description: Durchsuchen Sie 35 Fotografien von István zu Hause in seinem Garten, zwischen den Hügeln und auf der Bühne mit anderen Musikern.
+title: Fotos
+description: Entdecke 35 Fotos von István in seinem Garten, in der Hügellandschaft und mit anderen Musikern auf der Bühne.
 slug: /photos/
 kind: page
 lang: de

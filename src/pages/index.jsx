@@ -10,7 +10,7 @@ import VinylPlayer from '../components/VinylPlayer';
 import releases from '@site/content/music-releases.json';
 import styles from '../css/meadow.module.css';
 
-const portrait = '/images/istvan-hillside-sky.webp';
+const portrait = '/images/istvan-frame-drum.webp';
 
 const featuredReleases = releases.filter(release => release.featured);
 const performances = [
@@ -29,8 +29,8 @@ export default function Home() {
       <main>
         <section className={styles.memorial} aria-labelledby="artist-name">
           <picture>
-            <source media="(max-width: 620px)" srcSet="/images/istvan-hillside-sky-mobile.webp" width="900" height="1600" />
-            <img className={styles.portrait} src={portrait} width="1536" height="1024" alt={t('portraitAlt')} fetchPriority="high" />
+            <source media="(max-width: 760px)" srcSet="/images/istvan-frame-drum-mobile.webp" width="1080" height="810" />
+            <img className={styles.portrait} src={portrait} width="2100" height="1400" alt={t('portraitAlt')} fetchPriority="high" />
           </picture>
           <div className={styles.sky}>
             <span className={styles.emblem} role="img" aria-label={t('emblem')} />

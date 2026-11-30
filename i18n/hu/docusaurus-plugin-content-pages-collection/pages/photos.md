@@ -1,6 +1,6 @@
 ---
-title: "Fényképek"
-description: Böngésszen 35 képet Istvánról otthon a kertjében, a hegyek között és a színpadon zenésztársaikkal.
+title: Fotók
+description: 35 fotó Istvánról a kertjében, a dombok között és zenésztársaival a színpadon.
 slug: /photos/
 kind: page
 lang: hu

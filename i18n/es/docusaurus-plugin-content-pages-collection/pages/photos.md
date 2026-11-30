@@ -1,6 +1,6 @@
 ---
-title: "Fotografías"
-description: Navega 35 fotografías de István en casa en su jardín, entre las colinas, y en el escenario con otros músicos.
+title: Fotos
+description: Explora 35 fotos de István en su jardín, entre las colinas y en el escenario con otros músicos.
 slug: /photos/
 kind: page
 lang: es

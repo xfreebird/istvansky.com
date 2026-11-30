@@ -81,7 +81,11 @@ body:has(.memorial-page) .site-header {
   inset: 0 0 auto;
   z-index: 1;
   background: transparent;
-  color: #13384e;
+  color: #fff9eb;
+}
+body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColor;}
+@media (max-width: 760px) {
+  body:has(.memorial-page) .site-header {position: relative; color: #193e42; background: #f5f1e6;}
 }
 /* The play control belongs to the image; captions and links sit on the page. */
 .editorial-film .film-link.with-poster {background: #183746; display: grid; place-items: center;}

@@ -1,4 +1,4 @@
-.player {display: inline-flex; max-width: 100%; align-items: center; justify-content: center; gap: .95rem; text-align: start; color: #13384e;}
+.player {display: inline-flex; max-width: 100%; align-items: center; justify-content: center; gap: .95rem; text-align: start; color: inherit;}
 .toggle {
   flex: none; position: relative; display: grid; place-items: center;
   width: clamp(3.7rem, 5.1vw, 5.25rem); aspect-ratio: 1; padding: 0;
@@ -37,7 +37,7 @@
 .track {min-width: 0;}
 .track strong {display: block; font-weight: 570; font-size: clamp(1.04rem, 1.55vw, 1.42rem); line-height: 1.2;}
 .progress {display: flex; align-items: center; min-height: 30px; gap: .55rem;}
-.progress input {flex: 1 1 7rem; width: 7rem; min-width: 2rem; height: 24px; margin: 0; accent-color: #1c4960; cursor: pointer;}
+.progress input {flex: 1 1 7rem; width: 7rem; min-width: 2rem; height: 24px; margin: 0; accent-color: var(--record-accent, #1c4960); cursor: pointer;}
 .progress span {white-space: nowrap; font-variant-numeric: tabular-nums; font-size: .84rem; font-weight: 500;}
 .track audio[controls] {display: block; max-width: 100%; margin-top: .3rem;}
 .fallback {display: inline-block; color: inherit; text-decoration: underline;}
