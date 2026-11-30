@@ -50,6 +50,7 @@ export default function Biography({title, description, contentsLabel, toc, child
       <div>
         <h1>{title}</h1>
         <p className={styles.dates}>
+          {archiveText[currentLocale].birthName} · <bdi lang="hu" dir="ltr">Jeszenszki István</bdi><br />
           <time dateTime="1962-11-10">{date.format(new Date('1962-11-10'))}</time>
           {' – '}
           <time dateTime="2024-07-13">{date.format(new Date('2024-07-13'))}</time>
