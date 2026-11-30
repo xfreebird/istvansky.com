@@ -40,6 +40,11 @@ def check(release, origin="https://www.istvansky.com"):
         heading = re.search(r'<h2\b[^>]*\bid="documentary-heading"[^>]*>(.*?)</h2>', page, re.S)
         if f'<html lang="{language}"' not in page or not heading or html.unescape(heading[1]) != expected:
             raise ValueError(f"Unexpected {language} homepage or documentary heading")
+        direct, _ = fetch(prefix + "/index.html")
+        missing, _ = fetch(prefix + "/missing-deployment-check/", status=404)
+        language_tag = f'<html lang="{language}"'.encode()
+        if language_tag not in direct or language_tag not in missing or b"Docusaurus" not in missing:
+            raise ValueError(f"Incorrect explicit index or 404 page for {language}")
         assets = re.findall(r'(?:href|src)="(/[^"]+\.(?:css|js))"', page)
         if not assets:
             raise ValueError(f"Missing {language} client assets")
@@ -60,9 +65,6 @@ def check(release, origin="https://www.istvansky.com"):
     audio, _ = fetch("/audio/heal-my-love.mp3", status=206, headers={"Range": "bytes=0-9"})
     if len(audio) != 10:
         raise ValueError("Audio seek request did not return the requested range")
-    missing, _ = fetch("/missing-deployment-check/", status=404)
-    if b"Docusaurus" not in missing:
-        raise ValueError("Missing custom 404 page")
     print(f"Verified {release} on {origin} in all seven languages.")
 
 
