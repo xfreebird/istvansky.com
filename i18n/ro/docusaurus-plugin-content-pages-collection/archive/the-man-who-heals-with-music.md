@@ -17,7 +17,7 @@ Mai târziu, István stă turcește în pragul ușii deschise, cu chitara în br
 
 Spre sfârșitul vizitei, István îngrijește focul din sobă. „Hai să mai punem niște lemne.” Mănâncă mălai fiert în lapte, cu miere și scorțișoară, dintr-un castron de lemn, cu o lingură tot de lemn. Când se întinde să se odihnească, Horváth iese cu camera afară. Într-unul dintre ultimele cadre se vede cheia de la ușă.
 
-[Urmărește documentarul „Omul care vindecă prin muzică”](https://www.youtube.com/watch?v=l8Xc2amoUz8)
+[Urmărește Omul care vindecă prin muzică](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
 *Szilárd Horváth a filmat documentarul în limba maghiară. Citatele în română sunt traduse după subtitrarea în engleză a filmului.*
 

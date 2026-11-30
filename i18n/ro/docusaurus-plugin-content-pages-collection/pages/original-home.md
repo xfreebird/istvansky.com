@@ -15,7 +15,7 @@ O colaborare între István Sky, Estas Tonne și Pablo Arellano.
 
 ## Omul care vindecă prin muzică
 
-Documentarul *Az ember, aki zenével gyógyít* ne duce în vizită la István, lângă pădurea unde locuia și cânta.
+Documentarul ne duce în vizită la István, lângă pădurea unde locuia și cânta.
 
 [Urmărește Omul care vindecă prin muzică](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

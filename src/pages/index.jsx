@@ -21,7 +21,7 @@ const performances = [
 ];
 
 export default function Home() {
-  const {t, locale} = useMusicLocale();
+  const {t} = useMusicLocale();
   return (
     <Layout wrapperClassName="memorial-page" title={t('homeTitle')} description={t('homeDescription')}>
       <Head>
@@ -44,7 +44,6 @@ export default function Home() {
           <div className={styles.filmText}>
             <p className={styles.credit}>{t('documentaryBy')}</p>
             <h2 id="documentary-heading">{t('documentaryTitle')}</h2>
-            {locale !== 'hu' && <p className={styles.originalTitle} lang="hu">Az ember, aki zenével gyógyít</p>}
             <p>{t('documentaryDescription')}</p>
             <Link className={styles.textLink} to="/the-man-who-heals-with-music/">{t('readStory')} <span aria-hidden="true">→</span></Link>
           </div>

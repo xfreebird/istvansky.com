@@ -121,7 +121,6 @@
   margin: 1.3rem 0 .8rem;
 }
 .filmText .credit {margin: 0; font-size: 1rem; color: #355e6b;}
-.filmText .originalTitle {margin: 0; font-size: clamp(1rem, 1.35vw, 1.25rem);}
 .life figure {margin: 0; min-width: 0;}
 .life figcaption {margin: .65rem var(--gutter) 0 0; text-align: end; font-size: .96rem;}
 .recordings {padding: 0 var(--gutter) var(--space);}

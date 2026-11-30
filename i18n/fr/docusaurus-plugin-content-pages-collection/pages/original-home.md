@@ -15,7 +15,7 @@ Une collaboration entre István Sky, Estas Tonne et Pablo Arellano.
 
 ## L’homme qui soigne par la musique
 
-Le documentaire *Az ember, aki zenével gyógyít* nous emmène à la rencontre d’István, près de la forêt où il vivait et jouait de la musique.
+Le documentaire nous emmène à la rencontre d’István, près de la forêt où il vivait et jouait de la musique.
 
 [Voir L’homme qui soigne par la musique](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

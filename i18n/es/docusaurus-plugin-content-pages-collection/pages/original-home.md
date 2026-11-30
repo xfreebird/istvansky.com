@@ -15,7 +15,7 @@ Una colaboración entre István Sky, Estas Tonne y Pablo Arellano.
 
 ## El hombre que cura con la música
 
-El documental húngaro *Az ember, aki zenével gyógyít* visita a István cerca del bosque donde vivía y hacía música.
+En este documental húngaro visitamos a István cerca del bosque donde vivía y hacía música.
 
 [Ver El hombre que cura con la música](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
