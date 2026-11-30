@@ -146,6 +146,23 @@
   object-fit: cover;
 }
 
+.morePhotos {
+  margin-top: clamp(3rem, 7vw, 6rem);
+}
+
+.morePhotos h2 {
+  margin: 0 0 .65rem;
+}
+
+.photoLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .viewer {
   padding: clamp(.75rem, 2vw, 1.5rem);
   border: 0;

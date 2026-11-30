@@ -158,7 +158,8 @@
   padding: 0 var(--gutter) 0 0;
   background: #f1ecdf;
 }
-.pond {width: 100%; height: auto; display: block;}
+.photosEntry {display: block;}
+.photosEntry img {display: block; width: 100%; height: auto;}
 .memoryText {padding: clamp(1.5rem, 4.5vw, 4.5rem) 0;}
 .memories h2 {max-width: 11ch;}
 
@@ -174,7 +175,6 @@
   .record > div > span {display: inline-block; margin-top: .25rem;}
   .memories {padding: 0; gap: 0;}
   .memoryText {padding: 1.8rem var(--gutter) 3rem;}
-  .pond {max-height: 32rem; object-fit: cover;}
 }
 @media (max-width: 540px) {
   .recordGrid {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem;}

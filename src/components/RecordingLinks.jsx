@@ -19,7 +19,3 @@ export function ReleaseCoverLink({release, children, className}) {
     {children}
   </a>;
 }
-
-export function ReleaseLinks({release}) {
-  return <RecordingLinks title={release.title} links={{[release.platform ?? 'bandcamp']: release.url, ...release.services}} />;
-}

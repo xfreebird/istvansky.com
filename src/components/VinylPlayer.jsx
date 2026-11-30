@@ -1,6 +1,6 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import useMusicLocale from './musicLocale';
-import RecordingLinks from './RecordingLinks';
+import ListeningOptions from './ListeningOptions';
 import styles from './VinylPlayer.module.css';
 
 const mp3 = '/audio/heal-my-love.mp3';
@@ -77,10 +77,7 @@ export default function VinylPlayer() {
       <span className={styles.control} data-playing={playing} aria-hidden="true" />
     </button>}
     <div className={styles.track}>
-      <details className={styles.services}>
-        <summary aria-label={t('moreServices', {title})}><strong>{title}</strong></summary>
-        <RecordingLinks title={title} links={links} />
-      </details>
+      <ListeningOptions title={title} links={links} className={styles.services} showTitle />
       {enhanced && <div className={styles.progress}>
         <input aria-label={t('seekRecording')} aria-valuetext={spokenTime}
           type="range" min="0" max={totalSeconds} step="1" value={Math.min(elapsedSeconds, totalSeconds)} disabled={!duration || failed}

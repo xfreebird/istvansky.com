@@ -4,6 +4,7 @@ import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import archiveText from '@site/content/locale/archive-ui.json';
 import galleryText from '@site/content/locale/gallery-text.json';
 import photographs from '@site/content/gallery.json';
+import PlatformLink from './PlatformLink';
 import styles from './Reader.module.css';
 
 export function photoAnchor(photo) {
@@ -51,6 +52,13 @@ export default function Gallery() {
           </li>
         ))}
       </ul>
+      <section className={styles.morePhotos} aria-labelledby="more-photos-heading">
+        <h2 id="more-photos-heading">{copy.morePhotos}</h2>
+        <ul className={styles.photoLinks}>
+          <li><PlatformLink platform="instagram" label={copy.instagramPhotos} /></li>
+          <li><PlatformLink platform="facebook" href="https://www.facebook.com/istvan.sky.3/photos_albums/" label={copy.facebookAlbums} /></li>
+        </ul>
+      </section>
       <dialog ref={dialog} className={styles.viewer} aria-label={copy.viewer}
         onClose={() => {
           setSelected(null);

@@ -3,7 +3,8 @@ import Layout from '@theme/Layout';
 import releases from '@site/content/music-releases.json';
 import Film from '../components/Film';
 import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
-import {ReleaseCoverLink, ReleaseLinks} from '../components/RecordingLinks';
+import {ReleaseCoverLink} from '../components/RecordingLinks';
+import {ReleaseLinks} from '../components/ListeningOptions';
 import Reveal from '../components/Reveal';
 import useMusicLocale from '../components/musicLocale';
 import styles from './music.module.css';
@@ -41,7 +42,7 @@ function ReleaseCard({release, eager = false}) {
   const {t} = useMusicLocale();
   const Heading = release.series ? 'h4' : 'h3';
   return (
-    <Reveal as="li" data-format={release.type}>
+    <Reveal as="li" data-format={release.type} data-recording-card="">
       <ReleaseCoverLink release={release} className={styles.release}>
         <img src={release.cover} alt="" width="500" height="500" loading={eager ? 'eager' : 'lazy'} decoding="async" />
         <Heading>{release.title}<span aria-hidden="true" className={styles.albumArrow}>↗</span></Heading>

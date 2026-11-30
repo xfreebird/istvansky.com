@@ -132,6 +132,40 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
   text-underline-offset: .22em;
 }
 .recording-links {display: flex; flex-wrap: wrap; align-items: center; gap: 0 .85rem; font-size: .95rem;}
+.listening-options summary {
+  display: inline-flex; align-items: center; gap: .4rem;
+  min-height: 44px; padding: .15rem .2rem;
+  color: inherit; font-size: .94rem; cursor: pointer; list-style: none;
+}
+.listening-options summary::-webkit-details-marker {display: none;}
+.listening-options summary:focus-visible {outline: 2px solid currentColor; outline-offset: 2px;}
+.listening-chevron {
+  width: .42rem; height: .42rem; flex: none;
+  border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.listening-options[open] .listening-chevron {transform: rotate(225deg);}
+[data-recording-card] {position: relative;}
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) {
+  [data-recording-card] {container-type: inline-size;}
+  .listening-options[data-hover-ready] .listening-more {display: none;}
+  [data-recording-card] .listening-options[data-hover-ready] {
+    position: absolute; inset: .55rem .55rem auto; z-index: 1; pointer-events: none;
+  }
+  [data-recording-card] .listening-options[data-hover-ready] > summary {
+    position: absolute; width: 1px; height: 1px; min-height: 0;
+    padding: 0; overflow: hidden; clip-path: inset(50%);
+  }
+  [data-recording-card] .listening-options[data-hover-ready] > summary:focus-visible {
+    position: relative; width: auto; height: auto; min-height: 44px; padding: 0 .75rem;
+    clip-path: none; color: #193e42; background: #fffaf1; pointer-events: auto;
+  }
+  [data-recording-card] summary:focus-visible .listening-more {display: inline;}
+  [data-recording-card] .listening-options[data-hover-ready] > .recording-links {
+    width: fit-content; max-width: 100%; max-height: calc(100cqi - 1.1rem);
+    padding: .15rem .75rem; overflow-y: auto;
+    color: #193e42; background: #fffaf1; box-shadow: 0 2px 12px rgb(0 0 0 / 16%); pointer-events: auto;
+  }
+}
 .platform-lockup {
   display: inline-flex;
   flex: none;

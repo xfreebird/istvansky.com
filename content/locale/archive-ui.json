@@ -26,7 +26,10 @@
     "home": "Return to the homepage",
     "browse": "Explore the archive",
     "articleFeed": "Istvan Sky articles",
-    "commentFeed": "Istvan Sky comments"
+    "commentFeed": "Istvan Sky comments",
+    "morePhotos": "More photos",
+    "instagramPhotos": "István’s photos on {platform}",
+    "facebookAlbums": "István’s albums on {platform}"
   },
   "hu": {
     "title": "Archívum",
@@ -55,7 +58,10 @@
     "home": "Vissza a kezdőlapra",
     "browse": "Az archívum böngészése",
     "articleFeed": "István Sky írásai",
-    "commentFeed": "Hozzászólások István Sky oldalán"
+    "commentFeed": "Hozzászólások István Sky oldalán",
+    "morePhotos": "További fotók",
+    "instagramPhotos": "István fotói – {platform}",
+    "facebookAlbums": "István fotóalbumai – {platform}"
   },
   "it": {
     "title": "Archivio",
@@ -84,7 +90,10 @@
     "home": "Torna alla pagina iniziale",
     "browse": "Esplora l’archivio",
     "articleFeed": "Articoli di István Sky",
-    "commentFeed": "Commenti sul sito di István Sky"
+    "commentFeed": "Commenti sul sito di István Sky",
+    "morePhotos": "Altre foto",
+    "instagramPhotos": "Le foto di István su {platform}",
+    "facebookAlbums": "Gli album di István su {platform}"
   },
   "es": {
     "title": "Archivo",
@@ -113,7 +122,10 @@
     "home": "Volver al inicio",
     "browse": "Explorar el archivo",
     "articleFeed": "Artículos de István Sky",
-    "commentFeed": "Comentarios en el sitio de István Sky"
+    "commentFeed": "Comentarios en el sitio de István Sky",
+    "morePhotos": "Más fotos",
+    "instagramPhotos": "Las fotos de István en {platform}",
+    "facebookAlbums": "Los álbumes de fotos de István en {platform}"
   },
   "de": {
     "title": "Archiv",
@@ -142,7 +154,10 @@
     "home": "Zur Startseite",
     "browse": "Zum Archiv",
     "articleFeed": "Beiträge von István Sky",
-    "commentFeed": "Kommentare auf der Website von István Sky"
+    "commentFeed": "Kommentare auf der Website von István Sky",
+    "morePhotos": "Weitere Fotos",
+    "instagramPhotos": "Istváns Fotos auf {platform}",
+    "facebookAlbums": "Istváns Fotoalben auf {platform}"
   },
   "fr": {
     "title": "Archives",
@@ -171,7 +186,10 @@
     "home": "Retour à l’accueil",
     "browse": "Parcourir les archives",
     "articleFeed": "Articles d’István Sky",
-    "commentFeed": "Commentaires sur le site d’István Sky"
+    "commentFeed": "Commentaires sur le site d’István Sky",
+    "morePhotos": "Plus de photos",
+    "instagramPhotos": "Les photos d’István sur {platform}",
+    "facebookAlbums": "Les albums photo d’István sur {platform}"
   },
   "ro": {
     "title": "Arhivă",
@@ -200,6 +218,9 @@
     "home": "Înapoi la pagina de pornire",
     "browse": "Explorează arhiva",
     "articleFeed": "Articole de pe site-ul lui István Sky",
-    "commentFeed": "Comentarii de pe site-ul lui István Sky"
+    "commentFeed": "Comentarii de pe site-ul lui István Sky",
+    "morePhotos": "Mai multe fotografii",
+    "instagramPhotos": "Fotografiile lui István pe {platform}",
+    "facebookAlbums": "Albumele foto ale lui István pe {platform}"
   }
 }

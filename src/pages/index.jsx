@@ -5,7 +5,8 @@ import Link from '@docusaurus/Link';
 import Film from '../components/Film';
 import useMusicLocale from '../components/musicLocale';
 import PlatformLink, {streamingPlatforms} from '../components/PlatformLink';
-import {ReleaseCoverLink, ReleaseLinks} from '../components/RecordingLinks';
+import {ReleaseCoverLink} from '../components/RecordingLinks';
+import {ReleaseLinks} from '../components/ListeningOptions';
 import Reveal from '../components/Reveal';
 import VinylPlayer from '../components/VinylPlayer';
 import releases from '@site/content/music-releases.json';
@@ -59,7 +60,7 @@ export default function Home() {
             <Link className={styles.textLink} to="/music/">{t('exploreAll', {count: releases.length})} <span aria-hidden="true">→</span></Link>
           </Reveal>
           <ul className={styles.recordGrid}>
-            {featuredReleases.map(release => <Reveal as="li" key={release.url}>
+            {featuredReleases.map(release => <Reveal as="li" key={release.url} data-recording-card="">
               <ReleaseCoverLink release={release} className={styles.record}>
                 <img src={release.cover} loading="lazy" width="500" height="500" alt="" />
                 <div><h3>{release.title}</h3><span>{release.year}</span></div>
@@ -73,14 +74,14 @@ export default function Home() {
           </Reveal>
         </section>
 
-        <Reveal as="section" className={styles.memories} id="facebook" aria-labelledby="facebook-heading">
-          <img className={styles.pond} src="/wp-content/uploads/2019/05/WhatsApp-Image-2019-05-05-at-21.38.21.jpeg"
-            alt={t('pondAlt')} width="1280" height="960" loading="lazy" />
+        <Reveal as="section" className={styles.memories} id="photos" aria-labelledby="photos-heading">
+          <Link id="facebook" to="/photos/" className={styles.photosEntry} aria-label={t('browsePhotos')}>
+            <img src="/images/istvan-mushroom-portrait.jpg" alt={t('photosEntryAlt')}
+              width="2048" height="1834" loading="lazy" decoding="async" />
+          </Link>
           <div className={styles.memoryText}>
-            <PlatformLink className={styles.platform} platform="facebook" aria-label={t('facebookProfile')} />
-            <h2 id="facebook-heading">{t('photographs')}</h2>
-            <p>{t('meadowStory')}</p>
-            <a className={styles.textLink} href="https://www.facebook.com/photo/?fbid=1567736936593002">{t('originalPost')} <span aria-hidden="true">↗</span></a>
+            <h2 id="photos-heading">{t('photographs')}</h2>
+            <p>{t('photosIntro')}</p>
             <Link className={styles.textLink} to="/photos/">{t('browsePhotos')} <span aria-hidden="true">→</span></Link>
           </div>
         </Reveal>
