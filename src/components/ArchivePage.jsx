@@ -9,6 +9,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import archiveText from '@site/content/locale/archive-ui.json';
 import platforms from '@site/content/platforms.json';
 import photographs from '@site/content/gallery.json';
+import Biography from './Biography';
 import Gallery, {photoAnchor} from './Gallery';
 import Film, {videoId} from './Film';
 import PlatformLink from './PlatformLink';
@@ -110,6 +111,15 @@ export default function ArchivePage({content: Content}) {
   const copy = archiveText[currentLocale];
   const {metadata, contentTitle} = Content;
   const {title, description, permalink, frontMatter} = metadata;
+  if (frontMatter.slug === '/about/') {
+    return (
+      <Layout title={title} description={description}>
+        <Biography title={title} description={description} contentsLabel={frontMatter.contentsLabel} toc={Content.toc}>
+          <MDXContent><Content components={components} /></MDXContent>
+        </Biography>
+      </Layout>
+    );
+  }
   const isGallery = frontMatter.slug === '/photos/';
   const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (

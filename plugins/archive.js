@@ -23,8 +23,8 @@ async function readEntries(sourceDir, translatedDir, locale) {
       const {data, content} = matter(await loadPage(path.join(section, file), sourceDir, translatedDir));
       if (!data.slug || !data.title) throw new Error('Missing slug or title in ' + file);
       if (data.kind === 'index' || data.slug.startsWith('/category/') || /^\/2017\/(?:\d+\/)*$/.test(data.slug)) continue;
-      const text = content.replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')
-        .replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
+      const text = [data.description, content].filter(Boolean).join(' ').replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')
+        .replace(/\s*\{#[^}]+\}/g, '').replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
       entries.push({title: data.title, slug: data.slug, kind: data.kind, text});
     }
   }
