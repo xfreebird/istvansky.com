@@ -1,11 +1,11 @@
 import React, {useEffect, useState} from 'react';
 import Layout from '@theme/Layout';
-import Link from '@docusaurus/Link';
+import ArchiveEntries from './ArchiveEntries';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import archiveText from '@site/content/locale/archive-ui.json';
 
-const groups = [['article', 'articles'], ['event', 'events'], ['page', 'pages']];
+const groups = [['press', 'press'], ['article', 'articles'], ['event', 'events'], ['page', 'pages']];
 
 function normalize(text, locale) {
   return text.toLocaleLowerCase(locale).normalize('NFD').replace(/\p{M}/gu, '');
@@ -41,9 +41,7 @@ export default function ArchiveIndex({entries}) {
         {groups.map(([kind, group]) => {
           const list = matches.filter(entry => entry.kind === kind);
           if (!list.length) return null;
-          return <section className="archive-group" key={kind}><h2>{copy[group]}</h2><ul>
-            {list.map(entry => <li key={entry.slug}><Link to={entry.slug}>{entry.title}</Link></li>)}
-          </ul></section>;
+          return <section className="archive-group" key={kind}><h2>{copy[group]}</h2><ArchiveEntries entries={list} /></section>;
         })}
       </main>
     </Layout>

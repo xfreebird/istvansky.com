@@ -10,5 +10,8 @@
   },
   "item.label.Archive": {
     "message": "Kho lưu trữ"
+  },
+  "item.label.Articles": {
+    "message": "Bài viết"
   }
 }

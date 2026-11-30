@@ -47,6 +47,7 @@ Nach seinem Tod gaben Freunde einem kleinen Platz in Greiz den Namen Istvanplatz
 
 ## Zum Weiterlesen {#further-reading}
 
+- [Interviews und Erinnerungen](/articles/)
 - [Interview mit István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Der Mann, der mit Musik heilt](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

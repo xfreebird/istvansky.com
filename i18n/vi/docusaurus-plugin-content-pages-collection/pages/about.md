@@ -47,6 +47,7 @@ Sau khi ông qua đời, bạn bè ở thành phố Greiz của Đức đã đ�
 
 ## Đọc thêm {#further-reading}
 
+- [Phỏng vấn và hồi ức](/articles/)
 - [Đọc một cuộc phỏng vấn với István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Người chữa lành bằng âm nhạc](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

@@ -56,6 +56,7 @@ module.exports = {
       items: [
         {label: 'Music', to: '/music/'},
         {label: 'His life', to: '/about/'},
+        {label: 'Articles', to: '/articles/'},
         {label: 'Photos', to: '/photos/'},
         {label: 'Archive', to: '/archive/'},
       ],

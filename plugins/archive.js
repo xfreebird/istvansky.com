@@ -2,6 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const matter = require('gray-matter');
 const legacyRedirects = require('./legacy-redirects');
+const press = require('../content/press.json');
 const archiveText = require('../content/locale/archive-ui.json');
 
 async function loadPage(section, file, sourceDir, translatedDir) {
@@ -54,7 +55,25 @@ module.exports = function archivePlugin({siteDir, localizationDir, baseUrl, i18n
       return readEntries(sourceDir, translatedDir, i18n.currentLocale);
     },
     async contentLoaded({content, actions}) {
-      const entries = await actions.createData('archive.json', JSON.stringify(content));
+      const copy = archiveText[i18n.currentLocale];
+      const languageNames = new Intl.DisplayNames([i18n.currentLocale], {type: 'language'});
+      const sources = press.map(({id, publisher, year, language, url}) => ({
+        title: copy.pressTitles[id],
+        slug: url,
+        kind: 'press',
+        language,
+        text: [publisher, year, languageNames.of(language)].filter(Boolean).join(' · '),
+      }));
+      const articles = await actions.createData('articles.json', JSON.stringify([
+        ...sources, ...content.filter(entry => entry.kind === 'article').map(({title, slug, kind}) => ({title, slug, kind})),
+      ]));
+      actions.addRoute({
+        path: baseUrl + 'articles/',
+        component: '@site/src/components/Articles',
+        exact: true,
+        modules: {entries: articles},
+      });
+      const entries = await actions.createData('archive.json', JSON.stringify([...content, ...sources]));
       actions.addRoute({
         path: baseUrl + 'archive/',
         component: '@site/src/components/ArchiveIndex',

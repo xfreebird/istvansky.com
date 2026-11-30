@@ -47,6 +47,7 @@ contentsLabel: विषय-सूची
 
 ## आगे पढ़ें {#further-reading}
 
+- [साक्षात्कार और संस्मरण](/articles/)
 - [इश्तवान के साथ एक साक्षात्कार पढ़ें](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [संगीत से उपचार करने वाला इंसान](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

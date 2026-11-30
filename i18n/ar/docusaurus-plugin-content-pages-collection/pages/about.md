@@ -47,6 +47,7 @@ contentsLabel: المحتويات
 
 ## للمزيد من القراءة {#further-reading}
 
+- [مقابلات وذكريات](/articles/)
 - [اقرأ مقابلة مع إشتفان](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [الرجل الذي يداوي بالموسيقى](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

@@ -47,6 +47,7 @@ Dopo la sua morte, gli amici di Greiz, in Germania, hanno dato a una piazzetta i
 
 ## Per approfondire {#further-reading}
 
+- [Interviste e ricordi](/articles/)
 - [Leggi un’intervista a István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [L’uomo che cura con la musica](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

@@ -47,6 +47,7 @@ Po jeho smrti pomenovali priatelia v nemeckom Greizi malé námestie na jeho pam
 
 ## Ďalšie čítanie {#further-reading}
 
+- [Rozhovory a spomienky](/articles/)
 - [Prečítajte si rozhovor s Istvánom](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Muž, ktorý lieči hudbou](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

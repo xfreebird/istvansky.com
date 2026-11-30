@@ -47,6 +47,7 @@ Tras su muerte, sus amigos de la ciudad alemana de Greiz dieron a una pequeña p
 
 ## Para seguir leyendo {#further-reading}
 
+- [Entrevistas y recuerdos](/articles/)
 - [Leer una entrevista con István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [El hombre que cura con la música](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

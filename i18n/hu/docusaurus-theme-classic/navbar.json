@@ -10,5 +10,8 @@
   },
   "item.label.Archive": {
     "message": "Archívum"
+  },
+  "item.label.Articles": {
+    "message": "Cikkek"
   }
 }

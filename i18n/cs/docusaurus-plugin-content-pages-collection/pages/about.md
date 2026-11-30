@@ -47,6 +47,7 @@ Po jeho smrti pojmenovali přátelé v německém Greizu malé náměstí na jeh
 
 ## Další čtení {#further-reading}
 
+- [Rozhovory a vzpomínky](/articles/)
 - [Přečtěte si rozhovor s Istvánem.](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Muž, který léčí hudbou](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

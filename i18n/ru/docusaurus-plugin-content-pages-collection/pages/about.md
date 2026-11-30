@@ -47,6 +47,7 @@ contentsLabel: Оглавление
 
 ## Читайте также {#further-reading}
 
+- [Интервью и воспоминания](/articles/)
 - [Читайте интервью с Иштваном](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Человек, который исцеляет музыкой](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

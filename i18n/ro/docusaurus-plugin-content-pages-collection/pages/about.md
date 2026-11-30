@@ -47,6 +47,7 @@ După moartea lui, prietenii săi din orașul german Greiz au numit o piațetă 
 
 ## Lecturi suplimentare {#further-reading}
 
+- [Interviuri și evocări](/articles/)
 - [Citește un interviu cu István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Omul care vindecă prin muzică](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

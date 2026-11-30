@@ -56,6 +56,7 @@ After his death, friends in Greiz, Germany, named a small square Istvanplatz in 
 
 ## Further reading {#further-reading}
 
+- [Interviews and remembrances](/articles/)
 - [Read an interview with István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [The Man Who Heals with Music](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

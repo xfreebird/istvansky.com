@@ -47,6 +47,7 @@ Halála után barátai a németországi Greiz egyik kis terét róla nevezték e
 
 ## További olvasnivalók {#further-reading}
 
+- [Interjúk és visszaemlékezések](/articles/)
 - [Interjú Istvánnal](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [Az ember, aki zenével gyógyít](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

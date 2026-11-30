@@ -47,6 +47,7 @@ contentsLabel: فهرست
 
 ## برای مطالعهٔ بیشتر {#further-reading}
 
+- [گفت‌وگوها و یادنامه‌ها](/articles/)
 - [مصاحبه ای با ایشتوان را بخوانید](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [مردی که با موسیقی شفا می‌بخشد](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

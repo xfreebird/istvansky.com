@@ -47,6 +47,7 @@ Après sa mort, ses amis de Greiz, en Allemagne, ont donné le nom d’Istvanpla
 
 ## Pour aller plus loin {#further-reading}
 
+- [Entretiens et hommages](/articles/)
 - [Lire un entretien avec István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
 - [L’homme qui soigne par la musique](/the-man-who-heals-with-music/)
 - [Surya Sangita Ashram](/ashram/)

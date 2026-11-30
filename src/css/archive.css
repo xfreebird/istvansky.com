@@ -240,3 +240,9 @@ body:has(.memorial-page) .site-header :focus-visible {outline-color: currentColo
   .site-header > nav a {font-size: 1rem; min-height: 40px; display: inline-flex; align-items: center;}
   .language-picker {grid-column: 2; grid-row: 1;}
 }
+
+.source-publication {
+  display: block;
+  color: var(--ifm-color-content-secondary);
+  margin-block: .1rem .8rem;
+}
