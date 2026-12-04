@@ -28,6 +28,9 @@
   font-size: 1.03rem;
   color: #54656a;
 }
+.portrait {margin: 0;}
+.portrait figcaption {margin-top: .4rem; font-size: .85rem;}
+.portrait figcaption a {color: #526167; text-underline-offset: .15em;}
 .cover img {
   display: block;
   width: 100%;
@@ -91,7 +94,7 @@
 @media (max-width: 48rem) {
   .book {width: min(100% - 2.25rem, 40rem);}
   .cover {grid-template-columns: 1fr; gap: 1.25rem; padding-bottom: 1.5rem;}
-  .cover img {height: clamp(10rem, 44vw, 16rem); object-fit: cover; object-position: center 39%;}
+  .portrait {width: min(100%, 19rem);}
   .readingLayout {display: block; padding-top: 0;}
   .contents {
     z-index: 2;
@@ -115,3 +118,6 @@
   .chapters h2 {break-after: avoid;}
   .chapters figure {break-inside: avoid;}
 }
+.chapters :global(.life-photograph) {max-width: 21rem; margin-block: 1.8rem 2.4rem;}
+.chapters :global(.life-photograph) img {display: block; width: 100%; height: auto;}
+.chapters figcaption {margin-top: .4rem; font-size: .88rem; color: #526167;}

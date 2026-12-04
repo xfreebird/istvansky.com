@@ -10,5 +10,8 @@
   },
   "item.label.Archive": {
     "message": "الأرشيف"
+  },
+  "item.label.Blog": {
+    "message": "المدونة"
   }
 }

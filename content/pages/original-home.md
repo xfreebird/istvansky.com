@@ -14,7 +14,7 @@ A collaboration between István Sky, Estas Tonne and Pablo Arellano.
 
 ## The Man Who Heals with Music
 
-In May 2012, Szilárd Horváth took his camera into István’s garden. Among the peonies, István began to talk about the tune an oriole will sing back to you. [Read the story from the film](/the-man-who-heals-with-music/).
+In May 2012, Szilárd Horváth took his camera into István’s garden. Among the peonies, István began to talk about the tune an oriole will sing back to you. [Read the story from the film](/blog/the-man-who-heals-with-music/).
 
 [Watch The Man Who Heals with Music](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

@@ -5,4 +5,4 @@ kind: page
 lang: ar
 ---
 
-- 17 سبتمبر 2017 · [أجمل الموسيقى والغناء](/2017/09/17/the-best-music-and-singing/)
+- 17 سبتمبر 2017 · [أجمل الموسيقى والغناء](/blog/the-best-music-and-singing/)

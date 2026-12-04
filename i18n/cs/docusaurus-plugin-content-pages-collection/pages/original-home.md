@@ -15,7 +15,7 @@ Spolupráce mezi Istvánem Sky, Estasem Tonnem a Pablem Arellanem.
 
 ## Muž, který léčí hudbou
 
-V květnu 2012 vzal Szilárd Horváth svou kameru do Istvánovy zahrady. Mezi pivoňkami, István začal mluvit o melodii, kterou ti zazpívá Oriola. [Přečtěte si příběh z filmu](/the-man-who-heals-with-music/).
+V květnu 2012 vzal Szilárd Horváth svou kameru do Istvánovy zahrady. Mezi pivoňkami, István začal mluvit o melodii, kterou ti zazpívá Oriola. [Přečtěte si příběh z filmu](/blog/the-man-who-heals-with-music/).
 
 [Sledujte muže, který léčí hudbou](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

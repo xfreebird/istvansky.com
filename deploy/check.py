@@ -32,6 +32,7 @@ def check(release, origin="https://www.istvansky.com"):
     marker, _ = fetch("/site-revision.txt")
     if marker.decode().strip() != release:
         raise ValueError("The public release identifier has not switched")
+    blog_redirects = json.loads((messages.parents[1] / "blog-redirects.json").read_text())
     for language in LANGUAGES:
         prefix = "" if language == "en" else "/" + language
         body, _ = fetch(prefix + "/")
@@ -41,6 +42,12 @@ def check(release, origin="https://www.istvansky.com"):
         direction = "rtl" if language in ("ar", "fa") else "ltr"
         if f'<html lang="{language}" dir="{direction}"' not in page or not heading or html.unescape(heading[1]) != expected:
             raise ValueError(f"Unexpected {language} homepage or documentary heading")
+        blog, blog_path = fetch(prefix + "/about/articles/")
+        if blog_path != prefix + "/blog/" or any(
+            f'href="{prefix}{post}"'.encode() not in blog
+            for post in set(blog_redirects.values()) - {"/blog/"}
+        ):
+            raise ValueError(f"Missing {language} blog redirect or article link")
         direct, _ = fetch(prefix + "/index.html")
         missing, _ = fetch(prefix + "/missing-deployment-check/", status=404)
         language_tag = f'<html lang="{language}"'.encode()
@@ -54,9 +61,19 @@ def check(release, origin="https://www.istvansky.com"):
             if not content or content.lstrip().startswith(b"<"):
                 raise ValueError(f"Invalid asset at {asset}")
 
-    _, article = fetch("/?p=292")
-    if article != "/2017/09/17/the-best-music-and-singing/":
-        raise ValueError("Legacy article redirect failed")
+    expected_redirects = {
+        **blog_redirects,
+        "/?p=292": "/blog/the-best-music-and-singing/",
+        "/index.php?page_id=286": "/blog/istvan-sky-jeszenszky-music-monk/",
+        "/spiritual-singing-and-instrumental-workshop/": "/blog/spiritual-singing-and-instrumental-workshop/",
+        "/hu/index.php/2017/08/28/istvan-sky-jeszenszky-music-monk/": "/hu/blog/istvan-sky-jeszenszky-music-monk/",
+        "/ro/?name=the-best-music-and-singing": "/ro/blog/the-best-music-and-singing/",
+        "/?p=292&feed=rss2": "/2017/09/17/the-best-music-and-singing/feed/",
+    }
+    for old, expected in expected_redirects.items():
+        _, destination = fetch(old)
+        if destination != expected:
+            raise ValueError(f"{old} resolved to {destination} instead of {expected}")
     feed, _ = fetch("/feed/")
     if ET.fromstring(feed).tag != "rss":
         raise ValueError("Invalid RSS feed")

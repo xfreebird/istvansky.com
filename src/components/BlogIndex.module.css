@@ -1,0 +1,23 @@
+.blog {
+  width: min(100% - 2.5rem, 68rem);
+  margin: clamp(2rem, 5vw, 5rem) auto;
+}
+.blog header {max-width: 48rem; margin-bottom: clamp(2rem, 4vw, 4rem);}
+.blog h1 {font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.05; margin-bottom: .65rem;}
+.blog header p {font-size: clamp(1.1rem, 2vw, 1.45rem);}
+.blog section {
+  display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 2fr);
+  gap: .65rem clamp(2rem, 6vw, 5rem); align-items: start;
+  padding: 1.75rem 0 2.75rem; border-top: 1px solid #acb6ac;
+}
+.blog section h2 {margin: 0; font-size: clamp(1.4rem, 2.6vw, 2rem);}
+.blog section p {grid-column: 1; margin: 0;}
+.blog ul {grid-column: 2; grid-row: 1 / span 3; list-style: none; padding: 0; margin: 0;}
+.blog li + li {margin-top: .85rem; padding-top: .85rem; border-top: 1px solid #d8dcd3;}
+.blog li a {display: inline-block; font-size: 1.24rem; text-underline-offset: .2em;}
+.blog small {display: block; color: #526167;}
+@media (max-width: 46rem) {
+  .blog section {display: block;}
+  .blog section p {margin-top: .45rem;}
+  .blog ul {margin-top: 1.2rem;}
+}

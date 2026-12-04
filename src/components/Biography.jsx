@@ -1,5 +1,4 @@
 import React, {useEffect, useRef, useState} from 'react';
-import Link from '@docusaurus/Link';
 import archiveText from '@site/content/locale/archive-ui.json';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import reader from './Reader.module.css';
@@ -42,7 +41,7 @@ function ChapterNavigation({toc, label}) {
   );
 }
 
-export default function Biography({title, description, contentsLabel, toc, children}) {
+export default function Biography({title, description, coverAlt, contentsLabel, toc, children}) {
   const {i18n: {currentLocale}} = useDocusaurusContext();
   const date = new Intl.DateTimeFormat(currentLocale, {dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory'});
   return <main className={styles.book}>
@@ -56,9 +55,11 @@ export default function Biography({title, description, contentsLabel, toc, child
           <time dateTime="2024-07-13">{date.format(new Date('2024-07-13'))}</time>
         </p>
         <p>{description}</p>
-        <Link to="/about/articles/">{archiveText[currentLocale].press}</Link>
       </div>
-      <img src="/images/istvan-biography.webp" width="840" height="560" alt="" />
+      <figure className={styles.portrait}>
+        <img src="/images/life/flower-crown.jpg" width="720" height="720" alt={coverAlt} />
+        <figcaption><a href="https://www.facebook.com/istvanskyspiritual">Istvan Sky · Facebook</a></figcaption>
+      </figure>
     </header>
     <div className={styles.readingLayout}>
       <ChapterNavigation toc={toc} label={contentsLabel} />

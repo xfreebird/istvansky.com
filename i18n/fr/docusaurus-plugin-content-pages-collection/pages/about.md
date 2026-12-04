@@ -1,55 +1,52 @@
 ---
-title: La vie d’István Sky
+title: "La vie d’István Sky"
 slug: /about/
 kind: page
 lang: fr
-description: "István Sky Jeszenszky était musicien, compositeur et enseignant hongrois. Cette biographie figurait sur son site de son vivant."
+description: "Enfant, dans l’ouest de la Hongrie, István emmenait la vache de ses grands-parents au pâturage. Il racontait qu’il l’attachait à un arbre et filait dans les bois avec sa cithare pour y chanter."
+coverAlt: "István sourit dehors, une couronne de fleurs violettes sur la tête."
 contentsLabel: Sommaire
 ---
 
 <span id="brève-biographie"></span>
 
-## De la Hongrie à l’Inde {#life-and-studies}
+## De la cithare au sarod {#life-and-studies}
 
-István est un musicien et compositeur hongrois. Enfant, il apprend la musique auprès de sa famille et à l’écoute de la nature. Il part ensuite en Inde pour approfondir sa pratique du chant et de la musique auprès de maîtres indiens et tibétains. En 1990, à New Delhi, il devient le disciple de Smt. Sharan Rani, grande figure du sarod. Pendant quinze ans, elle le forme à un art à la fois musical et spirituel, à travers le chant, le tabla et le sarod. À ses côtés, il découvre aussi d’autres façons de vivre et de penser en Orient. István enseigne, donne des concerts et participe à des ateliers internationaux, notamment au World Music Festival de Delhi. Il joue à guichets fermés en Inde, en Suisse, en Autriche et en Hongrie, et se produit dans le monde entier, de Singapour au Mexique.
+István a grandi chez ses grands-parents à Halogy. Son grand-père sonnait la cloche du village à l’aube. Sa mère chantait dans la joie comme dans la peine. Ses grands-parents lui ont appris la cithare. Un artisan du village l’a aidé à fabriquer la sienne. Bien des années plus tard, il se rappelait encore l’odeur du pin pendant que le vieil homme sculptait une tête de cheval dans le bois.
+
+Il s’est ensuite mis à la guitare classique et au jazz. En 1990, à New Delhi, il a commencé à étudier le sarod, un instrument à cordes, auprès de Sharan Rani. Cet apprentissage a duré quinze ans. Il racontait qu’à force de rejouer la même note, il y entendait toujours quelque chose de nouveau. [István Sky Jeszenszky, moine musicien](/blog/istvan-sky-jeszenszky-music-monk/)
+
+En Hongrie, le public l’a découvert avec *Világok Hangja*. Il a aussi joué au Mexique, à Singapour et en Indonésie. Parfois, une mélodie lui venait en voyage. Il a raconté à Origo que celle de *Gate Gate* lui était venue un matin de printemps à Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+<figure class="life-photograph">
+  <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István est assis en tailleur près d’un instrument à cordes, une petite lumière dans la main." />
+  <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
+</figure>
+
+<span id="son-enseignement"></span>
+
+## Chez lui à Szentbékkálla {#teaching}
+
+Ses élèves montaient jouer chez lui, sur une colline près du lac Balaton. On pouvait apporter une bouteille d’eau, une plante ou un pot de confiture. En 2014, lors d’un entretien pour Origo à l’ombre du vieux noyer, István a pris sa guitare et s’est mis à chanter l’arbre sous lequel ils étaient assis. [Une conversation sous le noyer](/blog/origo/)
+
+En mai 2012, le cinéaste Szilárd Horváth y a passé quelques jours. Dans son film, István essaie de faire passer une fourmi de sa main sur une pivoine. Plus tard, on le retrouve assis dans l’embrasure de la porte, chantant avec sa guitare. [L’homme qui soigne par la musique](/blog/the-man-who-heals-with-music/)
 
 <span id="sa-musique"></span>
 
 ## Le chant du papillon {#music}
 
-István est connu dans le monde entier pour *The Song of the Butterfly*, un chant singulier dont la vidéo a été vue plusieurs millions de fois sur YouTube. Sa musique inspire la paix, l’amour et la gratitude. Son art plonge ses racines dans les traditions populaires chamaniques, tibétaines, indiennes et hongroises. Mais c’est avant tout sa pratique spirituelle et son attention à la nature, où la musique et le silence s’entrelacent, qui l’inspirent. La voix est son instrument le plus puissant, tant pour faire de la musique que pour soigner. Des vers contemplatifs aux mantras et au chant diphonique, ses interprétations étonnent par la variété des tons et la richesse des timbres. Charismatique maître du son, il reste à l’écoute de l’énergie d’amour qui émane sans cesse du cœur et crée un espace où l’on peut ressentir une véritable bénédiction.
+En 2014, István a invité chez lui des musiciens du festival Everness. Avec Estas Tonne, Pablo Arellano et Indrė Kuliešiūtė, il s’est mis à improviser. Arellano a enregistré la musique et Geri Dagys a filmé la scène. C’est ainsi qu’est né *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
 
-![Photographie en noir et blanc d’István sous les projecteurs, vue depuis le public.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "Un concert d’István vu du public.")
+<span id="in-his-own-words"></span>
 
-<span id="son-enseignement"></span>
+Deux ans plus tard, il a joué avec Eszter Tóth et Arellano. Au micro de Csilla Benedek, pour la radio hongroise de Bucarest, le musicien a parlé de la place du silence dans sa vie. On peut encore entendre sa voix dans l’émission. [Écouter István parler du chant et du silence](/blog/radio/)
 
-## Transmettre par le chant {#teaching}
+## Dans le souvenir de ses amis {#portraits-and-remembrance}
 
-La musique pleine de magie qu’István laisse se déployer autour de lui vient de nos ancêtres, des chamanes et des guérisseurs qui chantaient du fond du cœur. « Quand j’enseigne le chant, j’ouvre mon cœur et je demande à nos ancêtres d’être présents à travers ma voix et de se manifester dans mes chants. Ils nous envoient les sons qui ont besoin d’être entendus et nous soufflent les paroles qui ont besoin d’être dites. Leur seul but est de guérir, de nous aider à ouvrir nos cœurs, à nous élever, à être sincères et bienveillants les uns envers les autres. » Quand on chante, on exprime sa sensibilité par la voix. On renoue avec ce qu’on porte en soi et avec la nature dont on fait partie. Il s’agit de s’élever, de donner et de recevoir de l’amour et, enfin, de trouver sa propre voix. C’est une initiation profonde. Le secret est de rester présent. Lorsqu’on parvient à demeurer dans l’instant en chantant, l’esprit s’apaise et laisse place au bonheur véritable et à la gloire.
+Natasa Nábozny l’a entendu pour la première fois lors d’un concert à guichets fermés dans un camp Pránanadi. István l’a ensuite invitée chez lui. C’est là, écrivait-elle, que leur amitié a commencé. Parmi ses instruments, elle se souvenait de la flûte et du handpan. [Natasa Nábozny se souvient d’István](/blog/naturportal/)
 
-Lors d’un atelier, on découvre d’anciennes techniques de chant populaire. À travers les chants traditionnels, on explore un rythme à sept temps associé au battement du cœur. On s’exerce au tambour et au chant, on apprend à faire monter sa voix sur une gamme, des sons graves aux timbres plus clairs, et à maîtriser le chant diphonique. On découvre aussi les sons associés aux sept centres d’énergie du corps dans la pratique du chant des chakras. On s’initie enfin à la *citera*, un ancien instrument chamanique hongrois.
+István est mort le 13 juillet 2024. À Greiz, en Allemagne, ses amis ont donné son nom à une petite place, l’Istvanplatz. Il avait vu une première esquisse du monument. Pour le puits commémoratif, ils ont choisi cinq pierres de basalte dans les bois près de sa maison et de sa yourte en Hongrie. [Istvanplatz, un lieu de mémoire à Greiz](/blog/greiz/)
 
-## Avec ses propres mots {#in-his-own-words}
+<span id="further-reading"></span>
 
-> Quelle énergie magnifique émane du cœur. Quand tu vis dans la nature, parmi les parfums des fleurs, dans la lumière bénie du jour et la douce rosée du matin, tu ne te poses plus de questions. Tu vis, tout simplement, et tu partages leur joie. Ton cœur s’ouvre, tu pleures, tu pleures, et tes yeux se couvrent de rosée. C’est ainsi qu’est né ce chant. Quand ton corps, ton esprit et ton âme s’ouvrent, Dieu vient se tenir à tes côtés, au moment où tu t’y attends le moins, et déverse en toi ses trésors.
-
-— István Sky
-
-![István sourit, une couronne de fleurs violettes sur la tête.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Une couronne tressée de fleurs violettes.")
-
-## Sous le vieux noyer {#portraits-and-remembrance}
-
-Lors d’une visite d’Origo en 2014, István a pris sa guitare sous le vieux noyer de son jardin. À la question de savoir comment il avait trouvé sa voix, il a évoqué sa mère. Elle chantait dans la joie comme dans la peine et, enfant, il voulait chanter avec elle. [Une conversation sous le noyer](/about/articles/origo/)
-
-Deux ans plus tard, Csilla Benedek l’a interrogé pour Bukaresti Rádió. Il avait joué avec Eszter Tóth et Pablo Arellano, mais c’est du silence qu’il parlait comme d’un cadeau. L’émission est toujours disponible à l’écoute. [Écouter István parler du chant et du silence](/about/articles/radio/)
-
-Après sa mort, ses amis de Greiz, en Allemagne, ont donné le nom d’Istvanplatz à une petite place. István avait vu une première esquisse du monument. Une pierre trouvée près de sa yourte en Hongrie fait partie du projet. [Istvanplatz, un lieu de mémoire à Greiz](/about/articles/greiz/)
-
-## Pour aller plus loin {#further-reading}
-
-- [Entretiens et hommages](/about/articles/)
-- [Lire un entretien avec István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [L’homme qui soigne par la musique](/the-man-who-heals-with-music/)
-- [Surya Sangita Ashram](/ashram/)
-- [Atelier de chant spirituel et de pratique instrumentale](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
-- [Sa page musicale sur Facebook](https://www.facebook.com/istvanskyspiritual/)
+[Blog · Entretiens et hommages](/blog/)

@@ -10,5 +10,8 @@
   },
   "item.label.Archive": {
     "message": "Archives"
+  },
+  "item.label.Blog": {
+    "message": "Blog"
   }
 }

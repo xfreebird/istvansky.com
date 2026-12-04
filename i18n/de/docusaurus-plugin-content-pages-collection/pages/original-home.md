@@ -19,7 +19,7 @@ Für seinen Dokumentarfilm besuchte Szilárd Horváth István in seinem Zuhause 
 
 [Der Mann, der mit Musik heilt](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
-[Ein Besuch bei István, von den Pfingstrosen im Garten bis zum Abendessen am warmen Herd](/the-man-who-heals-with-music/)
+[Ein Besuch bei István, von den Pfingstrosen im Garten bis zum Abendessen am warmen Herd](/blog/the-man-who-heals-with-music/)
 
 [Istváns Biografie](/about/)
 

@@ -3,21 +3,12 @@ DirectoryIndex index.html index.xml
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
-RewriteRule ^((?:[a-z]{2}/)?)articles/?$ /$1about/articles/ [R=301,L]
+# Published blog redirects
 RewriteRule ^(?:index\.php/)?home/?$ / [R=301,L]
 RewriteRule ^feed/(?:rss2/?)?$ /feed/index.xml [L]
 RewriteRule ^feed/(?:rss|atom|rdf)/?$ /feed/ [R=301,L]
 RewriteRule ^comments/feed/?$ /comments/feed/index.xml [L]
 # Subscribers may still use WordPress query URLs.
-RewriteCond %{QUERY_STRING} (^|&)p=292(&|$)
-RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed|rdf|atom)(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/09/17/the-best-music-and-singing/feed/ [R=301,L,QSD]
-RewriteCond %{QUERY_STRING} (^|&)p=286(&|$)
-RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed|rdf|atom)(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/08/28/istvan-sky-jeszenszky-music-monk/feed/ [R=301,L,QSD]
-RewriteCond %{QUERY_STRING} (^|&)p=132(&|$)
-RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed|rdf|atom)(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/08/13/spiritual-singing-and-instrumental-workshop/feed/ [R=301,L,QSD]
 RewriteCond %{QUERY_STRING} (^|&)cat=8(&|$)
 RewriteCond %{QUERY_STRING} (^|&)feed=(rss|rss2|feed|rdf|atom)(&|$)
 RewriteRule ^(?:index\.php)?$ /category/interview/feed/ [R=301,L,QSD]
@@ -82,12 +73,6 @@ RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=63(&|$)
 RewriteRule ^(?:index\.php)?$ /tour-dates/ [R=301,L,QSD]
 RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=47(&|$)
 RewriteRule ^(?:index\.php)?$ / [R=301,L,QSD]
-RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=292(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/09/17/the-best-music-and-singing/ [R=301,L,QSD]
-RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=286(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/08/28/istvan-sky-jeszenszky-music-monk/ [R=301,L,QSD]
-RewriteCond %{QUERY_STRING} (^|&)(p|page_id)=132(&|$)
-RewriteRule ^(?:index\.php)?$ /2017/08/13/spiritual-singing-and-instrumental-workshop/ [R=301,L,QSD]
 RewriteCond %{QUERY_STRING} (^|&)s=([^&]*)(&|$)
 RewriteRule ^(?:index\.php)?$ /archive/?q=%2 [R=302,L,NE]
 # Published media and archive aliases are appended by the archive plugin.

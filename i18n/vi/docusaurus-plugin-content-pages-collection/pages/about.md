@@ -1,55 +1,52 @@
 ---
-title: Về István Sky
+title: "Cuộc đời István Sky"
 slug: /about/
 kind: page
 lang: vi
-description: "István Sky Jeszenszky là nhạc sĩ, nhà soạn nhạc và nhà giáo người Hungary. Tiểu sử này được đăng trên trang web của ông khi ông còn sống."
+description: "Thuở nhỏ ở miền tây Hungary, István thường được ông bà giao việc chăn bò. Sau này ông kể rằng mình hay buộc bò vào gốc cây rồi mang đàn zither vào rừng, vừa đàn vừa hát."
+coverAlt: "István mỉm cười ngoài trời, trên đầu đội vòng hoa tím."
 contentsLabel: Mục lục
 ---
 
 <span id="tiểu-sử-ngắn"></span>
 
-## Từ Hungary đến Ấn Độ {#life-and-studies}
+## Từ cây đàn ở làng đến Ấn Độ {#life-and-studies}
 
-Istvan là một nhạc sĩ và nhà soạn nhạc người Hungary. Ông bắt đầu học âm nhạc từ khi còn nhỏ, từ gia đình và từ thiên nhiên của mình, sau đó ông đến Ấn Độ để đào sâu kỹ năng ca hát và âm nhạc với các giáo viên Ấn Độ và Tây Tạng. Vào năm 1990, ông trở thành môn đồ của bậc thầy nổi tiếng của Sarod Smt. Sharan Rani ở New Delhi. Trong 15 năm dưới sự giám sát của chủ nhân, Istvan đã học được âm nhạc và nghệ thuật thiêng liêng phức tạp (tiếng vỗ tay, tiếng trống nhỏ) và cũng có sự hiểu biết rộng hơn về lối sống và triết lý. Istvan dạy dỗ và tham gia các buổi hòa nhạc và hội thảo quốc tế, kể cả Lễ hội âm nhạc thế giới ở Delhi. Ông có những buổi hòa nhạc toàn nhà ở Ấn Độ, Thụy Sĩ, Áo, Hung - ga - ri và đi du lịch khắp thế giới từ Singapore đến Mexico.
+István lớn lên cùng ông bà ở làng Halogy. Ông của ông đánh chuông làng lúc bình minh. Mẹ ông hát cả những khi vui lẫn những lúc buồn. Ông bà dạy ông chơi đàn zither, còn một người thợ trong làng giúp ông tự làm đàn. Nhiều năm sau, ông vẫn nhớ mùi gỗ thông khi người thợ già chạm hình đầu ngựa lên gỗ.
+
+Lớn lên, ông chơi guitar cổ điển rồi tìm đến nhạc jazz. Năm 1990 ở New Delhi, ông bắt đầu học sarod, một loại đàn dây của Ấn Độ, với nghệ sĩ Sharan Rani. Ông dành mười lăm năm học đàn. Ông kể rằng dù chơi đi chơi lại một nốt, ông vẫn có thể nghe ra điều gì đó mới. [István Sky Jeszenszky, người tu sĩ của âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
+
+Ở Hungary, nhiều người biết đến ông qua dự án *Világok Hangja*. Ông còn biểu diễn ở Mexico, Singapore và Indonesia. Có những giai điệu đến với ông trên đường đi. Ông kể với Origo rằng giai điệu của *Gate Gate* chợt đến vào một buổi sáng mùa xuân ở Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+<figure class="life-photograph">
+  <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István ngồi xếp bằng cạnh một cây đàn dây, bàn tay nâng một đốm sáng nhỏ." />
+  <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
+</figure>
+
+<span id="về-sự-dạy-dỗ-của-ngài"></span>
+
+## Ngôi nhà ở Szentbékkálla {#teaching}
+
+Học trò thường lên đồi chơi nhạc cùng ông tại nhà, gần hồ Balaton. Ông bảo khách có thể mang theo chai nước, một cái cây hay một lọ mứt. Năm 2014, khi phóng viên của Origo đến thăm, họ ngồi dưới bóng cây óc chó già. István cầm guitar lên và hát về chính cái cây ấy. [Cuộc trò chuyện dưới gốc óc chó](/blog/origo/)
+
+Tháng 5 năm 2012, nhà làm phim Szilárd Horváth đến ở với ông vài ngày. Trong phim, István tìm cách dụ một con kiến bò từ tay mình sang đóa mẫu đơn. Lát sau, ông ngồi ở ngưỡng cửa, ôm guitar và hát. [Người chữa lành bằng âm nhạc](/blog/the-man-who-heals-with-music/)
 
 <span id="về-âm-nhạc-của-ông"></span>
 
 ## Bài ca của bướm {#music}
 
-Istvan được biết đến trên khắp thế giới là tác giả của một bài hát độc nhất vô nhị gọi là “bài ca về bướm đêm, có hàng triệu lượt xem trên YouTube. Âm nhạc của ông truyền cảm hứng cho chúng ta: hòa bình, yêu thương, biết ơn. Nguồn gốc của nghệ thuật của ông ấy bắt nguồn từ vùng đất sâu của những truyền thống Shamanic, Tây Tạng, Ấn Độ và Hung - ga - ri. Tuy nhiên, nguồn cảm hứng thiết yếu đến từ thực hành thiêng liêng của ông, và quan sát đúng về thiên nhiên nơi âm nhạc và sự im lặng hòa hợp với nhau. Giọng nói là nhạc cụ mạnh nhất của Istvan, cả âm nhạc lẫn phương pháp trị liệu. Từ những câu trầm tư đến những câu thần thoại và những lời ca thái quá, lời giải thích của Istvan không bao giờ ngừng gây kinh ngạc, với sự linh động và màu sắc phong phú. Ngài là một bậc thầy lành mạnh, làm việc trong sự hiện diện đời đời của năng lực yêu thương trong lòng và tạo ra một khoảng không gian mà người ta có thể cảm nhận được ân phước thật.
+Năm 2014, István mời vài nhạc sĩ từ lễ hội Everness về nhà. Ông cùng Estas Tonne, Pablo Arellano và Indrė Kuliešiūtė chơi ngẫu hứng. Arellano thu âm còn Geri Dagys quay phim. Bản nhạc *The Song of the Butterfly* ra đời như thế. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
 
-![Cảnh trắng đen từ khán giả hướng về István trong ánh đèn sân khấu.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "Cử tọa có một quan điểm tại một buổi hòa nhạc của István.")
+<span id="in-his-own-words"></span>
 
-<span id="về-sự-dạy-dỗ-của-ngài"></span>
+Hai năm sau, István biểu diễn cùng Eszter Tóth và Arellano. Trong cuộc trò chuyện với Csilla Benedek trên chương trình tiếng Hungary của đài phát thanh Bucharest, ông kể mình quý sự tĩnh lặng đến nhường nào. Đến nay người nghe vẫn có thể nghe giọng ông trong bản thu ấy. [Nghe István nói về tiếng hát và sự tĩnh lặng](/blog/radio/)
 
-## Dạy học qua tiếng hát {#teaching}
+## Trong ký ức bạn bè {#portraits-and-remembrance}
 
-Âm nhạc huyền diệu mà Istvan truyền vào không gian đến từ tổ tiên của chúng ta, từ pháp sư và thầy thuốc những người đã hát từ đáy lòng. Chúng gửi cho chúng ta những âm thanh cần được lắng nghe và thì thầm những lời cần được nói với mục đích duy nhất để chữa lành; để giúp chúng ta mở rộng trái tim, đứng lên, thành thật và tử tế với nhau. Khi hát, bạn thể hiện sự nhạy cảm qua giọng nói của mình, bạn kết nối lại với bên trong và vì vậy với thiên nhiên mà bạn là một phần của nó. Mục đích là để trỗi dậy, để cho đi và nhận lại tình yêu thương và cuối cùng tìm thấy giọng nói độc đáo của riêng bạn. Đây thực sự là một sự kết nạp sâu. Bí quyết là ở lại đây. Nếu bạn cố gắng ở lại trong khoảnh khắc hiện tại khi hát, tâm trí sẽ giữ bình tĩnh cho phép bạn bước vào không gian hạnh phúc và vinh quang thực sự.
+Natasa Nábozny nghe István chơi nhạc lần đầu trong một buổi diễn chật kín người ở trại Pránanadi. Sau đó ông mời bà đến nhà. Trong bài viết tưởng nhớ ông, bà kể tình bạn của hai người bắt đầu từ chuyến thăm ấy. Bà còn nhớ những nhạc cụ ông chơi, từ sáo đến đàn handpan. [Natasa Nábozny nhớ về István](/blog/naturportal/)
 
-Trong một hội thảo bạn biết về những kỹ thuật ca hát dân gian cổ đại. Thông qua những bài hát dân gian truyền thống bạn phải học về nhịp tim của 7 giai điệu để tập đánh trống và ca hát, học cách điều chỉnh giọng nói của bạn trên một thang âm thanh sâu hơn, để luyện tập âm thanh vượt bậc và để tìm hiểu về những âm thanh của 7 trung tâm năng lượng trong cơ thể bạn, gọi là âm thanh chakra. Bạn cũng sẽ được giới thiệu đến một nhạc cụ pháp thuật cổ xưa của Hungary được gọi là "Armra".
+István mất ngày 13 tháng 7 năm 2024. Ở thành phố Greiz, Đức, bạn bè lấy tên ông đặt cho một quảng trường nhỏ, Istvanplatz. Ông đã kịp xem bản thiết kế đầu tiên của đài tưởng niệm. Cho chiếc giếng tưởng niệm, họ chọn năm hòn đá bazan từ khu rừng gần nhà và căn lều du mục của ông ở Hungary. [Istvanplatz, nơi tưởng nhớ István ở Greiz](/blog/greiz/)
 
-## Lời ông kể {#in-his-own-words}
+<span id="further-reading"></span>
 
-> Năng lượng tuyệt vời từ trái tim. Khi bạn sống trong thiên nhiên, trong mùi hương của hoa, dưới ánh sáng ban ngày và sương ngọt ngào vào buổi sáng, bạn không có thắc mắc, bạn chỉ sống và vui vẻ với chúng. Lòng con mở ra, con khóc, kêu la, và mắt con ướt sương. Bài hát này được sinh ra, khi thể xác, tâm trí và linh hồn bạn mở ra, Đức Chúa Trời ngự bên cạnh bạn trong giây phút không ai canh giữ, và đổ của cải vào bạn.
-
-— István Sky
-
-![István mỉm cười dưới vương miện hoa tím.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Hoa tím được dệt thành vương miện.")
-
-## Dưới gốc óc chó già {#portraits-and-remembrance}
-
-Khi Origo đến thăm năm 2014, István cầm đàn ghi-ta dưới gốc cây óc chó già trong vườn. Được hỏi ông bắt đầu ca hát thế nào, ông kể về mẹ. Dù vui hay buồn, bà đều hát, và từ nhỏ ông đã muốn hát cùng bà. [Cuộc trò chuyện dưới gốc óc chó](/about/articles/origo/)
-
-Hai năm sau, Csilla Benedek thu âm cuộc trò chuyện với ông cho Bukaresti Rádió. Ông từng biểu diễn cùng Eszter Tóth và Pablo Arellano, nhưng khi nói về điều mình trân quý, ông lại nhắc đến sự tĩnh lặng. Đài vẫn lưu bản ghi để thính giả nghe lại. [Nghe István nói về tiếng hát và sự tĩnh lặng](/about/articles/radio/)
-
-Sau khi ông qua đời, bạn bè ở thành phố Greiz của Đức đã đặt tên một quảng trường nhỏ là Istvanplatz để tưởng nhớ ông. István từng xem bản thiết kế ban đầu của đài tưởng niệm. Dự án còn có một hòn đá lấy từ gần căn lều du mục của ông ở Hungary. [Istvanplatz, nơi tưởng nhớ István ở Greiz](/about/articles/greiz/)
-
-## Đọc thêm {#further-reading}
-
-- [Phỏng vấn và hồi ức](/about/articles/)
-- [Đọc một cuộc phỏng vấn với István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [Người chữa lành bằng âm nhạc](/the-man-who-heals-with-music/)
-- [Surya Sangita Ashram](/ashram/)
-- [Hội thảo ca hát tâm linh và nhạc cụ](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
-- [Phần mềm phát nhạc Facebook](https://www.facebook.com/istvanskyspiritual/)
+[Blog · Phỏng vấn và hồi ức](/blog/)

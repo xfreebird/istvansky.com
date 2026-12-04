@@ -1,55 +1,52 @@
 ---
-title: O Istvánovi Skyovi
+title: "Život Istvána Skya"
 slug: /about/
 kind: page
 lang: sk
-description: "István Sky Jeszenszky bol maďarský hudobník, skladateľ a učiteľ. Tento životopis bol na jeho stránke uverejnený ešte za jeho života."
+description: "Ako chlapec chodieval István pásť kravu svojich starých rodičov na západe Maďarska. Neskôr rozprával, ako ju priviazal o strom a s citarou sa vytratil do lesa zaspievať si."
+coverAlt: "István sa vonku usmieva s vencom z fialových kvetov na hlave."
 contentsLabel: Obsah
 ---
 
 <span id="krátky-životopis"></span>
 
-## Z Maďarska do Indie {#life-and-studies}
+## Od citary k sarodu {#life-and-studies}
 
-István je maďarský hudobník a skladateľ. Začal sa učiť hudbu ako dieťa, zo svojej rodiny a z prírody, potom šiel do Indie, aby prehĺbil svoj spev a hudobné zručnosti s indickými a tibetskými učiteľmi. V roku 1990 sa stal učeníkom renomovaného majstra saroda Smta. Sharan Rani v Dillí. Počas 15 rokov pod dohľadom svojho majstra sa István naučil zložitému hudobnému a duchovnému umeniu (hlas, tabla a sarod) a získal aj širšie porozumenie orientálneho spôsobu života a filozofie. István vyučoval a podieľal sa na rôznych medzinárodných koncertoch a workshopoch, vrátane Svetového hudobného festivalu v Dillí. Mal celodenné koncerty v Indii, Švajčiarsku, Rakúsku, Maďarsku a turné po celom svete zo Singapuru do Mexika.
+István vyrastal u starých rodičov v dedine Halogy. Starý otec za úsvitu zvonil na dedinskom zvone. Mama si spievala, keď mala radosť aj keď jej bolo smutno. Na citare ho naučili hrať starí rodičia a vlastnú si vyrobil s miestnym majstrom. Aj po rokoch si pamätal vôňu borovicového dreva, do ktorého starec vyrezával konskú hlavu.
+
+Neskôr hral na klasickej gitare a venoval sa džezu. V roku 1990 sa v Naí Dillí začal u Sharan Rani učiť hrať na sarode, indickom strunovom nástroji. Venoval mu pätnásť rokov štúdia. Hovoril, že aj keď zahrá ten istý tón veľakrát, vždy v ňom môže začuť niečo nové. [István Sky Jeszenszky, hudobný mních](/blog/istvan-sky-jeszenszky-music-monk/)
+
+V Maďarsku ho poslucháči spoznali vďaka projektu *Világok Hangja*. Koncertoval aj v Mexiku, Singapure a Indonézii. Niektoré melódie mu zišli na um na cestách. Pre Origo rozprával, že melódia *Gate Gate* mu napadla v jedno jarné ráno v Istanbule. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+<figure class="life-photograph">
+  <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István sedí s prekríženými nohami pri strunovom nástroji a v ruke drží malé svetlo." />
+  <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
+</figure>
+
+<span id="o-jeho-učení"></span>
+
+## Doma v Szentbékkálle {#teaching}
+
+Žiaci za ním chodievali hrať do domu na kopci pri Balatone. Mohli priniesť fľašu vody, rastlinu alebo pohár zaváraniny. Keď v roku 2014 poskytol rozhovor pre Origo, sedeli v tieni starého orecha. István vzal gitaru a začal spievať o strome, pod ktorým sedeli. [Rozhovor pod orechom](/blog/origo/)
+
+V máji 2012 uňho strávil niekoľko dní filmár Szilárd Horváth. Vo filme sa István pokúša prilákať mravca zo svojej ruky na pivóniu. Neskôr si sadne do otvorených dverí a spieva s gitarou. [Muž, ktorý lieči hudbou](/blog/the-man-who-heals-with-music/)
 
 <span id="o-jeho-hudbe"></span>
 
 ## Pieseň motýľa {#music}
 
-István je známy po celom svete ako tvorca unikátnej piesne zvanej "Pieseň motýľa," ktorá má mnoho miliónov pohľadov na YouTube. Jeho hudba inšpiruje: mier, lásku, vďačnosť. Korene jeho umenia pramenia z hlbokej pôdy šarmánskych, tibetských, indických a maďarských folklórnych tradícií. Avšak, základná inšpirácia pochádza z jeho duchovnej praxe, a skutočné pozorovanie prírody, kde hudba a ticho harmonicky prepájajú. Hlasom je István, najsilnejší nástroj, ako hudobné a terapeutické. Od rozjímavých veršov až po mantry a tón spev, Istvánov výklady nikdy neprestanú udivovať, s tonálnou všestrannosť a farebné vokálne spektrum. On je charizmatický zvukový majster, ktorý pracuje vo večnej prítomnosti láskyplnej energie srdca a vytvára priestor, kde môže byť vnímané skutočné požehnanie.
+V roku 2014 pozval István k sebe domov hudobníkov z festivalu Everness. Spolu s Estasom Tonnem, Pablom Arellanom a Indrė Kuliešiūtė začal improvizovať. Arellano nahral zvuk a Geri Dagys stretnutie nakrútil. Tak vznikla skladba *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
 
-![Čierno-biely pohľad z publika smerom k Istvánu v scénických svetlách.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "Pohľad z poslucháčov na jednom z koncertov Istvánu.")
+<span id="in-his-own-words"></span>
 
-<span id="o-jeho-učení"></span>
+O dva roky neskôr vystúpil s Eszter Tóth a Pablom Arellanom. Keď s ním potom Csilla Benedek nahrávala rozhovor pre maďarské vysielanie bukureštského rozhlasu, hovoril o tom, čo preňho znamená ticho. Jeho hlas si v nahrávke možno vypočuť dodnes. [Vypočujte si Istvána o speve a tichu](/blog/radio/)
 
-## Výučba spevu {#teaching}
+## Ako si naňho spomínajú priatelia {#portraits-and-remembrance}
 
-Čarovná hudba, ktorú István vysiela do vesmíru, pochádza z našich predkov, zo šamanov a liečiteľov, ktorí spievali z hĺbky srdca. Keď učím spievať, otváram svoje srdce a žiadam našich predkov, aby boli prítomní prostredníctvom môjho hlasu a prejavovali sa v mojich piesňach. Posielajú nám tie zvuky, ktoré treba počuť a šepkať tie slová, ktoré je potrebné povedať s jediným účelom uzdravenia; pomôcť otvoriť naše srdcia, povstať, byť úprimný a láskavý k sebe. Keď spievate, vyjadrujete citlivosť prostredníctvom svojho hlasu, znovu sa spojíte so svojím interiérom a tak s prírodou, ktorej ste súčasťou. Cieľom je povstať, dať a prijať lásku a nakoniec nájsť svoj vlastný jedinečný hlas. Toto je naozaj hlboké zahájenie. Tajomstvo je zostať prítomný. Ak sa vám podarí zostať v súčasnej chvíli pri speve, myseľ zostane pokojná a umožní vám vstúpiť do priestoru skutočného šťastia a slávy.
+Natasa Nábozny ho prvý raz počula na plnom koncerte v tábore Pránanadi. Neskôr ju pozval k sebe domov. Práve tam sa spriatelili, napísala vo svojej spomienke. Spomínala aj na nástroje, na ktorých hrával, napríklad na flautu a handpan. [Natasa Nábozny spomína na Istvána](/blog/naturportal/)
 
-V dielni sa dozviete o starovekej ľudovej speváckej technike. Prostredníctvom tradičných ľudových piesní sa musíte naučiť o rytme srdcového rytmu 7, trénovať bubnovanie a spev techniky, učiť sa naladiť svoj hlas na stupnici od hlbších až po jasnejšie zvuky, ovládať podtónový spev a učiť sa o zvukoch 7 energetických centier vo vašom tele, nazývaných čakra spev. Tiež vás predstavia starovekému maďarskému šamanickému nástroju, ktorý sa nazýva citera.
+István zomrel 13. júla 2024. V nemeckom Greizi po ňom priatelia pomenovali malé námestie, Istvanplatz. Prvý návrh pamätníka ešte stihol vidieť. Pre pamätnú studňu vybrali päť čadičových kameňov z lesa pri jeho dome a jurte v Maďarsku. [Istvanplatz, pamätné miesto v Greizi](/blog/greiz/)
 
-## Jeho vlastnými slovami {#in-his-own-words}
+<span id="further-reading"></span>
 
-> Veľkolepá energia zo srdca. Keď žijete v prírode, vôňa kvetov, v požehnanom svetle dňa a sladká rosa rána, nemáte otázky, jednoducho žiť a radosť spolu s nimi. Tvoje srdce sa otvára, ty plačeš, plačeš a tvoje oči sú mokré rosou. Takto sa zrodila táto pieseň, keď sa vaše telo, myseľ a duša otvárajú, Boh ide vedľa vás v nestráženej chvíli a jej poklady do vás vlieva.
-
-— István Sky
-
-![István sa usmieva pod korunou fialových kvetov.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Fialové kvety utkané do koruny.")
-
-## Pod starým orechom {#portraits-and-remembrance}
-
-Keď v roku 2014 prišla za Istvánom redakcia Origa, vzal pod starým orechom v záhrade do rúk gitaru. Na otázku, ako objavil svoj hlas, si zaspomínal na matku. Spievala v radosti aj v smútku a on sa k nej ako dieťa chcel pridať. [Rozhovor pod orechom](/about/articles/origo/)
-
-O dva roky neskôr s ním Csilla Benedek nahrala rozhovor pre Bukaresti Rádió. Vystupoval s Eszter Tóth a Pablom Arellanom, no v rozhovore hovoril aj o tichu ako o dare. Reláciu si možno stále vypočuť. [Vypočujte si Istvána o speve a tichu](/about/articles/radio/)
-
-Po jeho smrti pomenovali priatelia v nemeckom Greizi malé námestie na jeho pamiatku Istvanplatz. István ešte videl prvý návrh pamätníka. Súčasťou projektu je kameň z okolia jeho jurty v Maďarsku. [Istvanplatz, pamätné miesto v Greizi](/about/articles/greiz/)
-
-## Ďalšie čítanie {#further-reading}
-
-- [Rozhovory a spomienky](/about/articles/)
-- [Prečítajte si rozhovor s Istvánom](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [Muž, ktorý lieči hudbou](/the-man-who-heals-with-music/)
-- [Surya Sangita Ashram](/ashram/)
-- [Dielňa duchovného spevu a hry na nástrojoch](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
-- [Hudobná stránka na Facebooku](https://www.facebook.com/istvanskyspiritual/)
+[Blog · Rozhovory a spomienky](/blog/)

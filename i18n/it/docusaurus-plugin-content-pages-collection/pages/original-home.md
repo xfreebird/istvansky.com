@@ -19,7 +19,7 @@ Il documentario ci porta a incontrare István vicino al bosco dove viveva e suon
 
 [Guarda L’uomo che cura con la musica](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
-[Dalle peonie del giardino alla cena con István, ripercorri la visita di Szilárd Horváth.](/the-man-who-heals-with-music/)
+[Dalle peonie del giardino alla cena con István, ripercorri la visita di Szilárd Horváth.](/blog/the-man-who-heals-with-music/)
 
 [Leggi la sua biografia](/about/)
 

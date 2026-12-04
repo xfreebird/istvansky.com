@@ -7,9 +7,9 @@ lang: de
 
 ## [September 2017](/2017/09/)
 
-- [17. September](/2017/09/17/) · [Die schönste Musik und der schönste Gesang](/2017/09/17/the-best-music-and-singing/)
+- [17. September](/2017/09/17/) · [Die schönste Musik und der schönste Gesang](/blog/the-best-music-and-singing/)
 
 ## [August 2017](/2017/08/)
 
-- [28. August](/2017/08/28/) · [István Sky Jeszenszky, der Musikmönch](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [13. August](/2017/08/13/) · [Workshop für spirituellen Gesang und Instrumentalmusik](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
+- [28. August](/2017/08/28/) · [István Sky Jeszenszky, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
+- [13. August](/2017/08/13/) · [Workshop für spirituellen Gesang und Instrumentalmusik](/blog/spiritual-singing-and-instrumental-workshop/)

@@ -15,7 +15,7 @@ Spolupráca medzi István Sky, Estas Tonne a Pablo Arellano.
 
 ## Muž, ktorý uzdravuje hudbou
 
-V máji 2012 vzal Szilárd Horváth svoj fotoaparát do záhrady István. Medzi piónmi, István začal hovoriť o melódii oriole bude spievať späť k vám. [Prečítajte si príbeh z filmu](/the-man-who-heals-with-music/).
+V máji 2012 vzal Szilárd Horváth svoj fotoaparát do záhrady István. Medzi piónmi, István začal hovoriť o melódii oriole bude spievať späť k vám. [Prečítajte si príbeh z filmu](/blog/the-man-who-heals-with-music/).
 
 [Sledujte muža, ktorý uzdravuje hudbou](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

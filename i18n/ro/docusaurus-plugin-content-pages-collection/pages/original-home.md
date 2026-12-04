@@ -19,7 +19,7 @@ Documentarul ne duce în vizită la István, lângă pădurea unde locuia și c�
 
 [Urmărește Omul care vindecă prin muzică](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
-Printre bujori, István se întreabă ce muzică ascunde o floare. [Citește povestea câtorva zile de mai petrecute în casa lui din pădure.](/the-man-who-heals-with-music/)
+Printre bujori, István se întreabă ce muzică ascunde o floare. [Citește povestea câtorva zile de mai petrecute în casa lui din pădure.](/blog/the-man-who-heals-with-music/)
 
 [Citește biografia lui István](/about/)
 

@@ -1,55 +1,52 @@
 ---
-title: "Über István Sky"
+title: "Das Leben von István Sky"
 slug: /about/
 kind: page
 lang: de
-description: "István Sky Jeszenszky war ein ungarischer Musiker, Komponist und Lehrer. Diese Biografie erschien zu seinen Lebzeiten auf seiner Website."
+description: "Als Junge hütete István im Westen Ungarns die Kuh seiner Großeltern. Später erzählte er, wie er sie an einen Baum band und mit seiner Zither im Wald verschwand, um zu singen."
+coverAlt: "István lächelt im Freien, einen Kranz aus violetten Blüten im Haar."
 contentsLabel: Inhalt
 ---
 
 <span id="kurzbiografie"></span>
 
-## Von Ungarn nach Indien {#life-and-studies}
+## Von der Zither zur Sarod {#life-and-studies}
 
-István lernte die Musik als Kind durch seine Familie und die Natur kennen. Später reiste er nach Indien, um bei indischen und tibetischen Lehrern Gesang und Instrumentalmusik zu studieren. 1990 wurde er in Neu-Delhi Schüler der renommierten Sarod-Meisterin Smt. Sharan Rani. Fünfzehn Jahre lang beschäftigte er sich unter ihrer Anleitung mit Gesang, Tabla und Sarod sowie mit östlicher Lebensweise und Philosophie. Er trat bei internationalen Konzerten und Workshops auf und unterrichtete dort, unter anderem beim Weltmusikfestival in Delhi. In Indien, der Schweiz, Österreich und Ungarn spielte er vor ausverkauften Häusern. Seine Tourneen führten ihn von Singapur bis Mexiko.
+István wuchs bei seinen Großeltern in Halogy auf. Sein Großvater läutete im Morgengrauen die Dorfglocke. Seine Mutter sang, wenn sie fröhlich war, und auch, wenn sie Kummer hatte. Die Großeltern brachten ihm das Zitherspiel bei. Mit einem Instrumentenbauer aus dem Dorf baute er seine eigene Zither. Noch Jahre später erinnerte er sich an den Duft des Kiefernholzes, als der alte Mann einen Pferdekopf hineinschnitzte.
+
+Später spielte er klassische Gitarre und Jazz. 1990 begann er in Neu-Delhi bei Sharan Rani die Sarod zu lernen, ein indisches Saiteninstrument. Fünfzehn Jahre lang beschäftigte er sich mit ihr. Er erzählte, wie er denselben Ton immer wieder spielen und jedes Mal etwas Neues darin hören konnte. [István Sky Jeszenszky, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
+
+In Ungarn wurde er mit *Világok Hangja* bekannt. Er gab auch Konzerte in Mexiko, Singapur und Indonesien. Manche Melodien kamen ihm auf Reisen. Origo erzählte er, dass ihm *Gate Gate* an einem Frühlingsmorgen in Istanbul eingefallen war. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+<figure class="life-photograph">
+  <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István sitzt mit gekreuzten Beinen neben einem Saiteninstrument und hält ein kleines Licht." />
+  <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
+</figure>
+
+<span id="sein-unterricht"></span>
+
+## Zu Hause in Szentbékkálla {#teaching}
+
+Seine Schüler kamen den Hügel am Balaton hinauf, um mit ihm zu spielen. Wer wollte, konnte eine Flasche Wasser, eine Pflanze oder ein Glas Eingemachtes mitbringen. Als ihn 2014 jemand von Origo interviewte, saßen sie unter dem alten Walnussbaum. István nahm die Gitarre in die Hand und sang über den Baum, der ihnen Schatten gab. [Ein Gespräch unter dem Walnussbaum](/blog/origo/)
+
+Im Mai 2012 verbrachte der Filmemacher Szilárd Horváth einige Tage bei ihm. Im Film versucht István, eine Ameise von seiner Hand auf eine Pfingstrose zu locken. Später sitzt er mit der Gitarre im offenen Türrahmen und singt. [Der Mann, der mit Musik heilt](/blog/the-man-who-heals-with-music/)
 
 <span id="seine-musik"></span>
 
 ## Das Lied des Schmetterlings {#music}
 
-International bekannt wurde István mit *The Song of the Butterfly*. Das Lied wurde auf YouTube viele Millionen Mal gehört. Seine Musik vermittelt Frieden, Liebe und Dankbarkeit. Sie wurzelt in schamanischen, tibetischen, indischen und ungarischen Traditionen. Seine wichtigste Anregung fand er in seiner spirituellen Praxis und beim aufmerksamen Beobachten der Natur, wo Musik und Stille ineinander übergehen. Die Stimme war für ihn das wichtigste Instrument, musikalisch wie therapeutisch. Vom meditativen Vers über Mantras bis zum Obertongesang schöpfte er aus einer Fülle von Klangfarben. Mit seiner Musik schuf er einen Raum, in dem Menschen erfahren konnten, was er als Segen beschrieb.
+2014 lud István Musiker vom Everness-Festival zu sich nach Hause ein. Er begann mit Estas Tonne, Pablo Arellano und Indrė Kuliešiūtė zu improvisieren. Arellano nahm die Musik auf, Geri Dagys filmte. So entstand *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
 
-![Schwarz-Weiß-Aufnahme von István im Bühnenlicht, vom Publikum aus gesehen.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "Eines von Istváns Konzerten, vom Publikum aus gesehen.")
+<span id="in-his-own-words"></span>
 
-<span id="sein-unterricht"></span>
+Zwei Jahre später spielte er mit Eszter Tóth und Arellano. Im Gespräch mit Csilla Benedek für den ungarischsprachigen Rundfunk in Bukarest erzählte er, wie viel ihm die Stille bedeutete. In der Aufnahme lässt sich seine Stimme noch heute hören. [Das Radiointerview mit István über Gesang und Stille](/blog/radio/)
 
-## Lernen durch Gesang {#teaching}
+## Wie seine Freunde sich an ihn erinnern {#portraits-and-remembrance}
 
-István verstand seine Musik als Erbe der Vorfahren, der Schamanen und Heiler, die aus tiefstem Herzen sangen. „Wenn ich Gesang unterrichte, öffne ich mein Herz und bitte unsere Vorfahren, durch meine Stimme und in meinen Liedern gegenwärtig zu sein. Sie schicken uns die Klänge, die gehört werden wollen, und flüstern uns die Worte zu, die ausgesprochen werden müssen. Ihr einziges Ziel ist Heilung: dass wir unsere Herzen öffnen, uns aufrichten und ehrlich und freundlich miteinander umgehen.“ Für István drückst du beim Singen mit deiner Stimme aus, was dich bewegt. Du findest Zugang zu deinem Inneren und zur Natur, deren Teil du bist. Indem du Liebe gibst und annimmst, kannst du deine eigene Stimme entdecken. Er sah darin eine tiefe Einweihung. Wer beim Singen ganz im Augenblick bleibt, so lehrte er, findet innere Ruhe und Freude.
+Natasa Nábozny hörte ihn zum ersten Mal bei einem voll besetzten Konzert in einem Pránanadi-Camp. Später lud er sie zu sich nach Hause ein. Dort begann ihre Freundschaft, schrieb sie in ihrem Nachruf. Sie erinnerte sich auch an seine Flöte und seine Handpan. [Natasa Nábozny erinnert sich an István](/blog/naturportal/)
 
-In seinen Workshops vermittelte er alte Gesangstechniken der Volksmusik. Anhand überlieferter Lieder übten die Teilnehmenden Trommeln, Gesang und einen Siebenerrhythmus, den István mit dem Herzschlag verband. Sie erkundeten die Stimme von tiefen bis zu helleren Tönen, übten Obertongesang und das Singen zu den sieben Energiezentren des Körpers, den Chakren. Er stellte ihnen auch die ungarische Zither, die *Citera*, vor, die er mit der alten ungarischen Schamanentradition in Verbindung brachte.
+István starb am 13. Juli 2024. In Greiz nannten seine Freunde einen kleinen Platz nach ihm, den Istvanplatz. Einen frühen Entwurf des Denkmals hatte er noch gesehen. Für den Gedenkbrunnen wählten sie fünf Basaltsteine aus dem Wald bei seinem Haus und seiner Jurte in Ungarn. [Istvanplatz, ein Gedenkort in Greiz](/blog/greiz/)
 
-## In seinen eigenen Worten {#in-his-own-words}
+<span id="further-reading"></span>
 
-> Was für eine Kraft aus dem Herzen strömt. Wenn du in der Natur lebst, im Duft der Blumen, im gesegneten Licht des Tages und im süßen Morgentau, hast du keine Fragen. Du lebst einfach mit all dem und freust dich daran. Dein Herz öffnet sich, du weinst und weinst, und deine Augen sind feucht vom Tau. So ist dieses Lied entstanden. Wenn sich dein Körper, dein Geist und deine Seele öffnen, tritt Gott in einem unerwarteten Augenblick neben dich und gießt ihre Schätze in dich hinein.
-
-— István Sky
-
-![István lächelt mit einem Kranz aus violetten Blumen auf dem Kopf.](pathname:///wp-content/uploads/2017/08/flower1.jpg "Ein Kranz aus violetten Blüten.")
-
-## Unter dem alten Walnussbaum {#portraits-and-remembrance}
-
-Als Origo István 2014 besuchte, griff er unter dem alten Walnussbaum in seinem Garten zur Gitarre. Auf die Frage, wie er zum Singen gekommen sei, erzählte er von seiner Mutter. Sie sang, ob sie traurig oder fröhlich war, und schon als Kind wollte er mitsingen. [Ein Gespräch unter dem Walnussbaum](/about/articles/origo/)
-
-Zwei Jahre später sprach Csilla Benedek für Bukaresti Rádió mit ihm. Er war mit Eszter Tóth und Pablo Arellano aufgetreten. Im Gespräch erzählte er auch, was für ein Geschenk die Stille für ihn war. Die Sendung ist im Archiv zu hören. [Das Radiointerview mit István über Gesang und Stille](/about/articles/radio/)
-
-Nach seinem Tod gaben Freunde einem kleinen Platz in Greiz den Namen Istvanplatz. Einen frühen Entwurf für das Denkmal hatte István noch gesehen. Zum Projekt gehört ein Stein, der in der Nähe seiner Jurte in Ungarn lag. [Istvanplatz, ein Gedenkort in Greiz](/about/articles/greiz/)
-
-## Zum Weiterlesen {#further-reading}
-
-- [Interviews und Erinnerungen](/about/articles/)
-- [Interview mit István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [Der Mann, der mit Musik heilt](/the-man-who-heals-with-music/)
-- [Surya Sangita Ashram](/ashram/)
-- [Workshop für spirituellen Gesang und Instrumentalspiel](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
-- [Istváns Musikseite auf Facebook](https://www.facebook.com/istvanskyspiritual/)
+[Blog · Interviews und Erinnerungen](/blog/)

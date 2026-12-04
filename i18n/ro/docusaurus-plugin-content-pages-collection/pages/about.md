@@ -1,55 +1,52 @@
 ---
-title: Despre István Sky
+title: "Viața lui István Sky"
 slug: /about/
 kind: page
 lang: ro
-description: "István Sky Jeszenszky a fost muzician, compozitor și profesor maghiar. Biografia de mai jos a fost publicată pe site-ul său în timpul vieții."
+description: "În copilărie, bunicii îl trimiteau pe István cu vaca la păscut. Peste ani povestea cum o lega de un copac și se strecura în pădure cu țitera, ca să cânte."
+coverAlt: "István zâmbește în aer liber, cu o cunună de flori mov pe cap."
 contentsLabel: Cuprins
 ---
 
 <span id="scurtă-biografie"></span>
 
-## Din Ungaria în India {#life-and-studies}
+## De la țitera din Halogy la sarodul din India {#life-and-studies}
 
-István este muzician și compozitor maghiar. Învață muzică încă din copilărie, în familie și ascultând natura. Mai târziu pleacă în India, unde își aprofundează studiile de canto și de muzică instrumentală cu maeștri indieni și tibetani. În 1990, la New Delhi, devine discipolul lui Smt. Sharan Rani, renumită interpretă la sarod. Timp de cincisprezece ani, sub îndrumarea ei, studiază o artă deopotrivă muzicală și spirituală, prin voce, tabla și sarod. Tot atunci ajunge să înțeleagă mai bine filozofia și felul de a trăi al oamenilor din Orient. István predă și participă la concerte și ateliere internaționale, între care și World Music Festival din Delhi. Cântă cu sălile pline în India, Elveția, Austria și Ungaria, iar turneele îl poartă în întreaga lume, din Singapore până în Mexic.
+István a crescut la bunici în Halogy, un sat din vestul Ungariei. Bunicul trăgea clopotul în zori. Mama lui cânta și la bucurie, și la necaz. Bunicii l-au învățat să cânte la țiteră, iar un meșter din sat l-a ajutat să-și facă una. Își amintea încă mirosul de pin în timp ce bătrânul cioplea în lemn un cap de cal.
+
+Mai târziu a cântat la chitară clasică și a descoperit jazzul. În 1990 a început să studieze la New Delhi cu Sharan Rani, maestră a sarodului, un instrument indian cu coarde. L-a studiat cincisprezece ani. Spunea că putea repeta aceeași notă de nenumărate ori și tot mai auzea ceva nou în ea. [István Sky Jeszenszky, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
+
+În Ungaria, publicul l-a cunoscut prin *Világok Hangja*. A cântat și în Mexic, Singapore și Indonezia. Uneori îi venea câte o melodie pe drum. Le-a povestit celor de la Origo că melodia *Gate Gate* i-a venit în minte într-o dimineață de primăvară, la Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
+
+<figure class="life-photograph">
+  <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István stă cu picioarele încrucișate lângă un instrument cu coarde și ține în palmă o luminiță." />
+  <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
+</figure>
+
+<span id="învățăturile-sale"></span>
+
+## Acasă la Szentbékkálla {#teaching}
+
+Elevii lui urcau dealul până la casa lui de lângă lacul Balaton, ca să cânte împreună. István le spunea că pot aduce o sticlă cu apă, o plantă sau un borcan de dulceață. În 2014 a stat de vorbă cu un reporter de la Origo la umbra nucului bătrân. A luat chitara și a început să cânte chiar despre copac. [O conversație sub nucul bătrân](/blog/origo/)
+
+În mai 2012, cineastul Szilárd Horváth a petrecut câteva zile la el. În film îl vedem pe István încercând să convingă o furnică să-i coboare de pe mână pe un bujor. Mai târziu se așază în prag și cântă la chitară și din voce. [Omul care vindecă prin muzică](/blog/the-man-who-heals-with-music/)
 
 <span id="muzica-sa"></span>
 
 ## Cântecul fluturelui {#music}
 
-István este cunoscut în întreaga lume pentru *The Song of the Butterfly*, un cântec aparte, cu milioane de vizualizări pe YouTube. Muzica sa inspiră pace, iubire și recunoștință. Arta lui își are rădăcinile în tradițiile șamanice și în folclorul tibetan, indian și maghiar. Se inspiră însă mai ales din propria practică spirituală și din felul în care ascultă natura, acolo unde muzica și tăcerea se împletesc firesc. Vocea este instrumentul său cel mai puternic, atât în muzică, cât și în practica vindecării. De la versuri contemplative la mantre și la cântul difonic, interpretările lui surprind prin varietatea tonurilor și bogăția timbrului. Este un maestru al sunetului, cu o prezență carismatică. Iubirea pe care o simte mereu vie în inimă îl ajută să creeze un loc în care poți simți o adevărată binecuvântare.
+În 2014, István a invitat acasă câțiva muzicieni de la festivalul Everness. Împreună cu Estas Tonne, Pablo Arellano și Indrė Kuliešiūtė, a început să improvizeze. Arellano a înregistrat muzica, iar Geri Dagys a filmat. Așa a luat naștere *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
 
-![Fotografie alb-negru făcută din mijlocul publicului. István se vede în lumina reflectoarelor.](pathname:///wp-content/uploads/2019/07/IMG_0416.jpg "Unul dintre concertele lui István, văzut din public.")
+<span id="in-his-own-words"></span>
 
-<span id="învățăturile-sale"></span>
+Doi ani mai târziu, István a cântat cu Eszter Tóth și cu Arellano. După concert, Csilla Benedek l-a intervievat pentru redacția maghiară a Radioului București. Deși avea atâtea instrumente, a ales să vorbească despre liniște. Vocea lui se aude și astăzi în înregistrarea emisiunii. [Ascultă-l pe István vorbind despre cântec și liniște](/blog/radio/)
 
-## Învățarea prin cântec {#teaching}
+## Cum și-l amintesc prietenii {#portraits-and-remembrance}
 
-Muzica plină de farmec pe care István o lasă să curgă în jurul său vine de la strămoșii noștri, de la șamanii și vindecătorii care cântau din adâncul inimii. „Când îi învăț pe alții să cânte, îmi deschid inima și îi rog pe strămoșii noștri să fie de față prin vocea mea și să se facă simțiți în cântecele mele. Ei ne trimit sunetele care au nevoie să fie auzite și ne șoptesc cuvintele care au nevoie să fie rostite. Au un singur țel, acela de a vindeca, de a ne ajuta să ne deschidem inimile, să ne înălțăm și să fim sinceri și buni unii cu alții.” Când cânți, dai glas sensibilității tale. Regăsești legătura cu lumea ta lăuntrică și cu natura din care faci parte. Scopul este să te înalți, să dăruiești și să primești iubire și, în cele din urmă, să-ți găsești propria voce. Este o inițiere profundă. Secretul este să rămâi prezent. Dacă reușești să trăiești clipa în timp ce cânți, mintea ți se liniștește și poți cunoaște adevărata fericire și bucuria deplină.
+Natasa Nábozny l-a ascultat prima oară la un concert cu sala plină, într-o tabără Pránanadi. Mai târziu, István a invitat-o acasă. Acolo s-au împrietenit. În amintirile ei apar și instrumentele lui, printre care flautul și handpanul. [Natasa Nábozny își amintește de István](/blog/naturportal/)
 
-Într-un atelier descoperi tehnici străvechi de cânt popular. Prin cântece tradiționale, înveți un ritm în șapte timpi legat de bătaia inimii și exersezi atât cântatul la tobă, cât și tehnicile vocale. Înveți să-ți conduci vocea de-a lungul unei game, de la sunete grave la tonuri mai luminoase, și să stăpânești cântul difonic. În cântul chakrelor descoperi sunetele asociate celor șapte centre energetice ale corpului. Faci cunoștință și cu *citera*, un vechi instrument șamanic maghiar.
+István a murit pe 13 iulie 2024. La Greiz, în Germania, prietenii lui au numit o mică piață Istvanplatz. Apucase să vadă prima schiță a monumentului. Pentru fântâna memorială, prietenii au ales cinci pietre de bazalt din pădurea de lângă casa și iurta lui din Ungaria. [Istvanplatz, un loc de comemorare la Greiz](/blog/greiz/)
 
-## În cuvintele lui {#in-his-own-words}
+<span id="further-reading"></span>
 
-> Ce energie minunată izvorăște din inimă! Când trăiești în mijlocul naturii, în mireasma florilor, în lumina binecuvântată a zilei și în roua dulce a dimineții, nu-ți mai pui întrebări. Pur și simplu trăiești și te bucuri laolaltă cu tot ce te înconjoară. Ți se deschide inima, plângi, plângi, iar ochii ți se umplu de rouă. Așa s-a născut cântecul acesta. Când trupul, mintea și sufletul ți se deschid, Dumnezeu îți vine alături când nici nu te aștepți și își revarsă comorile în tine.
-
-— István Sky
-
-![István zâmbește, purtând pe cap o coroniță de flori mov.](pathname:///wp-content/uploads/2017/08/flower1.jpg "O cunună împletită din flori mov.")
-
-## Sub nucul bătrân {#portraits-and-remembrance}
-
-Când l-a vizitat Origo în 2014, István și-a luat chitara sub nucul bătrân din grădină. Întrebat cum și-a descoperit vocea, și-a amintit de mama lui. Cânta și la bucurie, și la necaz, iar el, copil fiind, își dorea să cânte alături de ea. [O conversație sub nucul bătrân](/about/articles/origo/)
-
-Doi ani mai târziu, Csilla Benedek l-a intervievat pentru Bukaresti Rádió. István cântase cu Eszter Tóth și Pablo Arellano, dar în interviu a vorbit despre darul liniștii. Emisiunea poate fi ascultată în arhiva postului. [Ascultă-l pe István vorbind despre cântec și liniște](/about/articles/radio/)
-
-După moartea lui, prietenii săi din orașul german Greiz au numit o piațetă Istvanplatz în amintirea sa. István apucase să vadă o schiță a monumentului. Din proiect face parte și o piatră adusă de lângă iurta sa din Ungaria. [Istvanplatz, un loc de comemorare la Greiz](/about/articles/greiz/)
-
-## Lecturi suplimentare {#further-reading}
-
-- [Interviuri și evocări](/about/articles/)
-- [Citește un interviu cu István](/2017/08/28/istvan-sky-jeszenszky-music-monk/)
-- [Omul care vindecă prin muzică](/the-man-who-heals-with-music/)
-- [Surya Sangita Ashram](/ashram/)
-- [Atelier de cânt spiritual și practică instrumentală](/2017/08/13/spiritual-singing-and-instrumental-workshop/)
-- [Pagina sa de muzică pe Facebook](https://www.facebook.com/istvanskyspiritual/)
+[Blog · Interviuri și evocări](/blog/)

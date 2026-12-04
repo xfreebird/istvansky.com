@@ -1,6 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
+import {blogPostContainerID} from '@docusaurus/utils-common';
 import Link from '@docusaurus/Link';
 import MDXContent from '@theme/MDXContent';
 import MDXLink from '@theme/MDXComponents/A';
@@ -115,12 +116,13 @@ export default function ArchivePage({content: Content}) {
   if (frontMatter.slug === '/about/') {
     return (
       <Layout title={title} description={description}>
-        <Biography title={title} description={description} contentsLabel={frontMatter.contentsLabel} toc={Content.toc}>
+        <Biography title={title} description={description} coverAlt={frontMatter.coverAlt} contentsLabel={frontMatter.contentsLabel} toc={Content.toc}>
           <MDXContent><Content components={components} /></MDXContent>
         </Biography>
       </Layout>
     );
   }
+  const isPost = Boolean(metadata.date);
   const source = press.find(item => item.id === frontMatter.source);
   const edition = source?.editions?.[currentLocale];
   const linkedLanguage = edition ? currentLocale : source?.language;
@@ -129,17 +131,17 @@ export default function ArchivePage({content: Content}) {
   const hasProfileLinks = frontMatter.slug === '/contact/' || frontMatter.slug === '/original-home/';
   return (
     <Layout title={title} description={description}>
-      {((frontMatter.kind === 'article' && frontMatter.commentsFeed !== false) || frontMatter.slug.startsWith('/category/')) && (
-        <Head><link rel="alternate" type="application/rss+xml" href={frontMatter.slug + 'feed/'}
+      {(frontMatter.commentsFeed || frontMatter.slug?.startsWith('/category/')) && (
+        <Head><link rel="alternate" type="application/rss+xml" href={frontMatter.commentsFeed || frontMatter.slug + 'feed/'}
           title={frontMatter.kind === 'article' ? copy.commentsOn.replace('{title}', title) : title} /></Head>
       )}
       <main className={isGallery ? styles.galleryPage : styles.readingPage}>
         <article lang={currentLocale === defaultLocale ? frontMatter.lang : currentLocale}>
           {frontMatter.kind === 'event' && <p lang={currentLocale} className={styles.eventStatus}>{copy.pastEvent}</p>}
-          {source && <p><Link to="/about/articles/">{copy.press}</Link></p>}
-          {!contentTitle && <h1>{title}</h1>}
+          {isPost && <p><Link to="/blog/">{copy.blog}</Link></p>}
+          {(isPost || !contentTitle) && <h1>{title}</h1>}
           {source && <p className={styles.eventStatus}>{copy.summary} · {source.publisher}</p>}
-          <div className={styles.prose}>
+          <div className={styles.prose} id={isPost ? blogPostContainerID : undefined}>
             <MDXContent><Content components={hasProfileLinks ? profileComponents : components} /></MDXContent>
             {source && <footer>
               <strong>{copy.originalSource}</strong> · {source.publisher}{source.year && ' · ' + source.year} · {languageName}

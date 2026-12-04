@@ -15,7 +15,7 @@ Sự hợp tác giữa Ustván Sky, Estas Tonne và Pablo Amllono.
 
 ## Người chữa bệnh bằng âm nhạc
 
-Vào tháng 5 năm 2012, anh Szilárd Horváth mang máy ảnh vào vườn của István. Trong số những người đàn ông, István bắt đầu nói về giai điệu mà một con cá sấu sẽ hát lại cho bạn nghe. [Hãy đọc câu chuyện trong phim](/the-man-who-heals-with-music/).
+Vào tháng 5 năm 2012, anh Szilárd Horváth mang máy ảnh vào vườn của István. Trong số những người đàn ông, István bắt đầu nói về giai điệu mà một con cá sấu sẽ hát lại cho bạn nghe. [Hãy đọc câu chuyện trong phim](/blog/the-man-who-heals-with-music/).
 
 [Xem người chữa bệnh bằng âm nhạc](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 

@@ -45,7 +45,7 @@ export default function Home() {
             <p className={styles.credit}>{t('documentaryBy')}</p>
             <h2 id="documentary-heading">{t('documentaryTitle')}</h2>
             <p>{t('documentaryDescription')}</p>
-            <Link className={styles.textLink} to="/the-man-who-heals-with-music/">{t('readStory')} <span aria-hidden="true">→</span></Link>
+            <Link className={styles.textLink} to="/blog/the-man-who-heals-with-music/">{t('readStory')} <span aria-hidden="true">→</span></Link>
           </div>
           <Film id="l8Xc2amoUz8" title={t('documentaryTitle')} start={1} editorial alwaysShowWatchLink />
         </Reveal>

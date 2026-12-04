@@ -34,7 +34,13 @@ module.exports = {
   presets: [
     ['classic', {
       docs: false,
-      blog: false,
+      blog: {
+        blogDescription: 'Interviews, memories and stories from István’s life in music.',
+        blogListComponent: '@site/src/components/BlogIndex',
+        blogPostComponent: '@site/src/components/ArchivePage',
+        postsPerPage: 'ALL',
+        archiveBasePath: null,
+      },
       theme: {customCss: require.resolve('./src/css/archive.css')},
       sitemap: {changefreq: null, priority: null},
     }],
@@ -56,6 +62,7 @@ module.exports = {
       items: [
         {label: 'Music', to: '/music/'},
         {label: 'His life', to: '/about/'},
+        {label: 'Blog', to: '/blog/'},
         {label: 'Photos', to: '/photos/'},
         {label: 'Archive', to: '/archive/'},
       ],

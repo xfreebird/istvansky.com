@@ -19,7 +19,7 @@ En este documental húngaro visitamos a István cerca del bosque donde vivía y 
 
 [Ver El hombre que cura con la música](https://www.youtube.com/watch?v=l8Xc2amoUz8)
 
-[Acompaña a István desde las peonías del jardín hasta la cena junto al fuego.](/the-man-who-heals-with-music/)
+[Acompaña a István desde las peonías del jardín hasta la cena junto al fuego.](/blog/the-man-who-heals-with-music/)
 
 [Leer su biografía](/about/)
 
