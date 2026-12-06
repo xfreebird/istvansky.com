@@ -44,3 +44,21 @@
 .progress span {white-space: nowrap; font-variant-numeric: tabular-nums; font-size: .84rem; font-weight: 500;}
 .track audio[controls] {display: block; max-width: 100%; margin-top: .3rem;}
 .fallback {display: inline-block; color: inherit; text-decoration: underline;}
+
+.floating {
+  position: fixed;
+  z-index: 10;
+  /* rtl:ignore */
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  justify-items: end;
+  gap: .5rem;
+}
+.floating .toggle {
+  width: clamp(3.5rem, 6vw, 4.25rem);
+  box-shadow: 0 0 0 2px #fff8e8, 0 4px 16px rgb(11 28 37 / 35%);
+}
+.floating .toggle:focus-visible {outline: 3px solid #175a84; outline-offset: 5px;}
+.floating a {background: #fffaf1; color: #193e42; padding: .35rem .65rem; border-radius: .25rem;}
+@media print {.floating {display: none;}}
