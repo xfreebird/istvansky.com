@@ -26,7 +26,7 @@ István and his collaborators made this film during a series of voice workshops 
 
 - Body artwork by [@lila.colours](https://www.instagram.com/lila.colours/) and [@777lila](https://www.instagram.com/777lila/).
 - Videography by [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Music by [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor and Jeszenszky István (István Sky).
+- Music by [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor and Jeszenszki István (István Sky).
 
 [Watch Avatar Healing Channeling](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

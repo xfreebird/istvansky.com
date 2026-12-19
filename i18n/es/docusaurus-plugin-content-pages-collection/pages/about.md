@@ -14,7 +14,7 @@ contentsLabel: Contenido
 
 István creció con sus abuelos en Halogy, un pueblo del oeste de Hungría. Su abuelo tocaba la campana al amanecer. Su madre cantaba tanto en los días alegres como en los tristes. Sus abuelos le enseñaron a tocar la cítara y un artesano del pueblo lo ayudó a construir la suya. Años después aún recordaba el olor del pino mientras el anciano tallaba una cabeza de caballo en la madera.
 
-Después tocó la guitarra clásica y se aficionó al jazz. En 1990 empezó a estudiar el sarod, un instrumento de cuerda, con Sharan Rani en Nueva Delhi. Le dedicó quince años. Contaba que, por muchas veces que tocara la misma nota, siempre podía oír algo nuevo. [István Sky Jeszenszky, monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
+Después tocó la guitarra clásica y se aficionó al jazz. En 1990 empezó a estudiar el sarod, un instrumento de cuerda, con Sharan Rani en Nueva Delhi. Le dedicó quince años. Contaba que, por muchas veces que tocara la misma nota, siempre podía oír algo nuevo. [István Sky Jeszenszki, monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
 
 En Hungría se dio a conocer con *Világok Hangja*. También dio conciertos en México, Singapur e Indonesia. A veces las melodías le llegaban de viaje. Contó a Origo que la de *Gate Gate* se le ocurrió una mañana de primavera en Estambul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

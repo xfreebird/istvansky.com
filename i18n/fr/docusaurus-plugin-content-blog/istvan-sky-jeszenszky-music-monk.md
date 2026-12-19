@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, moine musicien
+title: István Sky Jeszenszki, moine musicien
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: fr
 
 ## L'homme qui guérit de sa voix et de sa musique
 
-À Szentbékkálla Öreghegy dans son centre isolé, j'entre quand István Sky Jeszenszky plante une plante spéciale dans son jardin. Je parie qu'il chante pour ça sans sons. Et plus tard il chante fort aussi alors que nous entrons dans la maison, nous accueillons les fées autour de la fournaise et nous tournons autour du mandala du tapis accueillant les esprits de l'endroit. C'est ainsi que nous entrons dans le sanctuaire saint où se tiennent les instruments de musique autour de la pièce au mur: sarod, tappoura, zither, tambour, tabla, darbuka, bols de guérison tibétan, cloches de prière, bol magique chinois. Et dans quelques minutes, ils sonnent. Après avoir écouté le concert impromptu de Pisti, j'étais sur le point de poser des questions quand nous nous sommes mis en route pour la recommandation d'Isti. Nous visitons un autre beau village Salföld dans le bassin de Káli et nous allons ensuite en pèlerinage aux ruines du monastère de Pálos. Sur le chemin de là, nous plongeons dans le monde magique de Pisti. Nous parlons de l'âne Kálmán, qui l'a réveillé le matin à 4 ou 5 heures et a porté de l'eau quand sa maison a été construite. Plus tard, l'âne s'enfuit dans un autre village de quartier. Et nous arrivons aux ruines du monastère qui, malgré toute ruine, se tiennent intemporellement sous les arbres verts feuillageés haut ciel.
+À Szentbékkálla Öreghegy dans son centre isolé, j'entre quand István Sky Jeszenszki plante une plante spéciale dans son jardin. Je parie qu'il chante pour ça sans sons. Et plus tard il chante fort aussi alors que nous entrons dans la maison, nous accueillons les fées autour de la fournaise et nous tournons autour du mandala du tapis accueillant les esprits de l'endroit. C'est ainsi que nous entrons dans le sanctuaire saint où se tiennent les instruments de musique autour de la pièce au mur: sarod, tappoura, zither, tambour, tabla, darbuka, bols de guérison tibétan, cloches de prière, bol magique chinois. Et dans quelques minutes, ils sonnent. Après avoir écouté le concert impromptu de Pisti, j'étais sur le point de poser des questions quand nous nous sommes mis en route pour la recommandation d'Isti. Nous visitons un autre beau village Salföld dans le bassin de Káli et nous allons ensuite en pèlerinage aux ruines du monastère de Pálos. Sur le chemin de là, nous plongeons dans le monde magique de Pisti. Nous parlons de l'âne Kálmán, qui l'a réveillé le matin à 4 ou 5 heures et a porté de l'eau quand sa maison a été construite. Plus tard, l'âne s'enfuit dans un autre village de quartier. Et nous arrivons aux ruines du monastère qui, malgré toute ruine, se tiennent intemporellement sous les arbres verts feuillageés haut ciel.
 
 <!-- truncate -->
 

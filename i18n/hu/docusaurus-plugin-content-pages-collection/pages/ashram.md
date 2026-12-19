@@ -13,7 +13,7 @@ István szentbékkállai kertjében közös éneklésre és zenélésre várta l
 
 2017. szeptember 17. István arról beszél, mit hall, amikor csendben figyel a természetben. A felidézett hangokból született a *The Song of the Butterfly*. Az írást film kíséri.
 
-## [Jeszenszky István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
+## [Jeszenszki István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
 
 2017. augusztus 28. Az interjú a szentbékkállai Öreghegyen, István kertjében kezdődik, ahol éppen ültet. A beszélgetés mestereiről, hangszereiről és az emberi hangról szól.
 

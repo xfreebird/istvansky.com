@@ -1,5 +1,5 @@
 ---
-title: "Život Istvána Skye"
+title: "István Sky: životní příběh"
 slug: /about/
 kind: page
 lang: cs
@@ -14,7 +14,7 @@ contentsLabel: Obsah
 
 István vyrůstal u prarodičů ve vesnici Halogy. Dědeček za svítání zvonil na vesnický zvon. Maminka si zpívala v radosti i ve smutku. Na citeru ho naučili prarodiče a s výrobou vlastní citery mu pomohl místní nástrojař. Ještě po letech si vybavoval vůni borového dřeva, do kterého starý mistr vyřezával koňskou hlavu.
 
-Později hrál na klasickou kytaru a věnoval se jazzu. V roce 1990 se v Novém Dillí začal u Sharan Rani učit na indický strunný nástroj sarod. Studiu věnoval patnáct let. Říkal, že i když hraje stále stejný tón, pokaždé v něm může zaslechnout něco nového. [István Sky Jeszenszky, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
+Později hrál na klasickou kytaru a věnoval se jazzu. V roce 1990 se v Novém Dillí začal u Sharan Rani učit na indický strunný nástroj sarod. Studiu věnoval patnáct let. Říkal, že i když hraje stále stejný tón, pokaždé v něm může zaslechnout něco nového. [István Sky Jeszenszki, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
 
 V Maďarsku si získal posluchače projektem *Világok Hangja*. Koncertoval také v Mexiku, Singapuru a Indonésii. Některé melodie ho napadaly na cestách. V rozhovoru pro Origo vyprávěl, že melodie *Gate Gate* ho napadla jednoho jarního rána v Istanbulu. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

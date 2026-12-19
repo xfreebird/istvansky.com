@@ -1,5 +1,5 @@
 ---
-title: "Jeszenszky István élete"
+title: "István Sky élete"
 slug: /about/
 kind: page
 lang: hu
@@ -14,7 +14,7 @@ contentsLabel: Tartalom
 
 István a Vas megyei Halogyon nevelkedett a nagyszüleinél. Nagyapja hajnalban harangozott. Édesanyja örömében és bánatában is énekelt. Citerázni a nagyszüleitől tanult, saját citeráját pedig egy falubeli mesterrel készítette. Évek múlva is emlékezett a fenyő illatára, ahogy az öreg lófejet faragott a fába.
 
-Később klasszikus gitárzenét és jazzt is játszott. 1990-ben Újdelhiben Sharan Rani tanítványa lett. Tizenöt évig tanulta az indiai húros hangszer, a száród játékát. Arról mesélt, hogy ugyanazt a hangot érdemes újra meg újra megszólaltatni, mert mindig lehet benne valami újat hallani. [Jeszenszky István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
+Később klasszikus gitárzenét és jazzt is játszott. 1990-ben Újdelhiben Sharan Rani tanítványa lett. Tizenöt évig tanulta az indiai húros hangszer, a száród játékát. Arról mesélt, hogy ugyanazt a hangot érdemes újra meg újra megszólaltatni, mert mindig lehet benne valami újat hallani. [Jeszenszki István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
 
 Itthon a *Világok Hangja* révén ismerte meg a közönség. Mexikóban, Szingapúrban és Indonéziában is koncertezett. Olykor útközben született egy-egy dal. Az Origónak elmesélte, hogy a *Gate Gate* dallama egy tavaszi reggelen jutott eszébe Isztambulban. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

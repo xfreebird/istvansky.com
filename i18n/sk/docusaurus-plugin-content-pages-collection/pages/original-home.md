@@ -27,7 +27,7 @@ István a jeho spolupracovníci natočili tento film počas série hlasových di
 
 - Umenie tela [@lila.colours](https://www.instagram.com/lila.colours/) a [@777lila](https://www.instagram.com/777lila/).
 - Videografia podľa [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Hudba: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor a Jeszenszky István (István Sky).
+- Hudba: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor a Jeszenszki István (István Sky).
 
 [Sledovať Avatar liečiace kanál](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

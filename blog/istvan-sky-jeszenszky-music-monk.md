@@ -1,5 +1,5 @@
 ---
-title: "István Sky Jeszenszky, music monk"
+title: "István Sky Jeszenszki, music monk"
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -10,7 +10,7 @@ commentsFeed: /2017/08/28/istvan-sky-jeszenszky-music-monk/feed/
 
 ## The man who heals with his voice and music
 
-At Szentbékkálla Öreghegy in his secluded centre I step in when István Sky Jeszenszky is just planting a special plant in his garden. I bet he is singing for it without sounds. And later he is singing loudly too as we are entering the house we welcome the fairies around the furnace and turning around on the mandala of the carpet welcoming the spirits of the place. That’s how we get into the holy sanctuary where musical instruments stand around the room at the wall: sarod, tampoura, zither, drums, tabla, darbuka, tibetan healing bowls, prayer bells, Chinese magical bowl. And in a couple of minutes they sound on. After I had listened to Pisti’s impromptu concert I was about to ask questions when we set out for Isti’s recommendation. We visit another beautiful village Salföld in the Káli basin and then we go on a pilgrimage to the ruins of Pálos monastery. On the way to there we immerse in Pisti’s magic world. We are talking about the ’möndölöcskék’ or with other words the fairy sheep and about his donkey, Kálmán, who woke him up in the mornings at 4 or 5 o’clock and carried water when his house was built. Later the donkey run away to another neighbourhood village. And we arrive at the ruins of the monastery which despite all ruination stand timelessly under the green foliaged skyhigh trees.
+At Szentbékkálla Öreghegy in his secluded centre I step in when István Sky Jeszenszki is just planting a special plant in his garden. I bet he is singing for it without sounds. And later he is singing loudly too as we are entering the house we welcome the fairies around the furnace and turning around on the mandala of the carpet welcoming the spirits of the place. That’s how we get into the holy sanctuary where musical instruments stand around the room at the wall: sarod, tampoura, zither, drums, tabla, darbuka, tibetan healing bowls, prayer bells, Chinese magical bowl. And in a couple of minutes they sound on. After I had listened to Pisti’s impromptu concert I was about to ask questions when we set out for Isti’s recommendation. We visit another beautiful village Salföld in the Káli basin and then we go on a pilgrimage to the ruins of Pálos monastery. On the way to there we immerse in Pisti’s magic world. We are talking about the ’möndölöcskék’ or with other words the fairy sheep and about his donkey, Kálmán, who woke him up in the mornings at 4 or 5 o’clock and carried water when his house was built. Later the donkey run away to another neighbourhood village. And we arrive at the ruins of the monastery which despite all ruination stand timelessly under the green foliaged skyhigh trees.
 
 <!-- truncate -->
 

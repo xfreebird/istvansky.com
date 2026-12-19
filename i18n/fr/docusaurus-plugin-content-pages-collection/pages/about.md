@@ -14,7 +14,7 @@ contentsLabel: Sommaire
 
 István a grandi chez ses grands-parents à Halogy. Son grand-père sonnait la cloche du village à l’aube. Sa mère chantait dans la joie comme dans la peine. Ses grands-parents lui ont appris la cithare. Un artisan du village l’a aidé à fabriquer la sienne. Bien des années plus tard, il se rappelait encore l’odeur du pin pendant que le vieil homme sculptait une tête de cheval dans le bois.
 
-Il s’est ensuite mis à la guitare classique et au jazz. En 1990, à New Delhi, il a commencé à étudier le sarod, un instrument à cordes, auprès de Sharan Rani. Cet apprentissage a duré quinze ans. Il racontait qu’à force de rejouer la même note, il y entendait toujours quelque chose de nouveau. [István Sky Jeszenszky, moine musicien](/blog/istvan-sky-jeszenszky-music-monk/)
+Il s’est ensuite mis à la guitare classique et au jazz. En 1990, à New Delhi, il a commencé à étudier le sarod, un instrument à cordes, auprès de Sharan Rani. Cet apprentissage a duré quinze ans. Il racontait qu’à force de rejouer la même note, il y entendait toujours quelque chose de nouveau. [István Sky Jeszenszki, moine musicien](/blog/istvan-sky-jeszenszky-music-monk/)
 
 En Hongrie, le public l’a découvert avec *Világok Hangja*. Il a aussi joué au Mexique, à Singapour et en Indonésie. Parfois, une mélodie lui venait en voyage. Il a raconté à Origo que celle de *Gate Gate* lui était venue un matin de printemps à Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

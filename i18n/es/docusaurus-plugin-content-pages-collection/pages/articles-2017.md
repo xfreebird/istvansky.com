@@ -11,5 +11,5 @@ lang: es
 
 ## [Agosto de 2017](/2017/08/)
 
-- [28 de agosto](/2017/08/28/) · [István Sky Jeszenszky, el monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
+- [28 de agosto](/2017/08/28/) · [István Sky Jeszenszki, el monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
 - [13 de agosto](/2017/08/13/) · [Taller de canto espiritual y práctica instrumental](/blog/spiritual-singing-and-instrumental-workshop/)

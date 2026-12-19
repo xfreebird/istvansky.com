@@ -13,7 +13,7 @@ V maďarské Szentbékálle István přivítal návštěvníky do své zahrady, 
 
 17. září2017. István popisuje, že v přírodě naslouchá v tichosti. Film doprovází jeho reflexe na zvuky, které se staly *Píseň motýla*.
 
-## [István Sky Jeszenszky, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
 
 Datum narození: 28. srpna2017. V zahradě v Szentbékkálle Öreghegy, kde István sází, začíná pohovor. Konverzace se obrací k jeho učitelům, jeho nástrojům a lidskému hlasu.
 

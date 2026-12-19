@@ -13,7 +13,7 @@ V Szentbékkalle v Maďarsku privítal István návštevníkov do svojej záhrad
 
 17. septembra 2017. István opisuje počúvanie v tichosti v prírode. Film sprevádza jeho úvahy o zvukoch, ktoré sa stali *Pieseň motýľov*.
 
-## [István Sky Jeszenszky, hudobný mních](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, hudobný mních](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28. augusta 2017. Rozhovor sa začína v záhrade v Szentbékkálla Öreghegy, kde sa vysádza István. Rozhovor sa obráti na jeho učiteľov, nástroje a ľudský hlas.
 

@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, hudební mnich
+title: István Sky Jeszenszki, hudební mnich
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: cs
 
 ## Muž, který léčí svým hlasem a hudbou
 
-Na Szentbékkala Öreghegy v jeho opuštěném centru I vstoupit, když István Sky Jeszenszky je jen výsadba speciální rostliny v jeho zahradě. Vsadím se, že pro to zpívá bez zvuku. A později také hlasitě zpívá, když vstupujeme do domu, vítáme víly kolem pece a obracíme se na mandalu koberce a vítáme duchy tohoto místa. Tak se dostaneme do svaté svatyně, kde hudební nástroje stojí kolem místnosti u zdi: sarod, tampura, citer, bicí, tabla, darbuka, tibetanské léčebné misky, modlitební zvony, čínská kouzelná miska. A za pár minut zazní. Poté, co jsem si poslechla Pistiho improvizovaný koncert, chtěla jsem se zeptat, až se vydáme na Istiino doporučení. Navštívíme další krásnou vesnici Salföld v povodí Káli a pak se vydáme na pouť do ruin Pálosova kláštera. Cestou tam se ponoříme do Pistiho kouzelného světa. Mluvíme o 'möndölöcskék' nebo s jinými slovy víla ovce a o jeho osel, Kálmán, který ho probudil v ráno na 4 nebo 5 hodin a nesl vodu, když jeho dům byl postaven. Později ten osel uteče do jiné vesnice. A my se dostáváme k ruinám kláštera, který navzdory všem ruinacím stojí nekonečně pod zelenými listnatými stromy na obloze.
+Na Szentbékkala Öreghegy v jeho opuštěném centru I vstoupit, když István Sky Jeszenszki je jen výsadba speciální rostliny v jeho zahradě. Vsadím se, že pro to zpívá bez zvuku. A později také hlasitě zpívá, když vstupujeme do domu, vítáme víly kolem pece a obracíme se na mandalu koberce a vítáme duchy tohoto místa. Tak se dostaneme do svaté svatyně, kde hudební nástroje stojí kolem místnosti u zdi: sarod, tampura, citer, bicí, tabla, darbuka, tibetanské léčebné misky, modlitební zvony, čínská kouzelná miska. A za pár minut zazní. Poté, co jsem si poslechla Pistiho improvizovaný koncert, chtěla jsem se zeptat, až se vydáme na Istiino doporučení. Navštívíme další krásnou vesnici Salföld v povodí Káli a pak se vydáme na pouť do ruin Pálosova kláštera. Cestou tam se ponoříme do Pistiho kouzelného světa. Mluvíme o 'möndölöcskék' nebo s jinými slovy víla ovce a o jeho osel, Kálmán, který ho probudil v ráno na 4 nebo 5 hodin a nesl vodu, když jeho dům byl postaven. Později ten osel uteče do jiné vesnice. A my se dostáváme k ruinám kláštera, který navzdory všem ruinacím stojí nekonečně pod zelenými listnatými stromy na obloze.
 
 <!-- truncate -->
 

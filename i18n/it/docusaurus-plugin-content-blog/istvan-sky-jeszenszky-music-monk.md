@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, monaco musicista
+title: István Sky Jeszenszki, monaco musicista
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: it
 
 ## L'uomo che guarisce con la sua voce e la sua musica
 
-A Szentbékkálla Öreghegy nel suo centro appartato passo in quando István Sky Jeszenszky sta solo piantando una pianta speciale nel suo giardino. Scommetto che sta cantando senza suoni. E più tardi canta forte anche mentre stiamo entrando in casa accogliamo le fate intorno al forno e girando intorno al mandala del tappeto accogliendo gli spiriti del posto. Ecco come entriamo nel santuario sacro dove gli strumenti musicali stanno intorno alla stanza al muro: sarod, tampoura, zirre, tamburi, tabla, darbuka, bocce di guarigione tibetano, campane di preghiera, ciotola magica cinese. E tra un paio di minuti suonano. Dopo aver ascoltato il concerto impromptu di Pisti stavo per fare domande quando ci siamo messi a disposizione per la raccomandazione di Isti. Visitiamo un altro bellissimo villaggio Salföld nel bacino di Káli e poi andiamo in pellegrinaggio alle rovine del monastero di Pálos. Sulla strada per là si immerge nel mondo magico di Pisti. Stiamo parlando della ’möndölöcskék’ o con altre parole la pecora fata e del suo asino, Kálmán, che lo ha svegliato al mattino alle 4 o alle 5 e ha portato l’acqua quando la sua casa è stata costruita. Più tardi l'asino scappa in un altro villaggio di quartiere. E arriviamo alle rovine del monastero che nonostante tutte le rovinazioni stanno senza tempo sotto i verdi alberi di skyhigh foliaged.
+A Szentbékkálla Öreghegy nel suo centro appartato passo in quando István Sky Jeszenszki sta solo piantando una pianta speciale nel suo giardino. Scommetto che sta cantando senza suoni. E più tardi canta forte anche mentre stiamo entrando in casa accogliamo le fate intorno al forno e girando intorno al mandala del tappeto accogliendo gli spiriti del posto. Ecco come entriamo nel santuario sacro dove gli strumenti musicali stanno intorno alla stanza al muro: sarod, tampoura, zirre, tamburi, tabla, darbuka, bocce di guarigione tibetano, campane di preghiera, ciotola magica cinese. E tra un paio di minuti suonano. Dopo aver ascoltato il concerto impromptu di Pisti stavo per fare domande quando ci siamo messi a disposizione per la raccomandazione di Isti. Visitiamo un altro bellissimo villaggio Salföld nel bacino di Káli e poi andiamo in pellegrinaggio alle rovine del monastero di Pálos. Sulla strada per là si immerge nel mondo magico di Pisti. Stiamo parlando della ’möndölöcskék’ o con altre parole la pecora fata e del suo asino, Kálmán, che lo ha svegliato al mattino alle 4 o alle 5 e ha portato l’acqua quando la sua casa è stata costruita. Più tardi l'asino scappa in un altro villaggio di quartiere. E arriviamo alle rovine del monastero che nonostante tutte le rovinazioni stanno senza tempo sotto i verdi alberi di skyhigh foliaged.
 
 <!-- truncate -->
 

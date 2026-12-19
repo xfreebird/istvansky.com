@@ -29,7 +29,7 @@ István und seine Mitwirkenden drehten diesen Film bei einer Reihe von Stimmwork
 
 - Körperbemalung: [@lila.colours](https://www.instagram.com/lila.colours/) und [@777lila](https://www.instagram.com/777lila/).
 - Kamera: [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Musik: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor und Jeszenszky István (István Sky).
+- Musik: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor und Jeszenszki István (István Sky).
 
 [Avatar Healing Channeling](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

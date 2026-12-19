@@ -29,7 +29,7 @@ István és alkotótársai az indonéz esőerdőben tartott hangképző foglalko
 
 - Testfestés: [@lila.colours](https://www.instagram.com/lila.colours/) és [@777lila](https://www.instagram.com/777lila/).
 - Felvétel: [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Zene: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor és Jeszenszky István (István Sky).
+- Zene: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor és Jeszenszki István (István Sky).
 
 [Avatar Healing Channeling](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

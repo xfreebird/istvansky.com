@@ -13,7 +13,7 @@ In seinem Garten im ungarischen Szentbékkálla empfing István Menschen zum gem
 
 17. September 2017. István beschreibt, was er hört, wenn er in der Natur still wird. Ein Film begleitet seine Gedanken zu den Klängen, aus denen *The Song of the Butterfly* entstand.
 
-## [István Sky Jeszenszky, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28. August 2017. Das Interview beginnt in Istváns Garten am Öreghegy bei Szentbékkálla, wo er gerade etwas einpflanzt. Das Gespräch führt zu seinen Lehrern, seinen Instrumenten und der menschlichen Stimme.
 

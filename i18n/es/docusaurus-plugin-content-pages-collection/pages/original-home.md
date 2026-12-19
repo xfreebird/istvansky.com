@@ -29,7 +29,7 @@ István y sus colaboradores rodaron esta película durante una serie de talleres
 
 - Pintura corporal: [@lila.colours](https://www.instagram.com/lila.colours/) y [@777lila](https://www.instagram.com/777lila/).
 - Cámara: [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Música: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor y Jeszenszky István (István Sky).
+- Música: [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor y Jeszenszki István (István Sky).
 
 [Ver Avatar Healing Channeling](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

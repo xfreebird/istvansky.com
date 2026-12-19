@@ -14,7 +14,7 @@ contentsLabel: Indice
 
 István crebbe con i nonni a Halogy. Il nonno suonava la campana del paese all’alba. Sua madre cantava sia nei giorni felici sia in quelli tristi. I nonni gli insegnarono a suonare la cetra e un artigiano del paese lo aiutò a costruirne una. Anni dopo ricordava ancora l’odore del pino mentre il vecchio intagliava una testa di cavallo nel legno.
 
-In seguito suonò la chitarra classica e il jazz. Nel 1990 cominciò a studiare il sarod, uno strumento a corde, con Sharan Rani a Nuova Delhi. Lo studiò per quindici anni. Diceva che anche ripetendo la stessa nota poteva sentirci ogni volta qualcosa di nuovo. [István Sky Jeszenszky, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
+In seguito suonò la chitarra classica e il jazz. Nel 1990 cominciò a studiare il sarod, uno strumento a corde, con Sharan Rani a Nuova Delhi. Lo studiò per quindici anni. Diceva che anche ripetendo la stessa nota poteva sentirci ogni volta qualcosa di nuovo. [István Sky Jeszenszki, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
 
 In Ungheria il pubblico lo conobbe grazie a *Világok Hangja*. Suonò anche in Messico, a Singapore e in Indonesia. A volte le melodie gli venivano in viaggio. Raccontò a Origo che quella di *Gate Gate* gli era venuta in mente una mattina di primavera a Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

@@ -13,7 +13,7 @@ lang: ru
 
 17 сентября 2017 года. Иштван описывает слушание в тишине на природе. Фильм сопровождает его размышления о звуках, которые стали *Песня бабочки The Song of the Butterfly*.
 
-## [István Sky Jeszenszky, музыкальный монах](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, музыкальный монах](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 августа 2017 года. Интервью начинается в саду в Szentbékkálla Öreghegy, где посадил Иштван. Разговор обращается к его учителям, его инструментам и человеческому голосу.
 

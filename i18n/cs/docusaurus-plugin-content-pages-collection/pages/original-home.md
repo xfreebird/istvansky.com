@@ -27,7 +27,7 @@ István a jeho spolupracovníci natočili tento film během řady hlasových wor
 
 - Tělesné malby [@lila.colours](https://www.instagram.com/lila.colours/) a [@777lila](https://www.instagram.com/777lila/).
 - Videografie [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Hudba [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor and Jeszenszky István (István Sky).
+- Hudba [Pablo Arellano](https://pabloarellano.org/), Murtyan Tibor and Jeszenszki István (István Sky).
 
 [Sledujte Avatar léčení Channeling](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

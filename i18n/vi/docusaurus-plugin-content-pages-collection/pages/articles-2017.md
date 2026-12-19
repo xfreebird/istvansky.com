@@ -11,5 +11,5 @@ lang: vi
 
 ## [Ngày 2017 tháng 8](/2017/08/)
 
-- [28 tháng Tám](/2017/08/28/) · [István Sky Jeszenszky, người tu sĩ của âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
+- [28 tháng Tám](/2017/08/28/) · [István Sky Jeszenszki, người tu sĩ của âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
 - [13 Tháng Tám](/2017/08/13/) · [Hội thảo ca hát tâm linh và nhạc cụ](/blog/spiritual-singing-and-instrumental-workshop/)

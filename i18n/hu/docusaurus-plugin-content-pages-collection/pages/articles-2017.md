@@ -11,5 +11,5 @@ lang: hu
 
 ## [2017. augusztus](/2017/08/)
 
-- [augusztus 28.](/2017/08/28/) · [Jeszenszky István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
+- [augusztus 28.](/2017/08/28/) · [Jeszenszki István, a zeneszerzetes](/blog/istvan-sky-jeszenszky-music-monk/)
 - [augusztus 13.](/2017/08/13/) · [Spirituális ének- és hangszeres műhely](/blog/spiritual-singing-and-instrumental-workshop/)

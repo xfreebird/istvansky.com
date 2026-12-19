@@ -14,7 +14,7 @@ contentsLabel: Cuprins
 
 István a crescut la bunici în Halogy, un sat din vestul Ungariei. Bunicul trăgea clopotul în zori. Mama lui cânta și la bucurie, și la necaz. Bunicii l-au învățat să cânte la țiteră, iar un meșter din sat l-a ajutat să-și facă una. Își amintea încă mirosul de pin în timp ce bătrânul cioplea în lemn un cap de cal.
 
-Mai târziu a cântat la chitară clasică și a descoperit jazzul. În 1990 a început să studieze la New Delhi cu Sharan Rani, maestră a sarodului, un instrument indian cu coarde. L-a studiat cincisprezece ani. Spunea că putea repeta aceeași notă de nenumărate ori și tot mai auzea ceva nou în ea. [István Sky Jeszenszky, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
+Mai târziu a cântat la chitară clasică și a descoperit jazzul. În 1990 a început să studieze la New Delhi cu Sharan Rani, maestră a sarodului, un instrument indian cu coarde. L-a studiat cincisprezece ani. Spunea că putea repeta aceeași notă de nenumărate ori și tot mai auzea ceva nou în ea. [István Sky Jeszenszki, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
 
 În Ungaria, publicul l-a cunoscut prin *Világok Hangja*. A cântat și în Mexic, Singapore și Indonezia. Uneori îi venea câte o melodie pe drum. Le-a povestit celor de la Origo că melodia *Gate Gate* i-a venit în minte într-o dimineață de primăvară, la Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

@@ -1,5 +1,5 @@
 ---
-title: Jeszenszky István, a zeneszerzetes
+title: Jeszenszki István, a zeneszerzetes
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: hu
 
 ## A férfi, aki a hangjával és a zenéjével gyógyít.
 
-Szentbékkállán, az Óhegyen épült otthonában, „elvonulási központjában” úgy nyitok rá Jeszenszky Istvánra, hogy épp egy tengeri hagyma nevű növényt ültet a kertjében, le merem fogadni, hogy magában énekel hozzá. Hamarosan hangosan is énekel, amikor a házba belépve köszöntjük a kemence körül a tündéreket, a szőnyegmandalán pedig körbeforogva a hely szellemeit. Így jutunk be a szentélybe, ahol körben a falaknál őrt állnak a hangszerek, a sarod, a tampoura, a citera, köztük dobok, tabla, derbukka, tibeti gyógyító edények, imaharangok, kínai varázstál – és pillanatokon belül meg is szólalnak. Éppen készülnék arra, hogy a rögtönzött koncert után a kérdések és feleletek vizére evezzünk, amikor Isti határozott indítványára máris útnak indulunk. A Káli-medence egy másik gyönyörű települése, Salföld után egy pálos kolostor romjaihoz zarándokolunk el, útközben belemerülünk az Isti számára hétköznapi varázsvilágba. Beszélgetünk a mesebeli möndölöcskékről, azaz tündérbárányokról, de Kálmánról is, a szamaráról, aki reggelente négy-öt óra között keltette, s vizet hordott, amikor épült a háza, s aki utóbb elszökött a hegyen túl egy szomszéd faluba… És már meg is érkezünk a kolostorromokhoz, amelyek minden pusztulás ellenére, úgy tűnik, időtlenül állnak a termetes, égbe nyúló fák zöld lombjai alatt.
+Szentbékkállán, az Óhegyen épült otthonában, „elvonulási központjában” úgy nyitok rá Jeszenszki Istvánra, hogy épp egy tengeri hagyma nevű növényt ültet a kertjében, le merem fogadni, hogy magában énekel hozzá. Hamarosan hangosan is énekel, amikor a házba belépve köszöntjük a kemence körül a tündéreket, a szőnyegmandalán pedig körbeforogva a hely szellemeit. Így jutunk be a szentélybe, ahol körben a falaknál őrt állnak a hangszerek, a sarod, a tampoura, a citera, köztük dobok, tabla, derbukka, tibeti gyógyító edények, imaharangok, kínai varázstál – és pillanatokon belül meg is szólalnak. Éppen készülnék arra, hogy a rögtönzött koncert után a kérdések és feleletek vizére evezzünk, amikor Isti határozott indítványára máris útnak indulunk. A Káli-medence egy másik gyönyörű települése, Salföld után egy pálos kolostor romjaihoz zarándokolunk el, útközben belemerülünk az Isti számára hétköznapi varázsvilágba. Beszélgetünk a mesebeli möndölöcskékről, azaz tündérbárányokról, de Kálmánról is, a szamaráról, aki reggelente négy-öt óra között keltette, s vizet hordott, amikor épült a háza, s aki utóbb elszökött a hegyen túl egy szomszéd faluba… És már meg is érkezünk a kolostorromokhoz, amelyek minden pusztulás ellenére, úgy tűnik, időtlenül állnak a termetes, égbe nyúló fák zöld lombjai alatt.
 
 <!-- truncate -->
 

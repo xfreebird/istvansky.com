@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, monje músico
+title: István Sky Jeszenszki, monje músico
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: es
 
 ## El hombre que sana con su voz y música
 
-En Szentbékkálla Öreghegy en su centro aislado paso cuando István Sky Jeszenszky está plantando una planta especial en su jardín. Apuesto a que está cantando para ello sin sonidos. Y más tarde está cantando fuerte también mientras entramos en la casa damos la bienvenida a las hadas alrededor del horno y girando alrededor en el mandala de la alfombra dando la bienvenida a los espíritus del lugar. Así es como entramos en el santuario sagrado donde los instrumentos musicales se colocan alrededor de la habitación en la pared: sarod, tampoura, zither, tambores, tabla, darbuka, cuencos de curación de tibetanos, campanas de oración, cuenco mágico chino. Y en un par de minutos suenan. Después de haber escuchado el concierto improvisado de Pisti estaba a punto de hacer preguntas cuando nos propusimos la recomendación de Isti. Visitamos otro hermoso pueblo Salföld en la cuenca de Káli y luego vamos en peregrinación a las ruinas del monasterio de Pálos. En el camino hasta allí nos sumergimos en el mundo mágico de Pisti. Estamos hablando de la ’möndölöcskék’ o con otras palabras la oveja hada y sobre su burro, Kálmán, que le despertó en las mañanas a las 4 ó 5 de la mañana y llevó agua cuando su casa fue construida. Más tarde el burro huyó a otro pueblo del barrio. Y llegamos a las ruinas del monasterio que, a pesar de toda ruina, permanecen intemporalmente bajo los verdes altibajos del cielo.
+En Szentbékkálla Öreghegy en su centro aislado paso cuando István Sky Jeszenszki está plantando una planta especial en su jardín. Apuesto a que está cantando para ello sin sonidos. Y más tarde está cantando fuerte también mientras entramos en la casa damos la bienvenida a las hadas alrededor del horno y girando alrededor en el mandala de la alfombra dando la bienvenida a los espíritus del lugar. Así es como entramos en el santuario sagrado donde los instrumentos musicales se colocan alrededor de la habitación en la pared: sarod, tampoura, zither, tambores, tabla, darbuka, cuencos de curación de tibetanos, campanas de oración, cuenco mágico chino. Y en un par de minutos suenan. Después de haber escuchado el concierto improvisado de Pisti estaba a punto de hacer preguntas cuando nos propusimos la recomendación de Isti. Visitamos otro hermoso pueblo Salföld en la cuenca de Káli y luego vamos en peregrinación a las ruinas del monasterio de Pálos. En el camino hasta allí nos sumergimos en el mundo mágico de Pisti. Estamos hablando de la ’möndölöcskék’ o con otras palabras la oveja hada y sobre su burro, Kálmán, que le despertó en las mañanas a las 4 ó 5 de la mañana y llevó agua cuando su casa fue construida. Más tarde el burro huyó a otro pueblo del barrio. Y llegamos a las ruinas del monasterio que, a pesar de toda ruina, permanecen intemporalmente bajo los verdes altibajos del cielo.
 
 <!-- truncate -->
 

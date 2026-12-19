@@ -14,7 +14,7 @@ contentsLabel: Mục lục
 
 István lớn lên cùng ông bà ở làng Halogy. Ông của ông đánh chuông làng lúc bình minh. Mẹ ông hát cả những khi vui lẫn những lúc buồn. Ông bà dạy ông chơi đàn zither, còn một người thợ trong làng giúp ông tự làm đàn. Nhiều năm sau, ông vẫn nhớ mùi gỗ thông khi người thợ già chạm hình đầu ngựa lên gỗ.
 
-Lớn lên, ông chơi guitar cổ điển rồi tìm đến nhạc jazz. Năm 1990 ở New Delhi, ông bắt đầu học sarod, một loại đàn dây của Ấn Độ, với nghệ sĩ Sharan Rani. Ông dành mười lăm năm học đàn. Ông kể rằng dù chơi đi chơi lại một nốt, ông vẫn có thể nghe ra điều gì đó mới. [István Sky Jeszenszky, người tu sĩ của âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
+Lớn lên, ông chơi guitar cổ điển rồi tìm đến nhạc jazz. Năm 1990 ở New Delhi, ông bắt đầu học sarod, một loại đàn dây của Ấn Độ, với nghệ sĩ Sharan Rani. Ông dành mười lăm năm học đàn. Ông kể rằng dù chơi đi chơi lại một nốt, ông vẫn có thể nghe ra điều gì đó mới. [István Sky Jeszenszki, người tu sĩ của âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
 
 Ở Hungary, nhiều người biết đến ông qua dự án *Világok Hangja*. Ông còn biểu diễn ở Mexico, Singapore và Indonesia. Có những giai điệu đến với ông trên đường đi. Ông kể với Origo rằng giai điệu của *Gate Gate* chợt đến vào một buổi sáng mùa xuân ở Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

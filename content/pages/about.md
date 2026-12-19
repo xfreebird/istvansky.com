@@ -13,7 +13,7 @@ contentsLabel: Contents
 
 István grew up with his grandparents in Halogy. His grandfather rang the village bell at dawn. His mother sang when she was happy and when she was sad. His grandparents taught him the zither, and a village instrument maker helped him build one. Years later he could still remember the smell of the pine as the old man carved a horse’s head into the wood.
 
-He went on to play classical guitar and jazz. In 1990 he began studying the sarod, a string instrument, with Sharan Rani in New Delhi. Over fifteen years of study, one lesson stayed with him. He could play the same note again and again and still hear something new. [István Sky Jeszenszky, music monk](/blog/istvan-sky-jeszenszky-music-monk/)
+He went on to play classical guitar and jazz. In 1990 he began studying the sarod, a string instrument, with Sharan Rani in New Delhi. Over fifteen years of study, one lesson stayed with him. He could play the same note again and again and still hear something new. [István Sky Jeszenszki, music monk](/blog/istvan-sky-jeszenszky-music-monk/)
 
 Back in Hungary, listeners came to know him through *Világok Hangja*. He also played in Mexico, Singapore and Indonesia. Songs sometimes came to him on the road. He told Origo that the melody of *Gate Gate* came to him one spring morning in Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

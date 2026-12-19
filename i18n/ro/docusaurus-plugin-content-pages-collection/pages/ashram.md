@@ -13,7 +13,7 @@ La Szentbékkálla, în Ungaria, István îi primea în grădina sa pe cei care 
 
 17 septembrie 2017. István povestește cum ascultă natura în tăcere. Un film îi însoțește gândurile despre sunetele din care s-a născut *The Song of the Butterfly*.
 
-## [István Sky Jeszenszky, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 august 2017. Interviul începe în grădina de la Szentbékkálla Öreghegy, unde István e prins cu plantatul. Discuția ajunge la maeștrii săi, la instrumentele sale și la vocea umană.
 

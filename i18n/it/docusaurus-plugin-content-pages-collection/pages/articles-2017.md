@@ -11,5 +11,5 @@ lang: it
 
 ## [Agosto 2017](/2017/08/)
 
-- [28 agosto](/2017/08/28/) · [István Sky Jeszenszky, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
+- [28 agosto](/2017/08/28/) · [István Sky Jeszenszki, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
 - [13 agosto](/2017/08/13/) · [Laboratorio di canto spirituale e pratica strumentale](/blog/spiritual-singing-and-instrumental-workshop/)

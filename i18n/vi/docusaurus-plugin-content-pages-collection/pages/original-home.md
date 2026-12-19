@@ -27,7 +27,7 @@ István và những cộng tác viên của ông đã làm bộ phim này trong 
 
 - Tác phẩm của cơ thể [@lila.colours](https://www.instagram.com/lila.colours/) và [@777lila](https://www.instagram.com/777lila/).
 - Videography bởi [Nikolas Gregor](https://www.instagram.com/nikolas_gregor/).
-- Âm nhạc [Pablo Amllono](https://pabloarellano.org/)., Murtyan Tilor và Jeszenszky István (István Sky).
+- Âm nhạc [Pablo Amllono](https://pabloarellano.org/)., Murtyan Tilor và Jeszenszki István (István Sky).
 
 [Xem kênh hồi phục của Avatar](https://www.youtube.com/watch?v=noiUzKtx8FE)
 

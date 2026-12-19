@@ -11,5 +11,5 @@ lang: cs
 
 ## [srpna 2017](/2017/08/)
 
-- [28. srpna](/2017/08/28/) · [István Sky Jeszenszky, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
+- [28. srpna](/2017/08/28/) · [István Sky Jeszenszki, hudební mnich](/blog/istvan-sky-jeszenszky-music-monk/)
 - [13. srpna](/2017/08/13/) · [Dílna duchovního zpěvu a hry na nástroje](/blog/spiritual-singing-and-instrumental-workshop/)

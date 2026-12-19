@@ -3,7 +3,7 @@ const platforms = require('./content/platforms.json');
 /** @type {import('@docusaurus/types').Config} */
 module.exports = {
   title: 'Istvan Sky',
-  tagline: 'Music, photos and writings from the life of Jeszenszky István.',
+  tagline: 'Music, photos and writings from the life of Jeszenszki István.',
   url: 'https://www.istvansky.com',
   baseUrl: '/',
   i18n: {

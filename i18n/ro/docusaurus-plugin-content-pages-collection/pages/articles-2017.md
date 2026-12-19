@@ -11,5 +11,5 @@ lang: ro
 
 ## [August 2017](/2017/08/)
 
-- [28 august](/2017/08/28/) · [István Sky Jeszenszky, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
+- [28 august](/2017/08/28/) · [István Sky Jeszenszki, călugărul muzician](/blog/istvan-sky-jeszenszky-music-monk/)
 - [13 august](/2017/08/13/) · [Atelier de cânt spiritual și practică instrumentală](/blog/spiritual-singing-and-instrumental-workshop/)

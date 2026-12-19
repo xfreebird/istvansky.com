@@ -14,7 +14,7 @@ contentsLabel: Inhalt
 
 István wuchs bei seinen Großeltern in Halogy auf. Sein Großvater läutete im Morgengrauen die Dorfglocke. Seine Mutter sang, wenn sie fröhlich war, und auch, wenn sie Kummer hatte. Die Großeltern brachten ihm das Zitherspiel bei. Mit einem Instrumentenbauer aus dem Dorf baute er seine eigene Zither. Noch Jahre später erinnerte er sich an den Duft des Kiefernholzes, als der alte Mann einen Pferdekopf hineinschnitzte.
 
-Später spielte er klassische Gitarre und Jazz. 1990 begann er in Neu-Delhi bei Sharan Rani die Sarod zu lernen, ein indisches Saiteninstrument. Fünfzehn Jahre lang beschäftigte er sich mit ihr. Er erzählte, wie er denselben Ton immer wieder spielen und jedes Mal etwas Neues darin hören konnte. [István Sky Jeszenszky, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
+Später spielte er klassische Gitarre und Jazz. 1990 begann er in Neu-Delhi bei Sharan Rani die Sarod zu lernen, ein indisches Saiteninstrument. Fünfzehn Jahre lang beschäftigte er sich mit ihr. Er erzählte, wie er denselben Ton immer wieder spielen und jedes Mal etwas Neues darin hören konnte. [István Sky Jeszenszki, der Musikmönch](/blog/istvan-sky-jeszenszky-music-monk/)
 
 In Ungarn wurde er mit *Világok Hangja* bekannt. Er gab auch Konzerte in Mexiko, Singapur und Indonesien. Manche Melodien kamen ihm auf Reisen. Origo erzählte er, dass ihm *Gate Gate* an einem Frühlingsmorgen in Istanbul eingefallen war. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 

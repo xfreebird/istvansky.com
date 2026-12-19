@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, călugărul muzician
+title: István Sky Jeszenszki, călugărul muzician
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: ro
 
 ## Omul care vindecă prin voce și muzică
 
-Îl găsesc pe István Sky Jeszenszky în grădina casei sale de pe dealul Öreghegy din Szentbékkálla, unde își are locul de retragere. Tocmai sădește o plantă deosebită. Aș pune rămășag că îi cântă în gând. Peste puțin timp îl aud cântând și cu voce tare. Intrăm în casă, le salutăm pe zânele din jurul sobei, apoi ne învârtim pe mandala țesută în covor ca să întâmpinăm spiritele locului. Așa ajungem în sanctuar. De jur împrejur, lângă pereți, stau instrumentele: sarodul, tanpura, țitera, tobele, tabla, darbuka, bolurile tibetane, clopoțeii de rugăciune și un bol chinezesc fermecat. În câteva clipe încep să răsune. După concertul improvizat al lui Pisti mă pregătesc să-i pun întrebări, dar el ne și îndeamnă la drum. Trecem prin Salföld, alt sat frumos din depresiunea Káli, și pornim în pelerinaj către ruinele unei mănăstiri a ordinului paulin. Pe drum pătrundem în lumea fermecată a lui Pisti. Vorbim despre „möndölöcskék”, mielușeii din poveștile cu zâne, și despre măgarul lui, Kálmán. Acesta îl trezea pe la patru sau cinci dimineața și căra apă pe vremea când se construia casa. Mai târziu a fugit într-un sat vecin. Ajungem la ruinele mănăstirii. Deși zidurile se năruie, aici, sub frunzișul verde al copacilor înalți cât cerul, timpul pare să fi stat în loc.
+Îl găsesc pe István Sky Jeszenszki în grădina casei sale de pe dealul Öreghegy din Szentbékkálla, unde își are locul de retragere. Tocmai sădește o plantă deosebită. Aș pune rămășag că îi cântă în gând. Peste puțin timp îl aud cântând și cu voce tare. Intrăm în casă, le salutăm pe zânele din jurul sobei, apoi ne învârtim pe mandala țesută în covor ca să întâmpinăm spiritele locului. Așa ajungem în sanctuar. De jur împrejur, lângă pereți, stau instrumentele: sarodul, tanpura, țitera, tobele, tabla, darbuka, bolurile tibetane, clopoțeii de rugăciune și un bol chinezesc fermecat. În câteva clipe încep să răsune. După concertul improvizat al lui Pisti mă pregătesc să-i pun întrebări, dar el ne și îndeamnă la drum. Trecem prin Salföld, alt sat frumos din depresiunea Káli, și pornim în pelerinaj către ruinele unei mănăstiri a ordinului paulin. Pe drum pătrundem în lumea fermecată a lui Pisti. Vorbim despre „möndölöcskék”, mielușeii din poveștile cu zâne, și despre măgarul lui, Kálmán. Acesta îl trezea pe la patru sau cinci dimineața și căra apă pe vremea când se construia casa. Mai târziu a fugit într-un sat vecin. Ajungem la ruinele mănăstirii. Deși zidurile se năruie, aici, sub frunzișul verde al copacilor înalți cât cerul, timpul pare să fi stat în loc.
 
 <!-- truncate -->
 

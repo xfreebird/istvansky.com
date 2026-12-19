@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, hudobný mních
+title: István Sky Jeszenszki, hudobný mních
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: sk
 
 ## Muž, ktorý sa uzdravuje svojím hlasom a hudbou
 
-V Szentbékkálla Öreghegy vo svojom odľahlom centre som zakročil, keď István Sky Jeszenszky práve sadí špeciálnu rastlinu vo svojej záhrade. Stavím sa, že za to spieva bez zvuku. A neskôr spieva aj hlasno, keď vchádzame do domu, vítame víly okolo pece a otáčajúc sa na mandale koberca vítajúc duchov tohto miesta. To je, ako sa dostaneme do svätyne svätyne, kde hudobné nástroje stoja okolo miestnosti pri stene: sarod, tampoura, zither, bubny, tabla, darbuka, tibetan liečivé misy, modlitebné zvony, čínska magická misa. A za pár minút zapnú. Po tom, čo som počúval Pisti a improvizovaný koncert som sa chystal klásť otázky, keď sme vytýčili pre Istichs odporúčanie. Navštívime ďalšiu krásnu dedinu Salföld v káliskej kotline a potom pôjdeme na púť do ruín Pálos kláštora. Na ceste tam sa ponoríme do magického sveta Pisti as. Hovoríme o Möndölöcskék alebo inými slovami víla ovce a o jeho somár, Kálmán, ktorý ho prebudil ráno na 4 alebo 5 hodín a niesol vodu, keď jeho dom bol postavený. Neskôr somár utiekol do inej susednej dediny. A my prichádzame k ruinám kláštora, ktorý napriek všetkým zrúcaninám stojí nadčasovo pod zelenými lístiami vyvýšených stromov.
+V Szentbékkálla Öreghegy vo svojom odľahlom centre som zakročil, keď István Sky Jeszenszki práve sadí špeciálnu rastlinu vo svojej záhrade. Stavím sa, že za to spieva bez zvuku. A neskôr spieva aj hlasno, keď vchádzame do domu, vítame víly okolo pece a otáčajúc sa na mandale koberca vítajúc duchov tohto miesta. To je, ako sa dostaneme do svätyne svätyne, kde hudobné nástroje stoja okolo miestnosti pri stene: sarod, tampoura, zither, bubny, tabla, darbuka, tibetan liečivé misy, modlitebné zvony, čínska magická misa. A za pár minút zapnú. Po tom, čo som počúval Pisti a improvizovaný koncert som sa chystal klásť otázky, keď sme vytýčili pre Istichs odporúčanie. Navštívime ďalšiu krásnu dedinu Salföld v káliskej kotline a potom pôjdeme na púť do ruín Pálos kláštora. Na ceste tam sa ponoríme do magického sveta Pisti as. Hovoríme o Möndölöcskék alebo inými slovami víla ovce a o jeho somár, Kálmán, ktorý ho prebudil ráno na 4 alebo 5 hodín a niesol vodu, keď jeho dom bol postavený. Neskôr somár utiekol do inej susednej dediny. A my prichádzame k ruinám kláštora, ktorý napriek všetkým zrúcaninám stojí nadčasovo pod zelenými lístiami vyvýšených stromov.
 
 <!-- truncate -->
 

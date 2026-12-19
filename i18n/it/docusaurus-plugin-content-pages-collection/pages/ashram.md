@@ -13,7 +13,7 @@ A Szentbékkálla, in Ungheria, István apriva il suo giardino a chi desiderava 
 
 17 settembre 2017. István racconta come si mette in ascolto della natura, in silenzio. Un film accompagna le sue riflessioni sui suoni che hanno dato vita a *The Song of the Butterfly*.
 
-## [István Sky Jeszenszky, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, monaco musicista](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 agosto 2017. L’intervista comincia mentre István è intento a piantare nel suo giardino a Szentbékkálla Öreghegy. La conversazione si sposta poi sui suoi maestri, sui suoi strumenti e sulla voce umana.
 

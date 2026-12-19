@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, người tu sĩ của âm nhạc
+title: István Sky Jeszenszki, người tu sĩ của âm nhạc
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: vi
 
 ## ♪ Người đàn ông chữa lành bằng giọng nói và âm nhạc ♪
 
-Tại thành phố Szentékklellla, nơi hẻo lánh của ông, tôi bước vào khi István Sky Jeszenszky đang trồng một loại cây đặc biệt trong vườn của ông. Tôi cá là anh ta đang hát mà không có âm thanh. Và sau đó ông hát lớn tiếng quá khi chúng tôi đang vào nhà chúng tôi chào đón các tiên vòng quanh lò sưởi và quay trở lại trên mendala của tấm thảm chào đón các linh hồn của nơi này. Đó là cách chúng ta vào nơi thánh, nơi mà nhạc cụ đứng xung quanh phòng bên tường: sarod, tampoura, tapher, trống, tabla, darbuka, chén chữa bệnh Tibetan, chuông cầu nguyện, chén ma thuật Trung Quốc. Và trong vài phút chúng kêu lên. Sau khi nghe vở hòa nhạc ngẫu hứng của Pisti, tôi định đặt câu hỏi khi chúng tôi bắt đầu đề nghị với Isti. Chúng tôi đến thăm một ngôi làng xinh đẹp khác ở thung lũng Káli và rồi chúng tôi đi hành hương đến tàn tích của tu viện Pálos. Trên đường đến đó, chúng ta chìm đắm trong thế giới ma thuật của Pisti. Chúng ta đang nói đến những từ khác của con chiên tiên và con lừa của ông là Kálmán, người đánh thức ông lúc 4 hay 5 giờ sáng và mang theo nước khi nhà ông được xây cất. Sau đó con lừa bỏ chạy đến làng khác. Và chúng tôi đến tàn tích của tu viện mặc dù tất cả các phá hoại đứng một cách bất ngờ dưới những cây xanh lá cao.
+Tại thành phố Szentékklellla, nơi hẻo lánh của ông, tôi bước vào khi István Sky Jeszenszki đang trồng một loại cây đặc biệt trong vườn của ông. Tôi cá là anh ta đang hát mà không có âm thanh. Và sau đó ông hát lớn tiếng quá khi chúng tôi đang vào nhà chúng tôi chào đón các tiên vòng quanh lò sưởi và quay trở lại trên mendala của tấm thảm chào đón các linh hồn của nơi này. Đó là cách chúng ta vào nơi thánh, nơi mà nhạc cụ đứng xung quanh phòng bên tường: sarod, tampoura, tapher, trống, tabla, darbuka, chén chữa bệnh Tibetan, chuông cầu nguyện, chén ma thuật Trung Quốc. Và trong vài phút chúng kêu lên. Sau khi nghe vở hòa nhạc ngẫu hứng của Pisti, tôi định đặt câu hỏi khi chúng tôi bắt đầu đề nghị với Isti. Chúng tôi đến thăm một ngôi làng xinh đẹp khác ở thung lũng Káli và rồi chúng tôi đi hành hương đến tàn tích của tu viện Pálos. Trên đường đến đó, chúng ta chìm đắm trong thế giới ma thuật của Pisti. Chúng ta đang nói đến những từ khác của con chiên tiên và con lừa của ông là Kálmán, người đánh thức ông lúc 4 hay 5 giờ sáng và mang theo nước khi nhà ông được xây cất. Sau đó con lừa bỏ chạy đến làng khác. Và chúng tôi đến tàn tích của tu viện mặc dù tất cả các phá hoại đứng một cách bất ngờ dưới những cây xanh lá cao.
 
 <!-- truncate -->
 

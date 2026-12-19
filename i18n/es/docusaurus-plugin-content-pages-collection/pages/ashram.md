@@ -13,7 +13,7 @@ En Szentbékkálla, Hungría, István recibía a sus visitantes en el jardín pa
 
 17 de septiembre de 2017. István cuenta qué escucha cuando guarda silencio en la naturaleza. Una película acompaña sus reflexiones sobre los sonidos que dieron origen a *The Song of the Butterfly*.
 
-## [István Sky Jeszenszky, el monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, el monje músico](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 de agosto de 2017. La entrevista comienza en el jardín de István, en Öreghegy, Szentbékkálla, mientras se ocupa de sus plantas. La conversación gira en torno a sus maestros, sus instrumentos y la voz humana.
 

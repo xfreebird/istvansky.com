@@ -17,7 +17,7 @@ lang: ro
 
 [Urmărește filmul retragerii pe YouTube](https://youtu.be/HT4iroLrkyI)
 
-![Afișul concertului de sâmbătă cu István Jeszenszky și Dariush Rasouli](pathname:///wp-content/uploads/2022/07/Saturday-Concert-HUN-1-scaled.jpg)
+![Afișul concertului de sâmbătă cu István Jeszenszki și Dariush Rasouli](pathname:///wp-content/uploads/2022/07/Saturday-Concert-HUN-1-scaled.jpg)
 
 ## Despre retragere
 
@@ -72,7 +72,7 @@ Sesiunile se completau de la o zi la alta. Intensitatea și temele lor puteau fi
 - 14:00–15:30 · Meditație în mișcare cu exerciții de concentrare
 - 16:00–17:00 · Atelier de cânt și muzică instrumentală. Ritmul inimii în șapte timpi, tobe din tradiția táltos, cântece táltos și cântece de transă.
 - 17:00–19:00 · Cină
-- 20:00 · Seară dedicată mesajelor strămoșilor prin muzica lui István Jeszenszky
+- 20:00 · Seară dedicată mesajelor strămoșilor prin muzica lui István Jeszenszki
 
 ### Vineri, 15 iulie
 
@@ -98,7 +98,7 @@ Sesiunile se completau de la o zi la alta. Intensitatea și temele lor puteau fi
 - 14:00–15:30 · Meditație în mișcare și respirație prin chakre
 - 16:00–17:00 · Atelier de cânt și muzică instrumentală. Ritmul inimii în șapte timpi, tobe din tradiția táltos, cântece táltos și cântece de transă.
 - 17:00–19:00 · Cină
-- 20:00 · Seară sufită și lansare de album cu István Jeszenszky și Dariush Rasouli
+- 20:00 · Seară sufită și lansare de album cu István Jeszenszki și Dariush Rasouli
 
 ### Duminică, 17 iulie
 
@@ -155,11 +155,11 @@ Coordonate GPS: 46.9139343308 N, 17.3216414452 E
 
 ## Despre îndrumători
 
-### István Sky Jeszenszky
+### István Sky Jeszenszki
 
 [Despre István Sky](/about/)
 
-Muzicianul și compozitorul maghiar István Sky (Jeszenszky István) povestea că dragostea lui pentru muzică s-a născut în copilărie. Familia, în special mama sa, și natura din jur l-au inspirat. De tânăr a plecat în India să studieze cu artiști și profesori indieni și tibetani. În 1990 a devenit, la New Delhi, discipolul interpretei de sarod Sharan Rani. Timp de cincisprezece ani a studiat sub îndrumarea ei vocea, tobele tabla și sarodul, precum și filosofia și modul de viață din Orient. A fost invitat ca artist și profesor la concerte, ateliere și festivaluri internaționale, printre care World Music Festival din New Delhi. Turneele l-au purtat din Singapore până în Mexic. În India, Elveția, Austria și Ungaria a cântat cu sălile pline.
+Muzicianul și compozitorul maghiar István Sky (Jeszenszki István) povestea că dragostea lui pentru muzică s-a născut în copilărie. Familia, în special mama sa, și natura din jur l-au inspirat. De tânăr a plecat în India să studieze cu artiști și profesori indieni și tibetani. În 1990 a devenit, la New Delhi, discipolul interpretei de sarod Sharan Rani. Timp de cincisprezece ani a studiat sub îndrumarea ei vocea, tobele tabla și sarodul, precum și filosofia și modul de viață din Orient. A fost invitat ca artist și profesor la concerte, ateliere și festivaluri internaționale, printre care World Music Festival din New Delhi. Turneele l-au purtat din Singapore până în Mexic. În India, Elveția, Austria și Ungaria a cântat cu sălile pline.
 
 ## Despre muzica lui
 

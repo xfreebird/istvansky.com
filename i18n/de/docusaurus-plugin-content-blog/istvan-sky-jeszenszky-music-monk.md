@@ -1,5 +1,5 @@
 ---
-title: István Sky Jeszenszky, der Musikmönch
+title: István Sky Jeszenszki, der Musikmönch
 slug: /istvan-sky-jeszenszky-music-monk/
 date: 2017-08-28
 kind: article
@@ -11,7 +11,7 @@ lang: de
 
 ## Der Mann, der mit seiner Stimme und Musik heilt
 
-Bei Szentbékkálla Öreghegy in seinem abgelegenen Zentrum trete ich ein, als István Sky Jeszenszky gerade eine spezielle Pflanze in seinem Garten pflanzt. Ich wette, er singt dafür ohne Klänge. Und später singt er auch laut, als wir das Haus betreten, begrüßen wir die Feen rund um den Ofen und drehen uns auf dem Mandala des Teppichs um, um die Geister des Ortes willkommen zu heißen. So kommen wir in das heilige Heiligtum, wo Musikinstrumente um den Raum an der Wand stehen: Sarod, Tampoura, Zither, Trommeln, Tabla, Darbuka, tibetische Heilungsschalen, Gebetsglocken, chinesische Zauberschale. Und in ein paar Minuten klingen sie an. Nachdem ich Pistis improvisiertes Konzert gehört hatte, wollte ich Fragen stellen, als wir uns auf den Weg zu Istis Empfehlung machten. Wir besuchen ein weiteres schönes Dorf Salföld im Káli-Becken und pilgern dann zu den Ruinen des Klosters Pálos. Auf dem Weg dorthin tauchen wir ein in Pistis magische Welt. Wir sprechen von dem „möndölöcskék oder mit anderen Worten von den Feenschafen und von seinem Esel Kálmán, der ihn morgens um 4 oder 5 Uhr aufweckte und Wasser trug, als sein Haus gebaut wurde. Später flüchtete der Esel in ein anderes Nachbardorf. Und wir kommen zu den Ruinen des Klosters, die trotz aller Ruinen zeitlos unter den grünen geplünderten himmelhohen Bäumen stehen.
+Bei Szentbékkálla Öreghegy in seinem abgelegenen Zentrum trete ich ein, als István Sky Jeszenszki gerade eine spezielle Pflanze in seinem Garten pflanzt. Ich wette, er singt dafür ohne Klänge. Und später singt er auch laut, als wir das Haus betreten, begrüßen wir die Feen rund um den Ofen und drehen uns auf dem Mandala des Teppichs um, um die Geister des Ortes willkommen zu heißen. So kommen wir in das heilige Heiligtum, wo Musikinstrumente um den Raum an der Wand stehen: Sarod, Tampoura, Zither, Trommeln, Tabla, Darbuka, tibetische Heilungsschalen, Gebetsglocken, chinesische Zauberschale. Und in ein paar Minuten klingen sie an. Nachdem ich Pistis improvisiertes Konzert gehört hatte, wollte ich Fragen stellen, als wir uns auf den Weg zu Istis Empfehlung machten. Wir besuchen ein weiteres schönes Dorf Salföld im Káli-Becken und pilgern dann zu den Ruinen des Klosters Pálos. Auf dem Weg dorthin tauchen wir ein in Pistis magische Welt. Wir sprechen von dem „möndölöcskék oder mit anderen Worten von den Feenschafen und von seinem Esel Kálmán, der ihn morgens um 4 oder 5 Uhr aufweckte und Wasser trug, als sein Haus gebaut wurde. Später flüchtete der Esel in ein anderes Nachbardorf. Und wir kommen zu den Ruinen des Klosters, die trotz aller Ruinen zeitlos unter den grünen geplünderten himmelhohen Bäumen stehen.
 
 <!-- truncate -->
 

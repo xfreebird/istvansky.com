@@ -13,7 +13,7 @@ lang: fr
 
 17 septembre 2017. István raconte comment il prête l’oreille à la nature, en silence. Un film accompagne ses réflexions sur les sons qui ont donné naissance à *The Song of the Butterfly*.
 
-## [István Sky Jeszenszky, moine musicien](/blog/istvan-sky-jeszenszky-music-monk/)
+## [István Sky Jeszenszki, moine musicien](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 août 2017. L’entretien commence alors qu’István fait des plantations dans son jardin de Szentbékkálla Öreghegy. Il y est bientôt question de ses maîtres, de ses instruments et de la voix humaine.
 

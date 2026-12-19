@@ -13,7 +13,7 @@ Tại thành phố Szentbékálla, Hung - ga - ri, István chào đón khách đ
 
 17 tháng 9 năm 2017. István mô tả việc lắng nghe trong tự nhiên. Một bộ phim đi kèm những hình ảnh phản chiếu của ông về những âm thanh trở thành *Bài ca của con bướm*.
 
-## [Istvnán Sky Jeszenszky, nhà sư âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
+## [Istvnán Sky Jeszenszki, nhà sư âm nhạc](/blog/istvan-sky-jeszenszky-music-monk/)
 
 28 tháng 8 năm 2017. Một cuộc phỏng vấn bắt đầu tại khu vườn ở Szentéklellla  vội vàng, nơi István đang trồng trọt. Cuộc trò chuyện chuyển sang thầy cô, nhạc cụ và giọng nói con người.
 
