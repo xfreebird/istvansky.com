@@ -41,9 +41,14 @@ if [[ "$mode" = --first-cutover ]]; then
 fi
 remote activate "$release" "$previous"
 for attempt in 1 2 3; do
-  if python3 "$here/check.py" "$release"; then exit 0; fi
+  if python3 "$here/check.py" "$release"; then
+    # The host keeps cached pages across releases. Until they are cleared, browsers go on receiving the previous one.
+    python3 "$here/refresh.py" "$build"
+    exit 0
+  fi
   if [[ "$attempt" != 3 ]]; then sleep 10; fi
 done
 remote activate "$previous" "$release"
+python3 "$here/refresh.py" || echo "The host cache could not be cleared after restoring the previous revision." >&2
 echo "Public verification failed. Restored the previous revision." >&2
 exit 1
