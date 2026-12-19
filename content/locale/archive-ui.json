@@ -35,6 +35,9 @@
     "originalSource": "Original source",
     "summary": "Summary",
     "summariesIntro": "Read a short summary here, then follow the source link for the full article or broadcast.",
+    "memories": "Memories from friends and listeners",
+    "memoriesOrder": "The most recent memories come first.",
+    "allMemories": "All memories",
     "birthName": "Birth name",
     "blog": "Blog"
   },
@@ -74,6 +77,9 @@
     "originalSource": "Eredeti forrás",
     "summary": "Összefoglaló",
     "summariesIntro": "Itt rövid összefoglalók olvashatók. A teljes cikk vagy rádióadás a forráshivatkozáson érhető el.",
+    "memories": "Barátok és hallgatók emlékei",
+    "memoriesOrder": "A legfrissebb emlékek állnak elöl.",
+    "allMemories": "Az összes emlék",
     "birthName": "Születési név",
     "blog": "Blog"
   },
@@ -113,6 +119,9 @@
     "originalSource": "Fonte originale",
     "summary": "Sintesi",
     "summariesIntro": "Qui trovi una breve sintesi. Il collegamento alla fonte porta all’articolo o alla trasmissione integrale.",
+    "memories": "Ricordi di amici e ascoltatori",
+    "memoriesOrder": "I ricordi più recenti vengono per primi.",
+    "allMemories": "Tutti i ricordi",
     "birthName": "Nome di nascita",
     "blog": "Blog"
   },
@@ -152,6 +161,9 @@
     "originalSource": "Fuente original",
     "summary": "Resumen",
     "summariesIntro": "Lee aquí un breve resumen. El enlace a la fuente te lleva al artículo o al programa de radio completo.",
+    "memories": "Recuerdos de amigos y oyentes",
+    "memoriesOrder": "Los recuerdos más recientes aparecen primero.",
+    "allMemories": "Todos los recuerdos",
     "birthName": "Nombre de nacimiento",
     "blog": "Blog"
   },
@@ -191,6 +203,9 @@
     "originalSource": "Originalquelle",
     "summary": "Zusammenfassung",
     "summariesIntro": "Hier finden Sie kurze Zusammenfassungen. Über den Quellenlink gelangen Sie zum vollständigen Artikel oder zur Radiosendung.",
+    "memories": "Erinnerungen von Freunden und Zuhörern",
+    "memoriesOrder": "Die jüngsten Erinnerungen stehen zuerst.",
+    "allMemories": "Alle Erinnerungen",
     "birthName": "Geburtsname",
     "blog": "Blog"
   },
@@ -230,6 +245,9 @@
     "originalSource": "Source originale",
     "summary": "Résumé",
     "summariesIntro": "Lisez ici un court résumé. Le lien vers la source permet de lire l’article ou d’écouter l’émission en entier.",
+    "memories": "Souvenirs d’amis et d’auditeurs",
+    "memoriesOrder": "Les souvenirs les plus récents viennent en premier.",
+    "allMemories": "Tous les souvenirs",
     "birthName": "Nom de naissance",
     "blog": "Blog"
   },
@@ -269,6 +287,9 @@
     "originalSource": "Sursa originală",
     "summary": "Rezumat",
     "summariesIntro": "Aici poți citi câte un rezumat. Linkul către sursă te duce la articolul sau la emisiunea integrală.",
+    "memories": "Amintiri ale prietenilor și ascultătorilor",
+    "memoriesOrder": "Cele mai recente amintiri apar primele.",
+    "allMemories": "Toate amintirile",
     "birthName": "Nume la naștere",
     "blog": "Blog"
   },
@@ -308,6 +329,9 @@
     "originalSource": "Původní zdroj",
     "summary": "Shrnutí",
     "summariesIntro": "Zde si můžete přečíst krátké shrnutí. Odkaz na zdroj vede k celému článku nebo rozhlasovému pořadu.",
+    "memories": "Vzpomínky přátel a posluchačů",
+    "memoriesOrder": "Nejnovější vzpomínky jsou uvedeny jako první.",
+    "allMemories": "Všechny vzpomínky",
     "birthName": "Rodné jméno",
     "blog": "Blog"
   },
@@ -347,6 +371,9 @@
     "originalSource": "Первоисточник",
     "summary": "Краткое изложение",
     "summariesIntro": "Здесь можно прочитать краткое изложение. По ссылке на источник доступна полная статья или запись передачи.",
+    "memories": "Воспоминания друзей и слушателей",
+    "memoriesOrder": "Сначала идут самые недавние воспоминания.",
+    "allMemories": "Все воспоминания",
     "birthName": "Имя при рождении",
     "blog": "Блог"
   },
@@ -386,6 +413,9 @@
     "originalSource": "Pôvodný zdroj",
     "summary": "Zhrnutie",
     "summariesIntro": "Tu si môžete prečítať krátke zhrnutie. Odkaz na zdroj vedie k celému článku alebo rozhlasovej relácii.",
+    "memories": "Spomienky priateľov a poslucháčov",
+    "memoriesOrder": "Najnovšie spomienky sú uvedené ako prvé.",
+    "allMemories": "Všetky spomienky",
     "birthName": "Rodné meno",
     "blog": "Blog"
   },
@@ -425,6 +455,9 @@
     "originalSource": "منبع اصلی",
     "summary": "خلاصه",
     "summariesIntro": "اینجا می‌توانید خلاصه‌ای کوتاه بخوانید. پیوند منبع شما را به متن کامل مقاله یا ضبط برنامهٔ رادیویی می‌برد.",
+    "memories": "خاطرات دوستان و شنوندگان",
+    "memoriesOrder": "تازه‌ترین خاطره‌ها در آغاز آمده‌اند.",
+    "allMemories": "همهٔ خاطرات",
     "birthName": "نام هنگام تولد",
     "blog": "وبلاگ"
   },
@@ -464,6 +497,9 @@
     "originalSource": "المصدر الأصلي",
     "summary": "ملخّص",
     "summariesIntro": "اقرأ هنا ملخّصاً قصيراً، ثم اتبع رابط المصدر لقراءة المقال كاملاً أو الاستماع إلى الحلقة الإذاعية.",
+    "memories": "ذكريات الأصدقاء والمستمعين",
+    "memoriesOrder": "أحدث الذكريات تأتي أولاً.",
+    "allMemories": "كل الذكريات",
     "birthName": "الاسم عند الولادة",
     "blog": "المدونة"
   },
@@ -503,6 +539,9 @@
     "originalSource": "Nguồn gốc",
     "summary": "Tóm tắt",
     "summariesIntro": "Bạn có thể đọc bản tóm tắt tại đây. Đường dẫn đến nguồn gốc sẽ đưa bạn đến toàn văn bài viết hoặc bản thu chương trình phát thanh.",
+    "memories": "Kỷ niệm của bạn bè và người nghe",
+    "memoriesOrder": "Những kỷ niệm gần đây nhất được xếp trước.",
+    "allMemories": "Tất cả kỷ niệm",
     "birthName": "Tên khai sinh",
     "blog": "Blog"
   },
@@ -542,6 +581,9 @@
     "originalSource": "मूल स्रोत",
     "summary": "सारांश",
     "summariesIntro": "यहाँ संक्षिप्त सारांश पढ़ें। पूरा लेख पढ़ने या रेडियो कार्यक्रम सुनने के लिए मूल स्रोत का लिंक खोलें।",
+    "memories": "मित्रों और श्रोताओं की यादें",
+    "memoriesOrder": "सबसे हाल की यादें सबसे पहले हैं।",
+    "allMemories": "सभी यादें",
     "birthName": "जन्म का नाम",
     "blog": "ब्लॉग"
   }

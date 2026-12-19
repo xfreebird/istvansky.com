@@ -17,6 +17,8 @@ He went on to play classical guitar and jazz. In 1990 he began studying the saro
 
 Back in Hungary, listeners came to know him through *Világok Hangja*. He also played in Mexico, Singapore and Indonesia. Songs sometimes came to him on the road. He told Origo that the melody of *Gate Gate* came to him one spring morning in Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 
+He lived in Mexico for seven years and learned from Tibetan teachers as well. Besides the zither and the sarod he played guitar, drums, the tanpura and a Chinese water bowl. His concerts took him as far as Iran, and students came from abroad to play and go on retreat with him. [A sunny afternoon at István’s home](/blog/utazohm/)
+
 <figure class="life-photograph">
   <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István sits cross-legged beside a string instrument, holding a small light." />
   <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
@@ -30,11 +32,17 @@ At his home near Lake Balaton, students would come up the hill to play. István 
 
 Filmmaker Szilárd Horváth spent a few days there in May 2012. His camera caught István trying to coax an ant off his hand and onto a peony. Later, guitar in hand, István sat singing in the open doorway. [The Man Who Heals with Music](/blog/the-man-who-heals-with-music/)
 
+The house had a name, Napfényszentély. Geese once grazed there and guarded it like watchdogs, but István travelled so often that he gave them away. The cats stayed, and a wild boar would come out of the woods with her young. Down the hill, the heart painted on the wall of the Öreghegy well is his work. [A sunny afternoon at István’s home](/blog/utazohm/)
+
+One Sunday in September 2017 a yoga teacher named Viki came up the hill with two friends. István taught her to drum in time with her own heartbeat. When she said she could not sing, he answered that everyone can. He liked to say there are five elements: fire, water, air, earth and love. [A sunny afternoon at István’s home](/blog/utazohm/)
+
 <span id="about-his-music"></span>
 
 ## The Song of the Butterfly {#music}
 
 In 2014 István invited musicians from the Everness Festival back to his home. He, Estas Tonne, Pablo Arellano and Indrė Kuliešiūtė began to improvise. Arellano recorded them and Geri Dagys filmed them. The piece they played became *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
+
+He had played at Everness that summer, by Lake Balaton. One listener wept through the whole performance. Years later the same man noticed in the film that István let the flowers around his house grow uncut. [A listener’s farewell from Vérteskozma](/blog/verteskozma/)
 
 <span id="in-his-own-words"></span>
 
@@ -42,10 +50,6 @@ Two years later István played with Eszter Tóth and Arellano again. When Csilla
 
 ## How his friends remember him {#portraits-and-remembrance}
 
-Natasa Nábozny first heard István at a packed concert at a Pránanadi camp. Later he invited her to his home. In her remembrance she traced their friendship back to that visit and recalled the range of instruments he played, from flute to handpan. [Natasa Nábozny remembers István](/blog/naturportal/)
-
 István died on 13 July 2024. In Greiz, Germany, friends named a small square Istvanplatz after him. He had seen an early design for its monument. For the memorial well they chose five pieces of basalt from the woods near his house and yurt in Hungary. [Istvanplatz, a memorial in Greiz](/blog/greiz/)
 
 <span id="further-reading"></span>
-
-[Blog · Interviews and remembrances](/blog/)

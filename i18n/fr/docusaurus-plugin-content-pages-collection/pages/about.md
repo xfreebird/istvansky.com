@@ -18,6 +18,8 @@ Il s’est ensuite mis à la guitare classique et au jazz. En 1990, à New Delhi
 
 En Hongrie, le public l’a découvert avec *Világok Hangja*. Il a aussi joué au Mexique, à Singapour et en Indonésie. Parfois, une mélodie lui venait en voyage. Il a raconté à Origo que celle de *Gate Gate* lui était venue un matin de printemps à Istanbul. [Origo](https://www.origo.hu/kultura/2014/11/az-enekles-magiaja-jeszenyszky-istvan-interju)
 
+Il a vécu sept ans au Mexique et s’est aussi formé auprès de maîtres tibétains. Outre la cithare et le sarod, il jouait de la guitare, des tambours, du tanpura et d’un bol d’eau chinois. Ses concerts l’ont mené jusqu’en Iran, et des élèves venaient de l’étranger pour jouer et faire retraite avec lui. [Un après-midi ensoleillé chez István](/blog/utazohm/)
+
 <figure class="life-photograph">
   <img src="/images/life/seated-with-instruments.jpg" width="720" height="720" loading="lazy" alt="István est assis en tailleur près d’un instrument à cordes, une petite lumière dans la main." />
   <figcaption><a href="https://www.facebook.com/istvan.sky.3">István Jeszenszki · Facebook</a></figcaption>
@@ -31,11 +33,17 @@ Ses élèves montaient jouer chez lui, sur une colline près du lac Balaton. On 
 
 En mai 2012, le cinéaste Szilárd Horváth y a passé quelques jours. Dans son film, István essaie de faire passer une fourmi de sa main sur une pivoine. Plus tard, on le retrouve assis dans l’embrasure de la porte, chantant avec sa guitare. [L’homme qui soigne par la musique](/blog/the-man-who-heals-with-music/)
 
+La maison portait un nom, Napfényszentély. Autrefois, des oies y paissaient et la gardaient comme des chiens de garde, mais István voyageait si souvent qu’il a fini par les donner. Les chats sont restés, et une laie sortait régulièrement du bois avec ses petits. Plus bas sur la colline, le cœur peint sur le mur du puits d’Öreghegy est de sa main. [Un après-midi ensoleillé chez István](/blog/utazohm/)
+
+Un dimanche de septembre 2017, une professeure de yoga prénommée Viki est montée sur la colline avec deux amis. István lui a appris à jouer du tambour au rythme de son propre cœur. Quand elle a dit qu’elle ne savait pas chanter, il a répondu que tout le monde le peut. Il aimait dire qu’il existe cinq éléments, le feu, l’eau, l’air, la terre et l’amour. [Un après-midi ensoleillé chez István](/blog/utazohm/)
+
 <span id="sa-musique"></span>
 
 ## Le chant du papillon {#music}
 
 En 2014, István a invité chez lui des musiciens du festival Everness. Avec Estas Tonne, Pablo Arellano et Indrė Kuliešiūtė, il s’est mis à improviser. Arellano a enregistré la musique et Geri Dagys a filmé la scène. C’est ainsi qu’est né *The Song of the Butterfly*. [ETMusic](https://www.estastonne.com/release/the-song-of-the-butterfly/)
+
+Cet été-là, il avait joué au festival Everness, près du lac Balaton. Un auditeur a pleuré pendant tout le concert. Des années plus tard, le même homme a remarqué dans le film qu’István laissait pousser les fleurs autour de sa maison sans les couper. [L’adieu d’un auditeur de Vérteskozma](/blog/verteskozma/)
 
 <span id="in-his-own-words"></span>
 
@@ -43,10 +51,6 @@ Deux ans plus tard, il a joué avec Eszter Tóth et Arellano. Au micro de Csilla
 
 ## Dans le souvenir de ses amis {#portraits-and-remembrance}
 
-Natasa Nábozny l’a entendu pour la première fois lors d’un concert à guichets fermés dans un camp Pránanadi. István l’a ensuite invitée chez lui. C’est là, écrivait-elle, que leur amitié a commencé. Parmi ses instruments, elle se souvenait de la flûte et du handpan. [Natasa Nábozny se souvient d’István](/blog/naturportal/)
-
 István est mort le 13 juillet 2024. À Greiz, en Allemagne, ses amis ont donné son nom à une petite place, l’Istvanplatz. Il avait vu une première esquisse du monument. Pour le puits commémoratif, ils ont choisi cinq pierres de basalte dans les bois près de sa maison et de sa yourte en Hongrie. [Istvanplatz, un lieu de mémoire à Greiz](/blog/greiz/)
 
 <span id="further-reading"></span>
-
-[Blog · Entretiens et hommages](/blog/)

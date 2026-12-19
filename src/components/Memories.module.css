@@ -1,0 +1,49 @@
+.memories {
+  margin-top: clamp(2.25rem, 5vw, 3.5rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid #c6cbc0;
+}
+.memories .heading {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.3vw, 1.65rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.memories .order {
+  margin: .3rem 0 0;
+  font-size: .95rem;
+  font-style: italic;
+  color: #526167;
+}
+.memories .list {
+  list-style: none;
+  margin: 1.35rem 0 0;
+  padding: 0;
+}
+.memories .memory {
+  margin: 0 0 1.6rem;
+  padding-inline-start: 1.2rem;
+  border-inline-start: 3px solid #ad895a;
+}
+.memories .title {
+  display: inline-block;
+  font-size: 1.1em;
+  font-weight: 650;
+  line-height: 1.35;
+  text-underline-offset: .2em;
+}
+.memories .excerpt {margin: .35rem 0 .3rem;}
+.memories .publication {
+  display: block;
+  font-size: .88rem;
+  line-height: 1.5;
+  color: #526167;
+}
+.memories .all {
+  margin: 0;
+  font-weight: 650;
+}
+.memories .all a {text-underline-offset: .2em;}
+@media print {
+  .memories .memory {break-inside: avoid;}
+}

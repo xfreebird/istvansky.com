@@ -19,9 +19,28 @@
     "id": "naturportal",
     "publisher": "Naturportal",
     "year": 2024,
+    "published": "2024-07-27",
     "language": "hu",
     "url": "https://naturportal.hu/erdekessegek/in-memoriam-jeszenszky-istvan/",
     "title": "In Memoriam Jeszenszky István"
+  },
+  {
+    "id": "verteskozma",
+    "publisher": "VerteskozMa",
+    "year": 2024,
+    "published": "2024-08-08",
+    "language": "hu",
+    "url": "https://verteskozma.hu/in-memoriam-istvan-sky/",
+    "title": "In memoriam István Sky"
+  },
+  {
+    "id": "utazohm",
+    "publisher": "UtazOhm",
+    "year": 2017,
+    "published": "2017-09-16",
+    "language": "hu",
+    "url": "https://utazohm.blog.hu/2017/09/16/el-csendes-ultunk_-egy_napfenyes_delutan_jeszenszky_istvan_istvan_sky_otthonaban",
+    "title": "El-Csendes-Ültünk… – Egy napfényes délután István Sky otthonában"
   },
   {
     "id": "greiz",

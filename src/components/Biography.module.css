@@ -121,3 +121,4 @@
 .chapters :global(.life-photograph) {max-width: 21rem; margin-block: 1.8rem 2.4rem;}
 .chapters :global(.life-photograph) img {display: block; width: 100%; height: auto;}
 .chapters figcaption {margin-top: .4rem; font-size: .88rem; color: #526167;}
+.chapters .furtherReading {margin-top: 1.75rem;}

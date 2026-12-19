@@ -1,6 +1,8 @@
 import React, {useEffect, useRef, useState} from 'react';
 import archiveText from '@site/content/locale/archive-ui.json';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import Link from '@docusaurus/Link';
+import Memories from './Memories';
 import reader from './Reader.module.css';
 import styles from './Biography.module.css';
 
@@ -43,13 +45,14 @@ function ChapterNavigation({toc, label}) {
 
 export default function Biography({title, description, coverAlt, contentsLabel, toc, children}) {
   const {i18n: {currentLocale}} = useDocusaurusContext();
+  const copy = archiveText[currentLocale];
   const date = new Intl.DateTimeFormat(currentLocale, {dateStyle: 'long', timeZone: 'UTC', calendar: 'gregory'});
   return <main className={styles.book}>
     <header className={styles.cover}>
       <div>
         <h1>{title}</h1>
         <p className={styles.dates}>
-          {archiveText[currentLocale].birthName} · <bdi lang="hu" dir="ltr">Jeszenszki István</bdi><br />
+          {copy.birthName} · <bdi lang="hu" dir="ltr">Jeszenszki István</bdi><br />
           <time dateTime="1962-11-10">{date.format(new Date('1962-11-10'))}</time>
           {' – '}
           <time dateTime="2024-07-13">{date.format(new Date('2024-07-13'))}</time>
@@ -63,7 +66,11 @@ export default function Biography({title, description, coverAlt, contentsLabel, 
     </header>
     <div className={styles.readingLayout}>
       <ChapterNavigation toc={toc} label={contentsLabel} />
-      <article className={reader.prose + ' ' + styles.chapters}>{children}</article>
+      <article className={reader.prose + ' ' + styles.chapters}>
+        {children}
+        <Memories heading="h3" />
+        <p className={styles.furtherReading}><Link to="/blog/">{copy.blog} · {copy.press}</Link></p>
+      </article>
     </div>
   </main>;
 }

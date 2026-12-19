@@ -12,6 +12,7 @@ import press from '@site/content/press.json';
 import platforms from '@site/content/platforms.json';
 import photographs from '@site/content/gallery.json';
 import Biography from './Biography';
+import Memories from './Memories';
 import Gallery, {photoAnchor} from './Gallery';
 import Film, {videoId} from './Film';
 import PlatformLink from './PlatformLink';
@@ -147,6 +148,7 @@ export default function ArchivePage({content: Content}) {
               <strong>{copy.originalSource}</strong> · {source.publisher}{source.year && ' · ' + source.year} · {languageName}
               <p><a lang={linkedLanguage} hrefLang={linkedLanguage} href={edition?.url ?? source.url}>{edition?.title ?? source.title}</a></p>
             </footer>}
+            {frontMatter.collection === 'memories' && <Memories after={'/blog' + frontMatter.slug} limit={2} />}
           </div>
           {isGallery && <Gallery />}
           {frontMatter.kind === 'article' && <ArticleSharing permalink={permalink} title={title} heading={copy.sharing} />}

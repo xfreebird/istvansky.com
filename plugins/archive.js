@@ -6,6 +6,11 @@ const press = require('../content/press.json');
 const archiveText = require('../content/locale/archive-ui.json');
 const blogRedirects = require('../content/blog-redirects.json');
 
+function plainText(markdown) {
+  return markdown.replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1').replace(/\s*\{#[^}]+\}/g, '')
+    .replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
+}
+
 async function readEntries(sections, locale) {
   const entries = [];
   for (const {section, directory, translation} of sections) {
@@ -24,10 +29,15 @@ async function readEntries(sections, locale) {
       }
       if (!data.slug || !data.title) throw new Error('Missing slug or title in ' + file);
       if (data.kind === 'index' || data.slug.startsWith('/category/') || /^\/2017\/(?:\d+\/)*$/.test(data.slug)) continue;
-      const text = [data.description, content].filter(Boolean).join(' ').replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')
-        .replace(/\s*\{#[^}]+\}/g, '').replace(/<[^>]+>/g, ' ').replace(/[#*_>|]/g, '').replace(/\s+/g, ' ').trim();
+      const text = plainText([data.description, content].filter(Boolean).join(' '));
       const slug = section === 'blog' ? '/blog' + data.slug : data.slug;
-      entries.push({title: data.title, slug, kind: data.kind, source: data.source, text});
+      const entry = {title: data.title, slug, kind: data.kind, source: data.source, text};
+      if (data.collection === 'memories') {
+        if (!data.source) throw new Error('Missing source for the memory in ' + file);
+        // The opening paragraph, up to the truncate marker, introduces the memory wherever it is listed.
+        entry.excerpt = plainText(content.split('<!-- truncate -->')[0]);
+      }
+      entries.push(entry);
     }
   }
   return entries.sort((a, b) => a.title.localeCompare(b.title, locale));
@@ -60,12 +70,20 @@ module.exports = function archivePlugin({siteDir, localizationDir, baseUrl, i18n
       return readEntries(sections, i18n.currentLocale);
     },
     async contentLoaded({content, actions}) {
-      const sources = press.map(({id, publisher, year}) => {
-        const story = content.find(entry => entry.source === id);
-        if (!story) throw new Error('Missing biographical article: ' + id);
+      const memories = [];
+      const sources = press.map(({id, publisher, year, published}) => {
+        const {excerpt, ...story} = content.find(entry => entry.source === id) || {};
+        if (!story.slug) throw new Error('Missing biographical article: ' + id);
         const publication = [publisher, year].filter(Boolean).join(' · ');
+        if (excerpt) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(published)) throw new Error('Missing publication date for the memory: ' + id);
+          memories.push({title: story.title, slug: story.slug, publisher, published, excerpt});
+        }
         return {...story, publication, text: publication + ' ' + story.text};
       });
+      // The biography, the blog and each memory's own page list the memories, latest publication first.
+      memories.sort((a, b) => b.published.localeCompare(a.published));
+      actions.setGlobalData({memories});
       const otherEntries = content.filter(entry => entry.kind !== 'press');
       const entries = await actions.createData('archive.json', JSON.stringify([...otherEntries, ...sources]));
       actions.addRoute({

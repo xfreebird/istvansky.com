@@ -4,6 +4,7 @@ slug: /naturportal/
 date: 2026-12-01
 kind: press
 source: naturportal
+collection: memories
 lang: ro
 ---
 
