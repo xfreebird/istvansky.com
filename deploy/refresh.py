@@ -7,18 +7,29 @@ from pathlib import Path
 import time
 from urllib.error import HTTPError
 from urllib.parse import quote
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from receiver import LANGUAGES, MEDIA
 
 # The host keeps a separate cached copy for each Accept-Encoding value. This is the one Chrome and Firefox send.
 BROWSER = {"Accept-Encoding": "gzip, deflate, br, zstd", "User-Agent": "Mozilla/5.0 (compatible; IstvanSkySiteCheck/1.0)"}
+REDIRECT = (301, 302, 307, 308)
+
+
+class AsAnswered(HTTPRedirectHandler):
+    """Report a redirect instead of following it."""
+
+    def redirect_request(self, *arguments, **options):
+        return None
+
+
+OPEN = build_opener(AsAnswered).open
 
 
 def request(url, method="GET"):
     for attempt in range(4):
         try:
-            with urlopen(Request(url, method=method, headers=BROWSER), timeout=30) as response:
+            with OPEN(Request(url, method=method, headers=BROWSER), timeout=30) as response:
                 body = response.read()
                 if response.headers.get("Content-Encoding") == "gzip":
                     body = gzip.decompress(body)
@@ -50,23 +61,24 @@ def refresh(build=None, origin="https://www.istvansky.com"):
     if not build:
         return
 
-    def stale(page):
+    def current(page):
         path, file = page
         status, body = request(origin + path)
-        return status != 200 or body != file.read_bytes()
+        # The host redirects the addresses of moved articles, so it never serves their fallback pages.
+        return status in REDIRECT or (status == 200 and body == file.read_bytes())
 
     def retry(page):
         request(origin + page[0], "PURGE")
-        return stale(page)
+        return current(page)
 
     published = list(pages(build))
     with ThreadPoolExecutor(8) as pool:
-        behind = [page for page, old in zip(published, pool.map(stale, published)) if old]
-        behind = [page for page, old in zip(behind, pool.map(retry, behind)) if old]
+        behind = [page for page, ok in zip(published, pool.map(current, published)) if not ok]
+        behind = [page for page, ok in zip(behind, pool.map(retry, behind)) if not ok]
     if behind:
-        raise SystemExit(f"The release is active, but browsers still receive other content for {len(behind)} of {len(published)} pages: "
+        raise SystemExit(f"The release is active, but browsers still receive other content at {len(behind)} of {len(published)} page addresses: "
                          + ", ".join(path for path, _ in behind[:20]))
-    print(f"Browsers receive the published version of all {len(published)} pages from {origin}.")
+    print(f"Browsers receive the published release at all {len(published)} page addresses of {origin}.")
 
 
 if __name__ == "__main__":
